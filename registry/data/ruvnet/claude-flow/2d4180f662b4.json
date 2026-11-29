@@ -6,11 +6,11 @@
   "url": "https://github.com/ruvnet/claude-flow",
   "ref": null,
   "subdir": null,
-  "commit": "e8463ac3e25aa53aa2711fb4d15fe26dac4f58c2",
+  "commit": "2d4180f662b44ccd9617fa7756e97e52afcc82bb",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-27T15:27:08+00:00",
+ "generated_at": "2026-11-29T14:27:14+00:00",
  "plugins": [
   {
    "name": "claude-flow",
@@ -135,7 +135,7 @@
    "name": "ruflo-cost-tracker",
    "path": "plugins/ruflo-cost-tracker",
    "source": "manifest",
-   "version": "0.31.4",
+   "version": "0.31.5",
    "description": "Token usage tracking, model cost attribution per agent, budget alerts, and optimization recommendations \u2014 uses memory_* (namespace-routed) for cost-tracking and cost-patterns; pairs with federation budget circuit breaker (ADR-097)"
   },
   {
@@ -247,7 +247,7 @@
    "name": "ruflo-mods",
    "path": "plugins/ruflo-mods",
    "source": "manifest",
-   "version": "0.17.5",
+   "version": "0.17.6",
    "description": "ruflo as a Claude Code mod (function hooks, ADR-404): in-process prompt routing, edit learning signals, tighten-only tool checks from ruflo policy, the cost-tracker budget ladder, a mod trust gate for newly installed mods, and the $.ruflo noun other mods compose their status with. Opt-in and removable: the classic hook-handler hooks stay the default and take every event back whenever the mod is not loaded."
   },
   {
@@ -2563,7 +2563,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.31.4",
+    "version": "0.31.5",
     "description": "Token usage tracking, model cost attribution per agent, budget alerts, and optimization recommendations \u2014 uses memory_* (namespace-routed) for cost-tracking and cost-patterns; pairs with federation budget circuit breaker (ADR-097)",
     "author": {
      "name": "ruvnet",
@@ -4387,7 +4387,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.17.5",
+    "version": "0.17.6",
     "description": "ruflo as a Claude Code mod (function hooks, ADR-404): in-process prompt routing, edit learning signals, tighten-only tool checks from ruflo policy, the cost-tracker budget ladder, a mod trust gate for newly installed mods, and the $.ruflo noun other mods compose their status with. Opt-in and removable: the classic hook-handler hooks stay the default and take every event back whenever the mod is not loaded.",
     "author": {
      "name": "ruvnet",
@@ -8031,7 +8031,7 @@
    "plugin": "",
    "trigger": "",
    "details": {
-    "description": "\"Master advanced AgentDB features including QUIC synchronization, multi-database management, custom distance metrics, hybrid search, and distributed systems integration. Use when building distributed "
+    "description": "\"Advanced AgentDB usage with the shipped API: several AgentDB databases side by side, distance metrics and MMR in vector-search, keyword (BM25) plus metadata-filtered search, context synthesis, causal"
    }
   },
   {
@@ -8041,7 +8041,7 @@
    "plugin": "",
    "trigger": "",
    "details": {
-    "description": "\"Create and train AI learning plugins with AgentDB's 9 reinforcement learning algorithms. Includes Decision Transformer, Q-Learning, SARSA, Actor-Critic, and more. Use when building self-learning agen"
+    "description": "\"Run reinforcement-learning sessions with AgentDB's LearningSystem (q-learning, sarsa, dqn, policy-gradient, actor-critic, ppo, decision-transformer, mcts, model-based session types), record episodes "
    }
   },
   {
@@ -8061,7 +8061,7 @@
    "plugin": "",
    "trigger": "",
    "details": {
-    "description": "\"Optimize AgentDB performance with quantization (4-32x memory reduction), HNSW indexing (150x faster search), caching, and batch operations. Use when optimizing memory usage, improving search speed, o"
+    "description": "\"Tune AgentDB storage and search with the shipped primitives: 8-bit/4-bit scalar and product quantization stores, the vector backend choice (ruvector or hnswlib), QueryCache, BatchOperations, and the "
    }
   },
   {
@@ -8577,7 +8577,7 @@
      "@claude-flow/codex": "3.0.8",
      "@claude-flow/mcp": "3.1.6",
      "@claude-flow/neural": "3.1.2",
-     "@claude-flow/plugin-agent-federation": "1.0.7",
+     "@claude-flow/plugin-agent-federation": "1.0.8",
      "@claude-flow/security": "3.0.7",
      "@claude-flow/shared": "3.0.11",
      "@electron/asar": "^4.3.1",
@@ -8785,7 +8785,7 @@
      "package:rvf": "bash src/scripts/package-rvf.sh"
     },
     "dependencies": {
-     "@claude-flow/cli": "3.80.10"
+     "@claude-flow/cli": "3.80.12"
     },
     "devDependencies": {},
     "bin": {
@@ -9132,7 +9132,7 @@
      "@claude-flow/codex": "3.0.8",
      "@claude-flow/mcp": "3.1.6",
      "@claude-flow/neural": "3.1.2",
-     "@claude-flow/plugin-agent-federation": "1.0.7",
+     "@claude-flow/plugin-agent-federation": "1.0.8",
      "@claude-flow/security": "3.0.7",
      "@claude-flow/shared": "3.0.11",
      "@iarna/toml": "^2.2.5",
@@ -9157,7 +9157,7 @@
      "ws": "^8.21.0",
      "yaml": "^2.8.0",
      "zod": "^4.6.7",
-     "@claude-flow/memory": "3.4.1",
+     "@claude-flow/memory": "3.4.2",
      "@agntcy/slim-bindings": "2.1.1",
      "@claude-flow/aidefence": "3.2.2",
      "@metaharness/flywheel": "~0.1.10",
@@ -10570,15 +10570,15 @@
   }
  ],
  "stats": {
-  "files": 8840,
-  "bytes": 153894887,
+  "files": 8868,
+  "bytes": 154078635,
   "by_kind": {
    "binary": 109,
    "code": 39,
    "config": 773,
-   "js": 4946,
-   "markdown": 2313,
-   "other": 439,
+   "js": 4959,
+   "markdown": 2314,
+   "other": 453,
    "python": 11,
    "shell": 210
   },
@@ -29534,7 +29534,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:d43ffed40b9f1b60",
+   "snippet": "fp:0fb5767f9cf55959",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -29554,7 +29554,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:f057b903b9970c07",
+   "snippet": "fp:d43ffed40b9f1b60",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -29574,7 +29574,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:b388fc4e42b18795",
+   "snippet": "fp:f057b903b9970c07",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -29594,7 +29594,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:bcd35cbe8aedd751",
+   "snippet": "fp:b388fc4e42b18795",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -29614,7 +29614,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:290fdd7395373aa8",
+   "snippet": "fp:bcd35cbe8aedd751",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -29634,7 +29634,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:689f43920cd3f4f8",
+   "snippet": "fp:290fdd7395373aa8",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -29654,7 +29654,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:ff8bb0aea9ca5b3f",
+   "snippet": "fp:689f43920cd3f4f8",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -29674,7 +29674,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:fa8f726f56e4a708",
+   "snippet": "fp:ff8bb0aea9ca5b3f",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -29694,7 +29694,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:2364b6407ba859aa",
+   "snippet": "fp:fa8f726f56e4a708",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -29714,7 +29714,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:21b6a5906e44acb9",
+   "snippet": "fp:2364b6407ba859aa",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -29734,7 +29734,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:afe26a4d065ef3fc",
+   "snippet": "fp:21b6a5906e44acb9",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -29742,6 +29742,26 @@
    "source": "static",
    "confidence": "high",
    "id": "F-958",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "RCE-UNPINNED-RUNNER",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "supply-chain",
+   "path": "",
+   "line": null,
+   "snippet": "fp:afe26a4d065ef3fc",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-959",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -30986,7 +31006,7 @@
   "surveillance": 0,
   "prompt-injection": 123,
   "permissions": 153,
-  "supply-chain": 142,
+  "supply-chain": 143,
   "integrity": 14,
   "impersonation": 2,
   "vulnerable-dependency": 0
@@ -30995,12 +31015,12 @@
   "3 marketplace plugin(s) live in other repositories and were not scanned here: agentic-qe-fleet (https://github.com/proffesor-for-testing/agentic-qe.git); agentdb (https://github.com/ruvnet/agentdb.git); agentic-flow (https://github.com/ruvnet/agentic-flow.git)"
  ],
  "metadata": {
-  "stars": 82543,
-  "forks": 9717,
-  "open_issues": 566,
-  "contributors": "95",
+  "stars": 82643,
+  "forks": 9734,
+  "open_issues": 573,
+  "contributors": "97",
   "created_at": "2025-06-02T21:24:20Z",
-  "pushed_at": "2026-11-27T13:47:40Z",
+  "pushed_at": "2026-11-29T07:31:16Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",
@@ -31020,9 +31040,9 @@
    "high": 10,
    "medium": 322,
    "low": 433,
-   "info": 193
+   "info": 194
   },
-  "active": 958,
+  "active": 959,
   "dismissed": 0,
   "injection_guard": true,
   "reasons": []

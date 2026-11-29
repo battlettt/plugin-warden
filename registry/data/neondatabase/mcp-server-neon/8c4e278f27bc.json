@@ -6,14 +6,14 @@
   "url": "https://github.com/neondatabase/mcp-server-neon",
   "ref": null,
   "subdir": null,
-  "commit": "0852e43b17a5de71857eadd10c5b8c284661e828",
+  "commit": "8c4e278f27bca52baa4fe4fa7d7a2881d904606d",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-23T16:28:45+00:00",
+ "generated_at": "2026-11-29T14:30:38+00:00",
  "plugins": [
   {
-   "name": "neondatabase__mcp-server-neon@0852e43b17a5",
+   "name": "neondatabase__mcp-server-neon@8c4e278f27bc",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "neondatabase__mcp-server-neon@0852e43b17a5",
+   "name": "neondatabase__mcp-server-neon@8c4e278f27bc",
    "path": ".",
-   "plugin": "neondatabase__mcp-server-neon@0852e43b17a5",
+   "plugin": "neondatabase__mcp-server-neon@8c4e278f27bc",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -118,18 +118,18 @@
      "test:e2e": "pnpm test:e2e:mcp && pnpm test:e2e:web"
     },
     "dependencies": {
-     "@effect/opentelemetry": "4.1.2",
+     "@effect/opentelemetry": "4.1.4",
      "@modelcontextprotocol/sdk": "1.25.3",
      "@modelcontextprotocol/server": "2.0.0",
      "@neon/effect": "0.5.7",
-     "@neon/sdk": "7.15.0",
-     "@neon/tools": "2.19.0",
+     "@neon/sdk": "7.16.0",
+     "@neon/tools": "2.20.0",
      "@neondatabase/serverless": "1.0.0",
      "@opentelemetry/api": "1.9.1",
      "@segment/analytics-node": "2.2.1",
      "@sentry/node": "10.78.0",
      "@vercel/functions": "3.3.4",
-     "effect": "4.1.2",
+     "effect": "4.1.4",
      "he": "1.2.0",
      "jose": "6.2.2",
      "keyv": "5.3.2",
@@ -149,6 +149,7 @@
     },
     "devDependencies": {
      "@effect/tsgo": "0.67.1",
+     "@effect/vitest": "4.1.4",
      "@modelcontextprotocol/client": "2.0.0",
      "@oxlint/plugins": "1.91.0",
      "@playwright/test": "1.58.2",
@@ -167,7 +168,7 @@
      "tailwindcss": "4.1.7",
      "tsx": "4.21.0",
      "typescript": "5.8.3",
-     "vitest": "4.0.18"
+     "vitest": "5.1.1"
     },
     "bin": null
    }
@@ -193,12 +194,12 @@
   }
  ],
  "stats": {
-  "files": 620,
-  "bytes": 6086108,
+  "files": 624,
+  "bytes": 6116170,
   "by_kind": {
    "binary": 52,
    "config": 18,
-   "js": 465,
+   "js": 469,
    "markdown": 45,
    "other": 40
   },
@@ -1609,6 +1610,9 @@
    "SITE_SEARCH_FIXTURE_PATH": [
     "e2e/docs-fixture.ts"
    ],
+   "API_SPEC_FIXTURE_PATH": [
+    "e2e/docs-fixture.ts"
+   ],
    "OAUTH_DATABASE_URL": [
     "e2e/global-setup.ts",
     "e2e/provision-oauth-db.ts",
@@ -1693,12 +1697,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 667,
+  "stars": 666,
   "forks": 133,
-  "open_issues": 54,
+  "open_issues": 72,
   "contributors": "27",
   "created_at": "2024-11-29T19:08:55Z",
-  "pushed_at": "2026-11-22T22:33:16Z",
+  "pushed_at": "2026-11-29T06:50:59Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",
