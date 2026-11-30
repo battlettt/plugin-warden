@@ -6,14 +6,14 @@
   "url": "https://github.com/clickhouse/mcp-clickhouse",
   "ref": null,
   "subdir": null,
-  "commit": "e6dfc28d12a06ce670fdd20b8aec719490d79b70",
+  "commit": "f738984d6061936f2c76d4707fc21100096b2ed2",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-15T02:08:19+00:00",
+ "generated_at": "2026-11-30T17:26:44+00:00",
  "plugins": [
   {
-   "name": "ClickHouse__mcp-clickhouse@e6dfc28d12a0",
+   "name": "ClickHouse__mcp-clickhouse@f738984d6061",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "ClickHouse__mcp-clickhouse@e6dfc28d12a0",
+   "name": "ClickHouse__mcp-clickhouse@f738984d6061",
    "path": ".",
-   "plugin": "ClickHouse__mcp-clickhouse@e6dfc28d12a0",
+   "plugin": "ClickHouse__mcp-clickhouse@f738984d6061",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -60,7 +60,7 @@
  ],
  "stats": {
   "files": 82,
-  "bytes": 1341533,
+  "bytes": 1367699,
   "by_kind": {
    "config": 17,
    "markdown": 13,
@@ -254,6 +254,7 @@
   "destructive": 0,
   "privilege": 0,
   "obfuscation": 0,
+  "surveillance": 0,
   "prompt-injection": 0,
   "permissions": 1,
   "supply-chain": 1,
@@ -263,12 +264,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 905,
-  "forks": 210,
-  "open_issues": 13,
-  "contributors": "28",
+  "stars": 918,
+  "forks": 212,
+  "open_issues": 17,
+  "contributors": "29",
   "created_at": "2024-12-25T14:15:46Z",
-  "pushed_at": "2026-11-14T06:31:34Z",
+  "pushed_at": "2026-11-30T17:22:46Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",
@@ -278,7 +279,7 @@
  },
  "scanners": {},
  "agent": null,
- "tool_version": "0.2.0",
+ "tool_version": "0.3.0",
  "verdict": {
   "level": "caution",
   "label": "Install with precautions",
