@@ -6,14 +6,14 @@
   "url": "https://github.com/supabase-community/supabase-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "47dd4eb86ecbcfd3319e65d47bb5484701c70937",
+  "commit": "a603b3a867fe7ef8ab5428b296110ca1d011912b",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-28T14:31:28+00:00",
+ "generated_at": "2026-12-02T00:16:12+00:00",
  "plugins": [
   {
-   "name": "supabase-community__supabase-mcp@47dd4eb86ecb",
+   "name": "supabase-community__supabase-mcp@a603b3a867fe",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "supabase-community__supabase-mcp@47dd4eb86ecb",
+   "name": "supabase-community__supabase-mcp@a603b3a867fe",
    "path": ".",
-   "plugin": "supabase-community__supabase-mcp@47dd4eb86ecb",
+   "plugin": "supabase-community__supabase-mcp@a603b3a867fe",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -156,7 +156,7 @@
      "@ai-sdk/mcp": "catalog:",
      "@electric-sql/pglite": "^0.2.17",
      "@modelcontextprotocol/client": "catalog:",
-     "@modelcontextprotocol/ext-apps": "^2.0.4",
+     "@modelcontextprotocol/ext-apps": "^2.1.0",
      "@modelcontextprotocol/server": "catalog:",
      "@supabase/mcp-ui": "workspace:*",
      "@total-typescript/tsconfig": "^1.0.4",
@@ -202,7 +202,7 @@
     "dependencies": {
      "@modelcontextprotocol/client": "catalog:",
      "@modelcontextprotocol/core": "^2.0.0",
-     "@modelcontextprotocol/ext-apps": "^2.0.4",
+     "@modelcontextprotocol/ext-apps": "^2.1.0",
      "react": "^19.2.0",
      "react-dom": "^19.2.0",
      "zod": "^4.2.0"
@@ -258,13 +258,13 @@
   }
  ],
  "stats": {
-  "files": 228,
-  "bytes": 2785608,
+  "files": 269,
+  "bytes": 3095387,
   "by_kind": {
    "config": 28,
-   "js": 164,
+   "js": 203,
    "markdown": 14,
-   "other": 21,
+   "other": 23,
    "shell": 1
   },
   "vendored_files": 0,
@@ -474,6 +474,7 @@
     "packages/mcp-server-supabase/src/platform/feedback.ts"
    ],
    "supabase.com": [
+    "packages/mcp-server-supabase/dev/mock-api.ts",
     "packages/mcp-server-supabase/src/transports/local-http-entry.ts"
    ],
    "xguihxuzqibwxjnimxev.supabase.co": [
@@ -523,12 +524,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 3026,
-  "forks": 445,
-  "open_issues": 112,
+  "stars": 3032,
+  "forks": 451,
+  "open_issues": 123,
   "contributors": "44",
   "created_at": "2024-12-20T23:52:42Z",
-  "pushed_at": "2026-11-28T06:14:09Z",
+  "pushed_at": "2026-12-01T18:26:41Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

@@ -6,14 +6,14 @@
   "url": "https://github.com/github/github-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "7edc2dd123a8923db389de8772170663cb2d8e17",
+  "commit": "9b7b2007fe2062f6ecc4e39b25404eac60f5f5da",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-25T16:01:18+00:00",
+ "generated_at": "2026-12-02T00:13:27+00:00",
  "plugins": [
   {
-   "name": "github__github-mcp-server@7edc2dd123a8",
+   "name": "github__github-mcp-server@9b7b2007fe20",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "github__github-mcp-server@7edc2dd123a8",
+   "name": "github__github-mcp-server@9b7b2007fe20",
    "path": ".",
-   "plugin": "github__github-mcp-server@7edc2dd123a8",
+   "plugin": "github__github-mcp-server@9b7b2007fe20",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -233,24 +233,24 @@
     },
     "dependencies": {
      "@github/markdown-toolbar-element": "^2.2.3",
-     "@modelcontextprotocol/client": "^2.3.1",
-     "@modelcontextprotocol/ext-apps": "^2.0.3",
-     "@primer/octicons-react": "^19.40.0",
+     "@modelcontextprotocol/client": "^2.4.0",
+     "@modelcontextprotocol/ext-apps": "^2.0.4",
+     "@primer/octicons-react": "^19.43.0",
      "@primer/primitives": "^11.10.0",
-     "@primer/react": "^38.40.1",
+     "@primer/react": "^38.47.0",
      "react": "^19.3.0",
      "react-dom": "^19.3.1",
      "react-markdown": "^10.1.0",
      "remark-gfm": "^4.0.1",
-     "zod": "^4.6.6"
+     "zod": "^4.6.7"
     },
     "devDependencies": {
-     "@types/node": "^26.6.5",
-     "@types/react": "^19.3.0",
+     "@types/node": "^26.6.11",
+     "@types/react": "^19.3.3",
      "@types/react-dom": "^19.3.0",
-     "@vitejs/plugin-react": "^6.1.2",
+     "@vitejs/plugin-react": "^6.3.0",
      "typescript": "^7.0.2",
-     "vite": "^8.3.5",
+     "vite": "^8.4.0",
      "vite-plugin-singlefile": "^2.3.4"
     },
     "bin": null
@@ -258,16 +258,16 @@
   }
  ],
  "stats": {
-  "files": 746,
-  "bytes": 7677175,
+  "files": 751,
+  "bytes": 7700959,
   "by_kind": {
    "binary": 64,
-   "code": 340,
+   "code": 342,
    "config": 29,
    "js": 14,
    "markdown": 72,
-   "other": 216,
-   "shell": 11
+   "other": 217,
+   "shell": 13
   },
   "vendored_files": 0,
   "plugins": 1,
@@ -475,12 +475,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 34747,
-  "forks": 5419,
-  "open_issues": 464,
+  "stars": 34903,
+  "forks": 5460,
+  "open_issues": 498,
   "contributors": "100+",
   "created_at": "2025-03-04T16:42:04Z",
-  "pushed_at": "2026-11-25T15:57:44Z",
+  "pushed_at": "2026-12-01T16:25:14Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

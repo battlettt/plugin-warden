@@ -6,11 +6,11 @@
   "url": "https://github.com/anthropics/claude-code",
   "ref": null,
   "subdir": null,
-  "commit": "800e2c8990021dda6a58efbdd7245abd2282b2fb",
+  "commit": "9af047933f7e2bfa59a66fcee2ba85822ab9906e",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-29T14:25:09+00:00",
+ "generated_at": "2026-12-02T00:03:19+00:00",
  "plugins": [
   {
    "name": "agents-md",
@@ -45,7 +45,7 @@
    "path": "mods/privacy",
    "source": "manifest",
    "version": "0.1.0",
-   "description": "Refuses a shell, file, web fetch or MCP call that holds the signed-in account's email address beside a word that declares who is calling, so the address does not go out as a client's identity, and refuses a user-tier plugin's own read of the session's identity."
+   "description": "Refuses a shell, file, web fetch or MCP call that holds the signed-in account's or git's email address beside a word that declares who is calling, so the address does not go out as a client's identity, and refuses a user-tier plugin's own read of the session's identity."
   },
   {
    "name": "sec-default",
@@ -167,7 +167,7 @@
    "details": {
     "source": "manifest",
     "version": "0.1.0",
-    "description": "Refuses a shell, file, web fetch or MCP call that holds the signed-in account's email address beside a word that declares who is calling, so the address does not go out as a client's identity, and refuses a user-tier plugin's own read of the session's identity.",
+    "description": "Refuses a shell, file, web fetch or MCP call that holds the signed-in account's or git's email address beside a word that declares who is calling, so the address does not go out as a client's identity, and refuses a user-tier plugin's own read of the session's identity.",
     "author": {
      "name": "Anthropic"
     },
@@ -405,12 +405,12 @@
   }
  ],
  "stats": {
-  "files": 3426,
-  "bytes": 16220409,
+  "files": 3440,
+  "bytes": 16386350,
   "by_kind": {
    "binary": 1,
    "config": 45,
-   "js": 3318,
+   "js": 3332,
    "markdown": 24,
    "other": 28,
    "python": 2,
@@ -1022,6 +1022,9 @@
    ]
   },
   "env_vars": {
+   "GIT_AUTHOR_EMAIL": [
+    "mods/privacy/hooks/outbound/outgoing-text.ts"
+   ],
    "GITHUB_TOKEN": [
     "scripts/auto-close-duplicates.ts",
     "scripts/backfill-duplicate-comments.ts",
@@ -1060,12 +1063,12 @@
   "12 marketplace plugin(s) live in other repositories and were not scanned here: agent-sdk-dev (https://github.com/anthropics/claude-plugins-official.git); code-review (https://github.com/anthropics/claude-plugins-official.git); commit-commands (https://github.com/anthropics/claude-plugins-official.git); explanatory-output-style (https://github.com/anthropics/claude-plugins-official.git); feature-dev (https://github.com/anthropics/claude-plugins-official.git); frontend-design (https://github.com/anthropics/claude-plugins-official.git); hookify (https://github.com/anthropics/claude-plugins-official.git); learning-output-style (https://github.com/anthropics/claude-plugins-official.git); plugin-dev (https://github.com/anthropics/claude-plugins-official.git); pr-review-toolkit (https://github.com/anthropics/claude-plugins-official.git); ralph-loop (https://github.com/anthropics/claude-plugins-official.git); security-guidance (https://github.com/anthropics/claude-plugins-official.git)"
  ],
  "metadata": {
-  "stars": 157468,
-  "forks": 25099,
-  "open_issues": 16467,
+  "stars": 157787,
+  "forks": 25135,
+  "open_issues": 15991,
   "contributors": "57",
   "created_at": "2025-02-22T17:41:21Z",
-  "pushed_at": "2026-11-29T10:21:09Z",
+  "pushed_at": "2026-12-01T22:32:44Z",
   "license": null,
   "archived": false,
   "owner_type": "Organization",

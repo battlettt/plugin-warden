@@ -6,11 +6,11 @@
   "url": "https://github.com/chromedevtools/chrome-devtools-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "597b029dc9f1c1bbb48b71dc3d8abf25efec6f8c",
+  "commit": "6e07ea6792172de34b7ddace0d22e314a4f5b4ee",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-27T15:31:26+00:00",
+ "generated_at": "2026-12-02T00:13:56+00:00",
  "plugins": [
   {
    "name": "chrome-devtools-mcp",
@@ -165,10 +165,10 @@
      "docs:generate": "node scripts/generate-docs.ts",
      "start": "npm run build && node out/Default/gen/src/bin/chrome-devtools-mcp.js",
      "start-debug": "npm run build && NODE_DEBUG=mcp:* node out/Default/gen/src/bin/chrome-devtools-mcp.js",
-     "test": "npm run build && node scripts/test.js",
-     "test:no-build": "node scripts/test.js",
-     "test:only": "npm run build && node scripts/test.js --test-only",
-     "test:update-snapshots": "npm run build && node scripts/test.js --test-update-snapshots",
+     "test": "npm run build && node out/Default/gen/tests/run-tests.js",
+     "test:no-build": "node out/Default/gen/tests/run-tests.js",
+     "test:only": "npm run build && node out/Default/gen/tests/run-tests.js --test-only",
+     "test:update-snapshots": "npm run build && node out/Default/gen/tests/run-tests.js --test-update-snapshots",
      "prepare": "node scripts/prepare.ts",
      "gn:gen": "node scripts/gn-gen.ts",
      "sync": "npm ci && git submodule update --init && node scripts/gclient-sync.ts",
@@ -243,13 +243,13 @@
   }
  ],
  "stats": {
-  "files": 422,
-  "bytes": 15061487,
+  "files": 428,
+  "bytes": 15162300,
   "by_kind": {
    "binary": 2,
    "config": 38,
-   "js": 311,
-   "markdown": 30,
+   "js": 314,
+   "markdown": 33,
    "other": 41
   },
   "vendored_files": 0,
@@ -458,24 +458,24 @@
    "effective_severity": "low"
   },
   {
-   "rule_id": "NET-CLEARTEXT",
+   "rule_id": "RCE-UNPINNED-RUNNER",
    "title": "Withheld",
-   "severity": "info",
-   "category": "network",
+   "severity": "low",
+   "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:a6b8ec9afaf4ef03",
+   "snippet": "fp:59d9948f296323e9",
    "message": "",
    "fix": "",
    "precautions": [],
    "context": [],
    "source": "static",
-   "confidence": "medium",
+   "confidence": "high",
    "id": "F-011",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
-   "effective_severity": "info"
+   "effective_severity": "low"
   },
   {
    "rule_id": "NET-CLEARTEXT",
@@ -484,7 +484,7 @@
    "category": "network",
    "path": "",
    "line": null,
-   "snippet": "fp:a712557fad6f67bf",
+   "snippet": "fp:a6b8ec9afaf4ef03",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -504,7 +504,7 @@
    "category": "network",
    "path": "",
    "line": null,
-   "snippet": "fp:98a43494da478fdc",
+   "snippet": "fp:a712557fad6f67bf",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -512,6 +512,26 @@
    "source": "static",
    "confidence": "medium",
    "id": "F-013",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "NET-CLEARTEXT",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "network",
+   "path": "",
+   "line": null,
+   "snippet": "fp:98a43494da478fdc",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-014",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -531,7 +551,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-014",
+   "id": "F-015",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -551,7 +571,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-015",
+   "id": "F-016",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -571,7 +591,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-016",
+   "id": "F-017",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -591,7 +611,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-017",
+   "id": "F-018",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -611,7 +631,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-018",
+   "id": "F-019",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -631,7 +651,27 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-019",
+   "id": "F-020",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "RCE-UNPINNED-RUNNER",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "supply-chain",
+   "path": "",
+   "line": null,
+   "snippet": "fp:95a8d3f8fc515184",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-021",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -657,11 +697,20 @@
    }
   ],
   "hosts": {
+   "127.0.0.1": [
+    "src/BrowserManager.ts"
+   ],
+   "crbug.com": [
+    "src/BrowserManager.ts"
+   ],
    "github.com": [
     "scripts/verify-server-json-version.ts"
    ],
    "play.googleapis.com": [
     "src/telemetry/watchdog/ClearcutSender.ts"
+   ],
+   "pptr.dev": [
+    "src/BrowserManager.ts"
    ],
    "registry.npmjs.org": [
     "src/bin/check-latest-version.ts"
@@ -693,9 +742,6 @@
    ],
    "SPARSE_CHECKOUT_PATTERNS": [
     "scripts/prepare.ts"
-   ],
-   "PUPPETEER_EXECUTABLE_PATH": [
-    "scripts/test.js"
    ]
   },
   "path_executables": [],
@@ -716,19 +762,19 @@
   "surveillance": 0,
   "prompt-injection": 1,
   "permissions": 0,
-  "supply-chain": 2,
+  "supply-chain": 4,
   "integrity": 2,
   "impersonation": 0,
   "vulnerable-dependency": 0
  },
  "notes": [],
  "metadata": {
-  "stars": 59587,
-  "forks": 4902,
-  "open_issues": 111,
+  "stars": 60087,
+  "forks": 4847,
+  "open_issues": 87,
   "contributors": "100+",
   "created_at": "2025-09-11T10:39:55Z",
-  "pushed_at": "2026-11-27T14:34:29Z",
+  "pushed_at": "2026-12-01T22:57:17Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",
@@ -742,15 +788,15 @@
  "verdict": {
   "level": "review",
   "label": "Review before installing",
-  "score": 50,
+  "score": 51,
   "counts": {
    "critical": 0,
    "high": 2,
    "medium": 3,
-   "low": 5,
-   "info": 9
+   "low": 6,
+   "info": 10
   },
-  "active": 19,
+  "active": 21,
   "dismissed": 0,
   "injection_guard": true,
   "reasons": []
@@ -761,6 +807,7 @@
   "deny-secret-reads",
   "pin-commit",
   "review-before-run",
+  "pin-mcp-version",
   "sandbox-bash",
   "deny-network-bash",
   "check-persistence",
