@@ -6,14 +6,14 @@
   "url": "https://github.com/stripe/agent-toolkit",
   "ref": null,
   "subdir": null,
-  "commit": "d4b19a989bf12bdbd4d42de1f9bfd3aec56fd9da",
+  "commit": "01bd54e0b118857b88bc6815c636f9e2198d3a06",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-25T16:05:10+00:00",
+ "generated_at": "2026-12-03T05:32:12+00:00",
  "plugins": [
   {
-   "name": "stripe__agent-toolkit@d4b19a989bf1",
+   "name": "stripe__agent-toolkit@01bd54e0b118",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -23,7 +23,7 @@
    "name": "stripe",
    "path": "providers/claude/plugin",
    "source": "manifest",
-   "version": "0.15.5",
+   "version": "0.15.10",
    "description": "Stripe development plugin for Claude"
   }
  ],
@@ -33,15 +33,14 @@
   "manifest": 2,
   "marketplace": 1,
   "mcp_server": 2,
-  "package": 13,
   "skill": 77
  },
  "components": [
   {
    "kind": "manifest",
-   "name": "stripe__agent-toolkit@d4b19a989bf1",
+   "name": "stripe__agent-toolkit@01bd54e0b118",
    "path": ".",
-   "plugin": "stripe__agent-toolkit@d4b19a989bf1",
+   "plugin": "stripe__agent-toolkit@01bd54e0b118",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -51,7 +50,7 @@
    "kind": "skill",
    "name": "connect-recommend",
    "path": "skills/connect-recommend/SKILL.md",
-   "plugin": "stripe__agent-toolkit@d4b19a989bf1",
+   "plugin": "stripe__agent-toolkit@01bd54e0b118",
    "trigger": "",
    "details": {
     "description": ">- Use this skill when the user asks about Stripe Connect configuration, charge patterns, Dashboard access, or how to get started with Connect, is building a marketplace, platform, multi-vendor store,"
@@ -61,7 +60,7 @@
    "kind": "skill",
    "name": "connect-required-verification-information",
    "path": "skills/connect-required-verification-information/SKILL.md",
-   "plugin": "stripe__agent-toolkit@d4b19a989bf1",
+   "plugin": "stripe__agent-toolkit@01bd54e0b118",
    "trigger": "",
    "details": {
     "description": ">- Use this skill when the user asks what information a Stripe Connect connected account must provide for verification, onboarding, KYC, or account requirements; when they need to compare requirements"
@@ -71,7 +70,7 @@
    "kind": "skill",
    "name": "metronome",
    "path": "skills/metronome/SKILL.md",
-   "plugin": "stripe__agent-toolkit@d4b19a989bf1",
+   "plugin": "stripe__agent-toolkit@01bd54e0b118",
    "trigger": "",
    "details": {
     "description": ">- Guides Metronome usage-based billing integration decisions \u2014 event ingestion (single and batch, idempotency, billable metrics), contract design (rate cards, overrides, dimensional pricing, products"
@@ -81,7 +80,7 @@
    "kind": "skill",
    "name": "stripe-apps",
    "path": "skills/stripe-apps/SKILL.md",
-   "plugin": "stripe__agent-toolkit@d4b19a989bf1",
+   "plugin": "stripe__agent-toolkit@01bd54e0b118",
    "trigger": "",
    "details": {
     "description": ">- Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides. Use for custom Stripe Dashboard UI, stripe-app.yaml, @stripe/ui-extension-sdk, @stripe/ext"
@@ -91,7 +90,7 @@
    "kind": "skill",
    "name": "stripe-best-practices",
    "path": "skills/stripe-best-practices/SKILL.md",
-   "plugin": "stripe__agent-toolkit@d4b19a989bf1",
+   "plugin": "stripe__agent-toolkit@01bd54e0b118",
    "trigger": "",
    "details": {
     "description": ">- Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API selection (Checkout Sessions vs PaymentIntents), Conne"
@@ -101,7 +100,7 @@
    "kind": "skill",
    "name": "stripe-bfcm-dashboard",
    "path": "skills/stripe-bfcm-dashboard/SKILL.md",
-   "plugin": "stripe__agent-toolkit@d4b19a989bf1",
+   "plugin": "stripe__agent-toolkit@01bd54e0b118",
    "trigger": "",
    "details": {
     "description": ">- Builds a Black Friday and Cyber Monday (BFCM) season dashboard of payments, customers, and recurring revenue from the connected Stripe MCP account, as a hosted dashboard or artifact where the agent"
@@ -111,7 +110,7 @@
    "kind": "skill",
    "name": "stripe-directory",
    "path": "skills/stripe-directory/SKILL.md",
-   "plugin": "stripe__agent-toolkit@d4b19a989bf1",
+   "plugin": "stripe__agent-toolkit@01bd54e0b118",
    "trigger": "",
    "details": {
     "description": ">- Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them \u2014 to pay, donate, subscribe, book, provision, or integra",
@@ -122,7 +121,7 @@
    "kind": "skill",
    "name": "stripe-docs",
    "path": "skills/stripe-docs/SKILL.md",
-   "plugin": "stripe__agent-toolkit@d4b19a989bf1",
+   "plugin": "stripe__agent-toolkit@01bd54e0b118",
    "trigger": "",
    "details": {
     "description": ">- Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over curl or WebFetch for any docs.stripe.com content. Use to fetch gated documentati",
@@ -133,7 +132,7 @@
    "kind": "skill",
    "name": "stripe-implementation-planner",
    "path": "skills/stripe-implementation-planner/SKILL.md",
-   "plugin": "stripe__agent-toolkit@d4b19a989bf1",
+   "plugin": "stripe__agent-toolkit@01bd54e0b118",
    "trigger": "",
    "details": {
     "description": ">- Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup. Use when the user needs personalized recommendations based on t",
@@ -144,7 +143,7 @@
    "kind": "skill",
    "name": "stripe-pay",
    "path": "skills/stripe-pay/SKILL.md",
-   "plugin": "stripe__agent-toolkit@d4b19a989bf1",
+   "plugin": "stripe__agent-toolkit@01bd54e0b118",
    "trigger": "",
    "details": {
     "description": ">- Helps users send funds to another Stripe business, transfer money to a Stripe Profile handle or network ID, or ask whether an agent can pay a Stripe business. Use Stripe Directory to find or verify",
@@ -155,7 +154,7 @@
    "kind": "skill",
    "name": "stripe-projects",
    "path": "skills/stripe-projects/SKILL.md",
-   "plugin": "stripe__agent-toolkit@d4b19a989bf1",
+   "plugin": "stripe__agent-toolkit@01bd54e0b118",
    "trigger": "",
    "details": {
     "description": "> Use when the user wants to provision infrastructure or third-party services using Stripe Projects. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"provision Redis",
@@ -170,7 +169,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.15.5",
+    "version": "0.15.10",
     "description": "Stripe development plugin for Claude",
     "author": {
      "name": "Stripe",
@@ -1025,338 +1024,8 @@
    }
   },
   {
-   "kind": "package",
-   "name": "benchmarks/card-element-to-checkout/environment/server/pyproject.toml",
-   "path": "benchmarks/card-element-to-checkout/environment/server/pyproject.toml",
-   "plugin": "",
-   "trigger": "",
-   "details": {
-    "ecosystem": "pypi"
-   }
-  },
-  {
-   "kind": "package",
-   "name": "benchmarks/card-element-to-checkout/solution/server/pyproject.toml",
-   "path": "benchmarks/card-element-to-checkout/solution/server/pyproject.toml",
-   "plugin": "",
-   "trigger": "",
-   "details": {
-    "ecosystem": "pypi"
-   }
-  },
-  {
-   "kind": "package",
-   "name": "furever",
-   "path": "benchmarks/furever/environment/package.json",
-   "plugin": "",
-   "trigger": "",
-   "details": {
-    "ecosystem": "npm",
-    "scripts": {
-     "dev": "next dev",
-     "build": "next build",
-     "start": "next start",
-     "lint": "next lint && npm run prettier-check",
-     "prettier": "prettier './**/*.{js,ts,md,html,css,tsx}' --write",
-     "prettier-check": "prettier './**/*.{js,ts,md,html,tsx}' --check",
-     "typescript": "tsc -p .",
-     "validate-change": "yarn lint && yarn typescript"
-    },
-    "dependencies": {
-     "@emotion/react": "11.11.4",
-     "@emotion/styled": "11.11.5",
-     "@hookform/resolvers": "3.3.4",
-     "@mui/material": "5.15.14",
-     "@mui/x-charts": "7.1.0",
-     "@radix-ui/react-avatar": "1.0.4",
-     "@radix-ui/react-dialog": "1.0.5",
-     "@radix-ui/react-icons": "1.3.0",
-     "@radix-ui/react-label": "2.0.2",
-     "@radix-ui/react-navigation-menu": "1.1.4",
-     "@radix-ui/react-radio-group": "1.1.3",
-     "@radix-ui/react-select": "2.0.0",
-     "@radix-ui/react-slot": "1.0.2",
-     "@radix-ui/react-switch": "1.0.3",
-     "@radix-ui/react-tabs": "1.0.4",
-     "@stripe/connect-js": "3.3.33-preview-1",
-     "@stripe/react-connect-js": "3.3.34-preview-1",
-     "bcrypt": "6.0.0",
-     "bcryptjs": "2.4.3",
-     "class-variance-authority": "0.7.0",
-     "clsx": "2.1.0",
-     "cmdk": "1.0.0",
-     "lucide-react": "0.363.0",
-     "micro-cors": "0.1.1",
-     "mongoose": "6.13.10",
-     "next": "14.2.35",
-     "next-auth": "4.24.15",
-     "random-words": "2.0.1",
-     "react": "18.3.1",
-     "react-dom": "18.3.1",
-     "react-hook-form": "7.51.1",
-     "sharp": "0.35.0",
-     "stripe": "18.2.0-beta.1",
-     "tailwind-merge": "2.2.2",
-     "tailwindcss-animate": "1.0.7",
-     "yarn": "1.22.22",
-     "zod": "3.22.4"
-    },
-    "devDependencies": {
-     "@types/bcrypt": "5.0.2",
-     "@types/bcryptjs": "2.4.6",
-     "@types/express": "4.17.21",
-     "@types/node": "20.12.7",
-     "@types/react": "18.2.79",
-     "@types/react-dom": "18.2.25",
-     "autoprefixer": "10.4.19",
-     "css-loader": "7.1.1",
-     "eslint": "8.57.0",
-     "eslint-config-next": "14.1.4",
-     "postcss": "8.5.23",
-     "prettier": "3.2.5",
-     "prettier-plugin-tailwindcss": "0.5.13",
-     "tailwindcss": "3.3.0",
-     "typescript": "5.4.3"
-    },
-    "bin": null
-   }
-  },
-  {
-   "kind": "package",
-   "name": "benchmarks/furever/environment/requirements.txt",
-   "path": "benchmarks/furever/environment/requirements.txt",
-   "plugin": "",
-   "trigger": "",
-   "details": {
-    "ecosystem": "pypi"
-   }
-  },
-  {
-   "kind": "package",
-   "name": "benchmarks/furever/grader/requirements.txt",
-   "path": "benchmarks/furever/grader/requirements.txt",
-   "plugin": "",
-   "trigger": "",
-   "details": {
-    "ecosystem": "pypi"
-   }
-  },
-  {
-   "kind": "package",
-   "name": "stripe-sample-demo",
-   "path": "benchmarks/galtee-basic/environment/server/package.json",
-   "plugin": "",
-   "trigger": "",
-   "details": {
-    "ecosystem": "npm",
-    "scripts": {
-     "start": "node server.js",
-     "test": "echo \"Error: no test specified\" && exit 1"
-    },
-    "dependencies": {
-     "body-parser": "1.20.5",
-     "dotenv": "16.0.0",
-     "express": "4.22.2",
-     "stripe": "10.0.0"
-    },
-    "devDependencies": {},
-    "bin": null
-   }
-  },
-  {
-   "kind": "package",
-   "name": "stripe-sample-demo",
-   "path": "benchmarks/galtee-basic/solution/package.json",
-   "plugin": "",
-   "trigger": "",
-   "details": {
-    "ecosystem": "npm",
-    "scripts": {
-     "start": "node server.js",
-     "test": "echo \"Error: no test specified\" && exit 1"
-    },
-    "dependencies": {
-     "body-parser": "1.20.4",
-     "dotenv": "16.0.0",
-     "express": "4.22.1",
-     "sqlite3": "5.1.7",
-     "stripe": "10.0.0"
-    },
-    "devDependencies": {},
-    "bin": null
-   }
-  },
-  {
-   "kind": "package",
-   "name": "galtee-invoicing",
-   "path": "benchmarks/galtee-invoicing/environment/server/package.json",
-   "plugin": "",
-   "trigger": "",
-   "details": {
-    "ecosystem": "npm",
-    "scripts": {
-     "start": "node server.js",
-     "test": "echo \"Error: no test specified\" && exit 1"
-    },
-    "dependencies": {
-     "body-parser": "1.20.9",
-     "dotenv": "16.0.0",
-     "express": "4.22.3",
-     "stripe": "10.0.0"
-    },
-    "devDependencies": {},
-    "bin": null
-   }
-  },
-  {
-   "kind": "package",
-   "name": "galtee-invoicing",
-   "path": "benchmarks/galtee-invoicing/solution/package.json",
-   "plugin": "",
-   "trigger": "",
-   "details": {
-    "ecosystem": "npm",
-    "scripts": {
-     "start": "node server.js",
-     "test": "echo \"Error: no test specified\" && exit 1"
-    },
-    "dependencies": {
-     "body-parser": "1.20.4",
-     "csv-parser": "3.0.0",
-     "dotenv": "16.0.0",
-     "express": "4.22.1",
-     "sqlite3": "5.1.7",
-     "stripe": "10.0.0"
-    },
-    "devDependencies": {},
-    "bin": null
-   }
-  },
-  {
-   "kind": "package",
-   "name": "benchmarks/saas-starter-embedded-checkout/environment/package.json",
-   "path": "benchmarks/saas-starter-embedded-checkout/environment/package.json",
-   "plugin": "",
-   "trigger": "",
-   "details": {
-    "ecosystem": "npm",
-    "scripts": {
-     "dev": "next dev --turbopack",
-     "build": "next build",
-     "start": "next start",
-     "db:setup": "npx tsx lib/db/setup.ts",
-     "db:seed": "npx tsx lib/db/seed.ts",
-     "db:generate": "drizzle-kit generate",
-     "db:migrate": "drizzle-kit migrate",
-     "db:studio": "drizzle-kit studio"
-    },
-    "dependencies": {
-     "@tailwindcss/postcss": "4.1.7",
-     "@types/node": "^22.15.18",
-     "@types/react": "19.1.4",
-     "@types/react-dom": "19.1.5",
-     "autoprefixer": "^10.4.21",
-     "bcryptjs": "^3.0.2",
-     "class-variance-authority": "^0.7.1",
-     "clsx": "^2.1.1",
-     "dotenv": "^16.5.0",
-     "drizzle-kit": "^0.31.1",
-     "drizzle-orm": "^0.43.1",
-     "jose": "^6.0.11",
-     "lucide-react": "^0.511.0",
-     "next": "^15.5.12",
-     "postcss": "^8.5.3",
-     "postgres": "^3.4.5",
-     "radix-ui": "^1.4.2",
-     "react": "19.1.0",
-     "react-dom": "19.1.0",
-     "server-only": "^0.0.1",
-     "stripe": "18.1.0",
-     "swr": "^2.3.3",
-     "tailwind-merge": "^3.3.0",
-     "tailwindcss": "4.1.7",
-     "tw-animate-css": "^1.3.0",
-     "typescript": "^5.8.3",
-     "zod": "^3.24.4"
-    },
-    "devDependencies": {},
-    "bin": null
-   }
-  },
-  {
-   "kind": "package",
-   "name": "benchmarks/saas-starter-embedded-checkout/grader/requirements.txt",
-   "path": "benchmarks/saas-starter-embedded-checkout/grader/requirements.txt",
-   "plugin": "",
-   "trigger": "",
-   "details": {
-    "ecosystem": "pypi"
-   }
-  },
-  {
-   "kind": "package",
-   "name": "benchmarks/saas-starter-partial-payments/environment/package.json",
-   "path": "benchmarks/saas-starter-partial-payments/environment/package.json",
-   "plugin": "",
-   "trigger": "",
-   "details": {
-    "ecosystem": "npm",
-    "scripts": {
-     "dev": "next dev --turbopack",
-     "build": "next build",
-     "start": "next start",
-     "db:setup": "npx tsx lib/db/setup.ts",
-     "db:seed": "npx tsx lib/db/seed.ts",
-     "db:generate": "drizzle-kit generate",
-     "db:migrate": "drizzle-kit migrate",
-     "db:studio": "drizzle-kit studio"
-    },
-    "dependencies": {
-     "@tailwindcss/postcss": "4.1.7",
-     "@types/node": "^22.15.18",
-     "@types/react": "19.1.4",
-     "@types/react-dom": "19.1.5",
-     "autoprefixer": "^10.4.21",
-     "bcryptjs": "^3.0.2",
-     "class-variance-authority": "^0.7.1",
-     "clsx": "^2.1.1",
-     "dotenv": "^16.5.0",
-     "drizzle-kit": "^0.31.1",
-     "drizzle-orm": "^0.43.1",
-     "jose": "^6.0.11",
-     "lucide-react": "^0.511.0",
-     "next": "^15.5.12",
-     "postcss": "^8.5.3",
-     "postgres": "^3.4.5",
-     "radix-ui": "^1.4.2",
-     "react": "19.1.0",
-     "react-dom": "19.1.0",
-     "server-only": "^0.0.1",
-     "stripe": "18.1.0",
-     "swr": "^2.3.3",
-     "tailwind-merge": "^3.3.0",
-     "tailwindcss": "4.1.7",
-     "tw-animate-css": "^1.3.0",
-     "typescript": "^5.8.3",
-     "zod": "^3.24.4"
-    },
-    "devDependencies": {},
-    "bin": null
-   }
-  },
-  {
-   "kind": "package",
-   "name": "benchmarks/saas-starter-partial-payments/grader/requirements.txt",
-   "path": "benchmarks/saas-starter-partial-payments/grader/requirements.txt",
-   "plugin": "",
-   "trigger": "",
-   "details": {
-    "ecosystem": "pypi"
-   }
-  },
-  {
    "kind": "marketplace",
-   "name": "stripe",
+   "name": "stripe-marketplace",
    "path": ".claude-plugin/marketplace.json",
    "plugin": "",
    "trigger": "",
@@ -1366,7 +1035,7 @@
       "name": "stripe",
       "source": "./providers/claude/plugin/",
       "description": "Stripe",
-      "version": "0.15.5",
+      "version": "0.15.10",
       "author": {
        "name": "Stripe"
       }
@@ -1380,21 +1049,18 @@
   }
  ],
  "stats": {
-  "files": 958,
-  "bytes": 24618141,
+  "files": 356,
+  "bytes": 3579134,
   "by_kind": {
-   "binary": 66,
-   "code": 69,
-   "config": 55,
-   "js": 229,
-   "markdown": 333,
-   "other": 146,
-   "python": 18,
-   "shell": 42
+   "binary": 3,
+   "config": 29,
+   "js": 18,
+   "markdown": 298,
+   "other": 8
   },
   "vendored_files": 0,
   "plugins": 2,
-  "components": 104
+  "components": 91
  },
  "findings": [
   {
@@ -1998,226 +1664,6 @@
    "effective_severity": "low"
   },
   {
-   "rule_id": "DEP-NO-LOCKFILE",
-   "title": "Withheld",
-   "severity": "low",
-   "category": "supply-chain",
-   "path": "",
-   "line": null,
-   "snippet": "fp:655c1b999fc9f895",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "high",
-   "id": "F-031",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "low"
-  },
-  {
-   "rule_id": "DEP-NO-LOCKFILE",
-   "title": "Withheld",
-   "severity": "low",
-   "category": "supply-chain",
-   "path": "",
-   "line": null,
-   "snippet": "fp:421f542dfacf6da3",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "high",
-   "id": "F-032",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "low"
-  },
-  {
-   "rule_id": "DEP-NO-LOCKFILE",
-   "title": "Withheld",
-   "severity": "low",
-   "category": "supply-chain",
-   "path": "",
-   "line": null,
-   "snippet": "fp:4dd18d176f27954b",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "high",
-   "id": "F-033",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "low"
-  },
-  {
-   "rule_id": "DEP-NO-LOCKFILE",
-   "title": "Withheld",
-   "severity": "low",
-   "category": "supply-chain",
-   "path": "",
-   "line": null,
-   "snippet": "fp:05b0fdb05b097fcd",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "high",
-   "id": "F-034",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "low"
-  },
-  {
-   "rule_id": "RECON-NET-SCAN",
-   "title": "Withheld",
-   "severity": "info",
-   "category": "network",
-   "path": "",
-   "line": null,
-   "snippet": "fp:8e0990edc204c4f4",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "high",
-   "id": "F-035",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "info"
-  },
-  {
-   "rule_id": "RECON-NET-SCAN",
-   "title": "Withheld",
-   "severity": "info",
-   "category": "network",
-   "path": "",
-   "line": null,
-   "snippet": "fp:a5e045b47b4902ed",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "high",
-   "id": "F-036",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "info"
-  },
-  {
-   "rule_id": "RECON-NET-SCAN",
-   "title": "Withheld",
-   "severity": "info",
-   "category": "network",
-   "path": "",
-   "line": null,
-   "snippet": "fp:3ac4c2a27f329b49",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "high",
-   "id": "F-037",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "info"
-  },
-  {
-   "rule_id": "RECON-NET-SCAN",
-   "title": "Withheld",
-   "severity": "info",
-   "category": "network",
-   "path": "",
-   "line": null,
-   "snippet": "fp:4de2b66793334c92",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "high",
-   "id": "F-038",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "info"
-  },
-  {
-   "rule_id": "RECON-NET-SCAN",
-   "title": "Withheld",
-   "severity": "info",
-   "category": "network",
-   "path": "",
-   "line": null,
-   "snippet": "fp:e39ce7a4c4738dec",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "high",
-   "id": "F-039",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "info"
-  },
-  {
-   "rule_id": "PRIV-SUDO",
-   "title": "Withheld",
-   "severity": "info",
-   "category": "privilege",
-   "path": "",
-   "line": null,
-   "snippet": "fp:25bc66ec8f3d4f36",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "high",
-   "id": "F-040",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "info"
-  },
-  {
-   "rule_id": "PRIV-SUDO",
-   "title": "Withheld",
-   "severity": "info",
-   "category": "privilege",
-   "path": "",
-   "line": null,
-   "snippet": "fp:158ef4cdb6874a78",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "high",
-   "id": "F-041",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "info"
-  },
-  {
    "rule_id": "HOOK-CONTEXT-INJECTION",
    "title": "Withheld",
    "severity": "info",
@@ -2231,7 +1677,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-042",
+   "id": "F-031",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -2251,107 +1697,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-043",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "info"
-  },
-  {
-   "rule_id": "SECRET-GENERIC",
-   "title": "Withheld",
-   "severity": "info",
-   "category": "secrets",
-   "path": "",
-   "line": null,
-   "snippet": "fp:0ee6d6a13b3f739c",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "medium",
-   "id": "F-044",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "info"
-  },
-  {
-   "rule_id": "SECRET-GENERIC",
-   "title": "Withheld",
-   "severity": "info",
-   "category": "secrets",
-   "path": "",
-   "line": null,
-   "snippet": "fp:db8684cadd169027",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "medium",
-   "id": "F-045",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "info"
-  },
-  {
-   "rule_id": "SECRET-GENERIC",
-   "title": "Withheld",
-   "severity": "info",
-   "category": "secrets",
-   "path": "",
-   "line": null,
-   "snippet": "fp:5441bc154c0cac33",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "medium",
-   "id": "F-046",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "info"
-  },
-  {
-   "rule_id": "SECRET-GENERIC",
-   "title": "Withheld",
-   "severity": "info",
-   "category": "secrets",
-   "path": "",
-   "line": null,
-   "snippet": "fp:fb910a04feb63d6e",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "medium",
-   "id": "F-047",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "info"
-  },
-  {
-   "rule_id": "SECRET-GENERIC",
-   "title": "Withheld",
-   "severity": "info",
-   "category": "secrets",
-   "path": "",
-   "line": null,
-   "snippet": "fp:9f7a9df4165288ad",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "medium",
-   "id": "F-048",
+   "id": "F-032",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -2460,30 +1806,30 @@
   "auto-execution": 0,
   "remote-code": 14,
   "exfiltration": 0,
-  "network": 6,
+  "network": 1,
   "credentials": 0,
-  "secrets": 5,
+  "secrets": 0,
   "persistence": 0,
   "config-tampering": 0,
   "destructive": 0,
-  "privilege": 2,
+  "privilege": 0,
   "obfuscation": 0,
   "surveillance": 0,
   "prompt-injection": 17,
   "permissions": 0,
-  "supply-chain": 4,
+  "supply-chain": 0,
   "integrity": 0,
   "impersonation": 0,
   "vulnerable-dependency": 0
  },
  "notes": [],
  "metadata": {
-  "stars": 2092,
-  "forks": 393,
-  "open_issues": 53,
+  "stars": 2108,
+  "forks": 397,
+  "open_issues": 38,
   "contributors": "42",
   "created_at": "2024-11-11T17:13:41Z",
-  "pushed_at": "2026-11-25T02:41:45Z",
+  "pushed_at": "2026-12-03T00:44:07Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",
@@ -2502,10 +1848,10 @@
    "critical": 0,
    "high": 21,
    "medium": 8,
-   "low": 5,
-   "info": 14
+   "low": 1,
+   "info": 2
   },
-  "active": 48,
+  "active": 32,
   "dismissed": 0,
   "injection_guard": true,
   "reasons": []
@@ -2517,11 +1863,7 @@
   "lock-permission-mode",
   "review-context-injection",
   "disable-hooks",
-  "deny-mcp-server",
-  "dependency-audit",
-  "deny-network-bash",
-  "sandbox-bash",
-  "rotate-secret"
+  "deny-mcp-server"
  ],
  "settings_snippet": {}
 }

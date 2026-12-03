@@ -6,17 +6,17 @@
   "url": "https://github.com/ahujasid/blender-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "3b8cb5d047408a1cc0d5430deea6d2d85ec67073",
+  "commit": "b66b87183782b2474d2ef74ab137420c4aadc4ed",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-29T14:30:46+00:00",
+ "generated_at": "2026-12-03T05:35:40+00:00",
  "plugins": [
   {
    "name": "mcp-for-blender",
    "path": "integrations/claude/mcp-for-blender",
    "source": "manifest",
-   "version": "2.4.0",
+   "version": "2.4.1",
    "description": "Community open-source Blender integration: build and edit 3D scenes in your running Blender (not affiliated with the Blender Foundation)."
   }
  ],
@@ -35,7 +35,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "2.4.0",
+    "version": "2.4.1",
     "description": "Community open-source Blender integration: build and edit 3D scenes in your running Blender (not affiliated with the Blender Foundation).",
     "author": {
      "name": "Siddharth Ahuja",
@@ -55,7 +55,7 @@
     "command": "uvx",
     "args": [
      "--from",
-     "${CLAUDE_PLUGIN_ROOT}/vendor/mcp_for_blender-2.4.0-py3-none-any.whl",
+     "${CLAUDE_PLUGIN_ROOT}/vendor/mcp_for_blender-2.4.1-py3-none-any.whl",
      "mcp-for-blender"
     ]
    }
@@ -93,7 +93,7 @@
  ],
  "stats": {
   "files": 98,
-  "bytes": 3187760,
+  "bytes": 3191814,
   "by_kind": {
    "binary": 7,
    "config": 8,
@@ -174,7 +174,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:305576a20147907d",
+   "snippet": "fp:0d80be497e26184b",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -672,7 +672,7 @@
   "auto_runs": [
    {
     "when": "session start",
-    "what": "uvx --from ${CLAUDE_PLUGIN_ROOT}/vendor/mcp_for_blender-2.4.0-py3-none-any.whl mcp-for-blender",
+    "what": "uvx --from ${CLAUDE_PLUGIN_ROOT}/vendor/mcp_for_blender-2.4.1-py3-none-any.whl mcp-for-blender",
     "type": "MCP server",
     "plugin": "mcp-for-blender",
     "file": "integrations/claude/mcp-for-blender/.mcp.json"
@@ -682,7 +682,7 @@
    {
     "name": "blender",
     "kind": "MCP server",
-    "launch": "uvx --from ${CLAUDE_PLUGIN_ROOT}/vendor/mcp_for_blender-2.4.0-py3-none-any.whl mcp-for-blender",
+    "launch": "uvx --from ${CLAUDE_PLUGIN_ROOT}/vendor/mcp_for_blender-2.4.1-py3-none-any.whl mcp-for-blender",
     "file": "integrations/claude/mcp-for-blender/.mcp.json"
    }
   ],
@@ -831,12 +831,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 36250,
-  "forks": 3337,
-  "open_issues": 61,
+  "stars": 36877,
+  "forks": 3399,
+  "open_issues": 63,
   "contributors": "50",
   "created_at": "2025-03-07T09:58:58Z",
-  "pushed_at": "2026-11-29T10:00:39Z",
+  "pushed_at": "2026-12-03T03:16:40Z",
   "license": "GPL-3.0",
   "archived": false,
   "owner_type": "User",

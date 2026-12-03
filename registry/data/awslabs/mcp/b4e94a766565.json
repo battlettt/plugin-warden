@@ -6,14 +6,14 @@
   "url": "https://github.com/awslabs/mcp",
   "ref": null,
   "subdir": null,
-  "commit": "a36288da51becc7cd604e243602a988776a61c24",
+  "commit": "b4e94a766565d9084bfd08be312be4329a1c8ce6",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-28T14:29:09+00:00",
+ "generated_at": "2026-12-03T05:30:13+00:00",
  "plugins": [
   {
-   "name": "awslabs__mcp@a36288da51be",
+   "name": "awslabs__mcp@b4e94a766565",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "awslabs__mcp@a36288da51be",
+   "name": "awslabs__mcp@b4e94a766565",
    "path": ".",
-   "plugin": "awslabs__mcp@a36288da51be",
+   "plugin": "awslabs__mcp@b4e94a766565",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -113,7 +113,7 @@
    "plugin": "",
    "trigger": "",
    "details": {
-    "description": "\"Amazon Redshift is NOT PostgreSQL; corrects LLM mistakes; covers SQL, metadata, connectivity/auth, storage, query performance, and operations. Applies ONLY to Redshift (provisioned or Serverless). Pu"
+    "description": "\"Amazon Redshift is NOT PostgreSQL; corrects LLM mistakes; covers SQL, metadata, connectivity/auth, storage, query performance, and operations. Applies ONLY to Redshift (provisioned, Serverless, Serve"
    }
   },
   {
@@ -788,15 +788,15 @@
   }
  ],
  "stats": {
-  "files": 3923,
-  "bytes": 76572429,
+  "files": 3927,
+  "bytes": 76754067,
   "by_kind": {
    "binary": 13,
    "config": 218,
    "js": 4,
-   "markdown": 495,
+   "markdown": 497,
    "other": 479,
-   "python": 2628,
+   "python": 2630,
    "shell": 86
   },
   "vendored_files": 0,
@@ -3951,12 +3951,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 9964,
-  "forks": 1903,
-  "open_issues": 316,
+  "stars": 9987,
+  "forks": 1913,
+  "open_issues": 319,
   "contributors": "100+",
   "created_at": "2025-03-21T00:39:00Z",
-  "pushed_at": "2026-11-27T18:57:41Z",
+  "pushed_at": "2026-12-03T04:05:43Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

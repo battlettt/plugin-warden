@@ -6,11 +6,11 @@
   "url": "https://github.com/anthropics/claude-plugins-official",
   "ref": null,
   "subdir": null,
-  "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+  "commit": "e599fbcef8b361848e833ec5e3f5de10f450dac7",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-26T15:29:15+00:00",
+ "generated_at": "2026-12-03T05:19:47+00:00",
  "plugins": [
   {
    "name": "asana",
@@ -163,7 +163,7 @@
    "name": "code-modernization",
    "path": "plugins/code-modernization",
    "source": "manifest",
-   "version": "1.1.0",
+   "version": "1.2.0",
    "description": "Guided modernization for any legacy codebase: start with /modernize, get an assessment, an interactive map, the business rules mined from the code, and a plan you approve, then an upgrade, a rewrite or a rebuild with independent proof that the new code behaves like the old. Includes security hardening, a one-page report, specialist agents, and an optional live progress pane (early access)."
   },
   {
@@ -1756,7 +1756,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "description": "Guided modernization for any legacy codebase: start with /modernize, get an assessment, an interactive map, the business rules mined from the code, and a plan you approve, then an upgrade, a rewrite or a rebuild with independent proof that the new code behaves like the old. Includes security hardening, a one-page report, specialist agents, and an optional live progress pane (early access).",
     "author": {
      "name": "Anthropic",
@@ -4248,7 +4248,7 @@
        "url": "https://github.com/aws/agent-toolkit-for-aws.git",
        "path": "plugins/aws-startup-advisor",
        "ref": "main",
-       "sha": "b310d1c46b4ced6423a737542c92a3a22cfe9e96"
+       "sha": "ac9c3f9e6636f5eb0dcc9611eaae248b0db47fc6"
       },
       "homepage": "https://github.com/aws/agent-toolkit-for-aws"
      },
@@ -4911,39 +4911,6 @@
       "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/context7",
       "tags": [
        "community-managed"
-      ]
-     },
-     {
-      "name": "convex",
-      "displayName": "Convex",
-      "description": "Official Convex plugin for Claude Code with bundled Convex skills, the convex-expert subagent for code-writing, a runtime-error monitor, and MCP access for backend development, schema design, real-time features, auth, file storage, scheduled jobs, and AI agents.",
-      "author": {
-       "name": "Convex",
-       "url": "https://convex.dev"
-      },
-      "category": "database",
-      "source": {
-       "source": "url",
-       "url": "https://github.com/get-convex/convex-backend-skill.git",
-       "sha": "6ca54f6e2e7582812187b8a5a4783fb4dff52692"
-      },
-      "homepage": "https://github.com/get-convex/convex-backend-skill",
-      "keywords": [
-       "convex",
-       "backend",
-       "database",
-       "realtime",
-       "reactive",
-       "websocket",
-       "auth",
-       "storage",
-       "scheduler",
-       "cron",
-       "agent",
-       "rag",
-       "mobile",
-       "typescript",
-       "mcp"
       ]
      },
      {
@@ -6262,7 +6229,7 @@
       "source": {
        "source": "url",
        "url": "https://github.com/GoogleChrome/modern-web-guidance.git",
-       "sha": "b31dc0a43ff5d19bcf386a3476a216f3b39a6f55"
+       "sha": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6"
       },
       "homepage": "https://goo.gle/modern-web-guidance"
      },
@@ -6334,7 +6301,7 @@
        "url": "https://github.com/neondatabase/agent-skills.git",
        "path": "plugins/neon-postgres",
        "ref": "main",
-       "sha": "827249744ed96416d799b68fb6bf033f4068b18a"
+       "sha": "a41ede6bd5f3d90b7dfd963283675d386558bee7"
       },
       "homepage": "https://github.com/neondatabase/agent-skills/tree/main/plugins/neon-postgres"
      },
@@ -7433,7 +7400,7 @@
       "source": {
        "source": "url",
        "url": "https://github.com/slackapi/slack-mcp-plugin.git",
-       "sha": "ad6be88096678812c448b0279390b4d25bce0164"
+       "sha": "6ea15dfc0ae807d72ee61e780ec99e1376d2b095"
       },
       "homepage": "https://github.com/slackapi/slack-mcp-plugin/tree/main"
      },
@@ -8241,15 +8208,15 @@
   }
  ],
  "stats": {
-  "files": 938,
-  "bytes": 19778592,
+  "files": 941,
+  "bytes": 19860405,
   "by_kind": {
    "binary": 21,
    "config": 101,
    "js": 126,
    "markdown": 360,
    "other": 70,
-   "python": 236,
+   "python": 239,
    "shell": 24
   },
   "vendored_files": 0,
@@ -12694,15 +12661,15 @@
   "vulnerable-dependency": 0
  },
  "notes": [
-  "261 marketplace plugin(s) live in other repositories and were not scanned here: 42crunch-api-security-testing (https://github.com/42Crunch-AI/claude-plugins.git); adobe-for-creativity (https://github.com/adobe/skills.git); agentforce-adlc (https://github.com/SalesforceAIResearch/agentforce-adlc.git); ai-plugins (https://github.com/endorlabs/ai-plugins.git); aikido (https://github.com/AikidoSec/aikido-claude-plugin.git); airtable (https://github.com/Airtable/skills.git); airwallex-agentos (https://github.com/airwallex/airwallex-marketplace.git); aiven (https://github.com/aiven/aiven-ai-plugins.git); alloydb (https://github.com/gemini-cli-extensions/alloydb.git); alloydb-omni (https://github.com/gemini-cli-extensions/alloydb-omni.git); altimate-code (https://github.com/AltimateAI/altimate-claude-plugin.git); amazon-location-service (https://github.com/awslabs/agent-plugins.git); amd-skills (https://github.com/amd/skills.git); amplitude (https://github.com/amplitude/mcp-marketplace.git); apollo (https://github.com/apolloio/apollo-mcp-plugin.git)"
+  "260 marketplace plugin(s) live in other repositories and were not scanned here: 42crunch-api-security-testing (https://github.com/42Crunch-AI/claude-plugins.git); adobe-for-creativity (https://github.com/adobe/skills.git); agentforce-adlc (https://github.com/SalesforceAIResearch/agentforce-adlc.git); ai-plugins (https://github.com/endorlabs/ai-plugins.git); aikido (https://github.com/AikidoSec/aikido-claude-plugin.git); airtable (https://github.com/Airtable/skills.git); airwallex-agentos (https://github.com/airwallex/airwallex-marketplace.git); aiven (https://github.com/aiven/aiven-ai-plugins.git); alloydb (https://github.com/gemini-cli-extensions/alloydb.git); alloydb-omni (https://github.com/gemini-cli-extensions/alloydb-omni.git); altimate-code (https://github.com/AltimateAI/altimate-claude-plugin.git); amazon-location-service (https://github.com/awslabs/agent-plugins.git); amd-skills (https://github.com/amd/skills.git); amplitude (https://github.com/amplitude/mcp-marketplace.git); apollo (https://github.com/apolloio/apollo-mcp-plugin.git)"
  ],
  "metadata": {
-  "stars": 48286,
-  "forks": 5053,
-  "open_issues": 1333,
+  "stars": 49022,
+  "forks": 5184,
+  "open_issues": 1349,
   "contributors": "49",
   "created_at": "2025-11-20T18:36:20Z",
-  "pushed_at": "2026-11-26T07:31:28Z",
+  "pushed_at": "2026-12-02T21:28:11Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

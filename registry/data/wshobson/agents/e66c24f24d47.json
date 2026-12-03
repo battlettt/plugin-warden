@@ -6,11 +6,11 @@
   "url": "https://github.com/wshobson/agents",
   "ref": null,
   "subdir": null,
-  "commit": "1eecf4b58eb380ff7ddc258a11c6586381d67b95",
+  "commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-23T16:14:18+00:00",
+ "generated_at": "2026-12-03T05:20:36+00:00",
  "plugins": [
   {
    "name": "accessibility-compliance",
@@ -478,7 +478,7 @@
    "name": "plugin-eval",
    "path": "plugins/plugin-eval",
    "source": "manifest",
-   "version": "0.1.5",
+   "version": "0.1.6",
    "description": "Static lint for Claude Code plugins and skills, with experimental LLM scoring for skills"
   },
   {
@@ -492,7 +492,7 @@
    "name": "protect-mcp",
    "path": "plugins/protect-mcp",
    "source": "manifest",
-   "version": "0.2.0",
+   "version": "0.2.1",
    "description": "Cedar policy enforcement + Ed25519 signed receipts for every Claude Code tool call. First cryptographic governance plugin \u2014 receipts independently verifiable offline."
   },
   {
@@ -5401,7 +5401,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.1.5",
+    "version": "0.1.6",
     "description": "Static lint for Claude Code plugins and skills, with experimental LLM scoring for skills"
    }
   },
@@ -5554,7 +5554,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "Cedar policy enforcement + Ed25519 signed receipts for every Claude Code tool call. First cryptographic governance plugin \u2014 receipts independently verifiable offline.",
     "author": {
      "name": "Tom Farley",
@@ -8445,7 +8445,7 @@
       "name": "plugin-eval",
       "source": "./plugins/plugin-eval",
       "description": "Static lint for Claude Code plugins and skills, with experimental LLM scoring for skills",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "author": {
        "name": "Seth Hobson"
       },
@@ -8512,7 +8512,7 @@
       "name": "protect-mcp",
       "source": "./plugins/protect-mcp",
       "description": "Cedar policy enforcement + Ed25519 signed receipts for every Claude Code tool call. First cryptographic governance plugin \u2014 decisions are policy-gated before they run and every decision produces a tamper-evident receipt verifiable offline.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "author": {
        "name": "Tom Farley",
        "email": "tommy@scopeblind.com",
@@ -8659,7 +8659,7 @@
  ],
  "stats": {
   "files": 1229,
-  "bytes": 8404113,
+  "bytes": 8421548,
   "by_kind": {
    "code": 2,
    "config": 280,
@@ -9512,12 +9512,12 @@
   "2 marketplace plugin(s) live in other repositories and were not scanned here: pensyve (https://github.com/major7apps/pensyve.git); deja-vu (https://github.com/vshulcz/deja-vu.git)"
  ],
  "metadata": {
-  "stars": 42833,
-  "forks": 4531,
-  "open_issues": 6,
-  "contributors": "95",
+  "stars": 43171,
+  "forks": 4578,
+  "open_issues": 11,
+  "contributors": "96",
   "created_at": "2025-07-24T23:28:14Z",
-  "pushed_at": "2026-11-23T12:49:14Z",
+  "pushed_at": "2026-12-02T15:11:02Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",
