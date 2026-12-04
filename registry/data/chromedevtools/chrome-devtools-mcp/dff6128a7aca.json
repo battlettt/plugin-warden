@@ -6,17 +6,17 @@
   "url": "https://github.com/chromedevtools/chrome-devtools-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "6e07ea6792172de34b7ddace0d22e314a4f5b4ee",
+  "commit": "dff6128a7aca57ad2b8655285adeacd00a1b4d5f",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-02T00:13:56+00:00",
+ "generated_at": "2026-12-04T06:15:59+00:00",
  "plugins": [
   {
    "name": "chrome-devtools-mcp",
    "path": ".",
    "source": "manifest",
-   "version": "1.14.0",
+   "version": "1.15.0",
    "description": "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer"
   }
  ],
@@ -25,8 +25,7 @@
   "marketplace": 1,
   "mcp_server": 1,
   "package": 1,
-  "skill": 8,
-  "submodules": 1
+  "skill": 8
  },
  "components": [
   {
@@ -37,7 +36,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.14.0",
+    "version": "1.15.0",
     "description": "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer"
    }
   },
@@ -52,7 +51,7 @@
     "args": [
      "--prefix",
      "${CLAUDE_PLUGIN_DATA}",
-     "chrome-devtools-mcp@1.14.0"
+     "chrome-devtools-mcp@1.15.0"
     ]
    }
   },
@@ -137,14 +136,6 @@
    }
   },
   {
-   "kind": "submodules",
-   "name": ".gitmodules",
-   "path": ".gitmodules",
-   "plugin": "",
-   "trigger": "",
-   "details": {}
-  },
-  {
    "kind": "package",
    "name": "chrome-devtools-mcp",
    "path": "package.json",
@@ -155,7 +146,6 @@
     "scripts": {
      "cli:generate": "node scripts/generate-cli.ts",
      "clean": "node scripts/clean.ts",
-     "clean:submodules": "node scripts/clean-submodules.ts",
      "build": "node scripts/ninja.ts",
      "build:release": "node scripts/gn-gen.ts --args=is_debug=false && node scripts/ninja.ts",
      "typecheck": "node scripts/ninja.ts",
@@ -171,7 +161,7 @@
      "test:update-snapshots": "npm run build && node out/Default/gen/tests/run-tests.js --test-update-snapshots",
      "prepare": "node scripts/prepare.ts",
      "gn:gen": "node scripts/gn-gen.ts",
-     "sync": "npm ci && git submodule update --init && node scripts/gclient-sync.ts",
+     "sync": "npm ci && node scripts/gclient-sync.ts",
      "verify-server-json-version": "node scripts/verify-server-json-version.ts",
      "update-lighthouse": "node scripts/update-lighthouse.ts",
      "update-metrics": "node scripts/update_metrics.ts",
@@ -207,7 +197,7 @@
      "globals": "^17.0.0",
      "lighthouse": "13.6.0",
      "prettier": "^3.6.2",
-     "puppeteer": "25.18.1",
+     "puppeteer": "26.0.0",
      "semver": "^7.7.4",
      "sinon": "^22.0.0",
      "typescript": "npm:@typescript/typescript6@^6.0.2",
@@ -244,17 +234,17 @@
  ],
  "stats": {
   "files": 428,
-  "bytes": 15162300,
+  "bytes": 15202280,
   "by_kind": {
    "binary": 2,
    "config": 38,
-   "js": 314,
+   "js": 315,
    "markdown": 33,
-   "other": 41
+   "other": 40
   },
   "vendored_files": 0,
   "plugins": 1,
-  "components": 13
+  "components": 12
  },
  "findings": [
   {
@@ -418,26 +408,6 @@
    "effective_severity": "low"
   },
   {
-   "rule_id": "GIT-SUBMODULES",
-   "title": "Withheld",
-   "severity": "low",
-   "category": "supply-chain",
-   "path": "",
-   "line": null,
-   "snippet": "fp:ae64326c39032e6e",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "high",
-   "id": "F-009",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "low"
-  },
-  {
    "rule_id": "NPM-INSTALL-SCRIPT",
    "title": "Withheld",
    "severity": "low",
@@ -451,7 +421,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-010",
+   "id": "F-009",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -471,7 +441,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-011",
+   "id": "F-010",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -491,7 +461,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-012",
+   "id": "F-011",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -511,7 +481,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-013",
+   "id": "F-012",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -531,7 +501,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-014",
+   "id": "F-013",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -551,7 +521,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-015",
+   "id": "F-014",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -571,7 +541,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-016",
+   "id": "F-015",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -591,7 +561,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-017",
+   "id": "F-016",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -611,7 +581,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-018",
+   "id": "F-017",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -631,7 +601,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-019",
+   "id": "F-018",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -651,7 +621,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-020",
+   "id": "F-019",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -671,7 +641,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-021",
+   "id": "F-020",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -682,7 +652,7 @@
   "auto_runs": [
    {
     "when": "session start",
-    "what": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.14.0",
+    "what": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.15.0",
     "type": "MCP server",
     "plugin": "chrome-devtools-mcp",
     "file": ".claude-plugin/plugin.json"
@@ -692,7 +662,7 @@
    {
     "name": "chrome-devtools",
     "kind": "MCP server",
-    "launch": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.14.0",
+    "launch": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.15.0",
     "file": ".claude-plugin/plugin.json"
    }
   ],
@@ -739,9 +709,6 @@
    ],
    "OUTPUT_PATH": [
     "scripts/generate-cli.ts"
-   ],
-   "SPARSE_CHECKOUT_PATTERNS": [
-    "scripts/prepare.ts"
    ]
   },
   "path_executables": [],
@@ -762,19 +729,19 @@
   "surveillance": 0,
   "prompt-injection": 1,
   "permissions": 0,
-  "supply-chain": 4,
+  "supply-chain": 3,
   "integrity": 2,
   "impersonation": 0,
   "vulnerable-dependency": 0
  },
  "notes": [],
  "metadata": {
-  "stars": 60087,
-  "forks": 4847,
-  "open_issues": 87,
+  "stars": 60405,
+  "forks": 4858,
+  "open_issues": 75,
   "contributors": "100+",
   "created_at": "2025-09-11T10:39:55Z",
-  "pushed_at": "2026-12-01T22:57:17Z",
+  "pushed_at": "2026-12-03T15:55:33Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",
@@ -788,15 +755,15 @@
  "verdict": {
   "level": "review",
   "label": "Review before installing",
-  "score": 51,
+  "score": 50,
   "counts": {
    "critical": 0,
    "high": 2,
    "medium": 3,
-   "low": 6,
+   "low": 5,
    "info": 10
   },
-  "active": 21,
+  "active": 20,
   "dismissed": 0,
   "injection_guard": true,
   "reasons": []
@@ -805,9 +772,9 @@
   "disable-plugin",
   "rotate-secret",
   "deny-secret-reads",
-  "pin-commit",
   "review-before-run",
   "pin-mcp-version",
+  "pin-commit",
   "sandbox-bash",
   "deny-network-bash",
   "check-persistence",

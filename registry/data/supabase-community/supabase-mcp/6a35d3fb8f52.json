@@ -6,14 +6,14 @@
   "url": "https://github.com/supabase-community/supabase-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "a603b3a867fe7ef8ab5428b296110ca1d011912b",
+  "commit": "6a35d3fb8f52df30c4a8b0eb7d254324dbd89485",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-02T00:16:12+00:00",
+ "generated_at": "2026-12-04T06:18:07+00:00",
  "plugins": [
   {
-   "name": "supabase-community__supabase-mcp@a603b3a867fe",
+   "name": "supabase-community__supabase-mcp@6a35d3fb8f52",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "supabase-community__supabase-mcp@a603b3a867fe",
+   "name": "supabase-community__supabase-mcp@6a35d3fb8f52",
    "path": ".",
-   "plugin": "supabase-community__supabase-mcp@a603b3a867fe",
+   "plugin": "supabase-community__supabase-mcp@6a35d3fb8f52",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -258,11 +258,11 @@
   }
  ],
  "stats": {
-  "files": 269,
-  "bytes": 3095387,
+  "files": 274,
+  "bytes": 3189995,
   "by_kind": {
    "config": 28,
-   "js": 203,
+   "js": 208,
    "markdown": 14,
    "other": 23,
    "shell": 1
@@ -457,9 +457,6 @@
   "auto_runs": [],
   "processes": [],
   "hosts": {
-   "127.0.0.1": [
-    "packages/mcp-server-supabase/src/transports/local-http-entry.ts"
-   ],
    "actixlblmrqglneypada.supabase.co": [
     "packages/mcp-server-supabase/src/platform/feedback.ts"
    ],
@@ -524,12 +521,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 3032,
-  "forks": 451,
-  "open_issues": 123,
-  "contributors": "44",
+  "stars": 3033,
+  "forks": 455,
+  "open_issues": 129,
+  "contributors": "45",
   "created_at": "2024-12-20T23:52:42Z",
-  "pushed_at": "2026-12-01T18:26:41Z",
+  "pushed_at": "2026-12-04T06:15:27Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

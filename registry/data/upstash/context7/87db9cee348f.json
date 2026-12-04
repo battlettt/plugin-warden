@@ -6,14 +6,14 @@
   "url": "https://github.com/upstash/context7",
   "ref": null,
   "subdir": null,
-  "commit": "51ccead2e791f5276438e7483903351785074cec",
+  "commit": "87db9cee348f295c711a792586430bc3861e228d",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-02T00:13:47+00:00",
+ "generated_at": "2026-12-04T06:15:50+00:00",
  "plugins": [
   {
-   "name": "upstash__context7@51ccead2e791",
+   "name": "upstash__context7@87db9cee348f",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -37,9 +37,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "upstash__context7@51ccead2e791",
+   "name": "upstash__context7@87db9cee348f",
    "path": ".",
-   "plugin": "upstash__context7@51ccead2e791",
+   "plugin": "upstash__context7@87db9cee348f",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -49,7 +49,7 @@
    "kind": "skill",
    "name": "context7-cli",
    "path": "skills/context7-cli/SKILL.md",
-   "plugin": "upstash__context7@51ccead2e791",
+   "plugin": "upstash__context7@87db9cee348f",
    "trigger": "",
    "details": {
     "description": "Use the ctx7 CLI to fetch library documentation and configure Context7 MCP. Activate when the user mentions \"ctx7\" or \"context7\", needs current docs for any library, or needs to set up Context7 for th"
@@ -59,7 +59,7 @@
    "kind": "skill",
    "name": "context7-mcp",
    "path": "skills/context7-mcp/SKILL.md",
-   "plugin": "upstash__context7@51ccead2e791",
+   "plugin": "upstash__context7@87db9cee348f",
    "trigger": "",
    "details": {
     "description": "This skill should be used when the user asks about libraries, frameworks, API references, or needs code examples. Activates for setup questions, code generation involving libraries, or mentions of spe"
@@ -69,7 +69,7 @@
    "kind": "skill",
    "name": "find-docs",
    "path": "skills/find-docs/SKILL.md",
-   "plugin": "upstash__context7@51ccead2e791",
+   "plugin": "upstash__context7@87db9cee348f",
    "trigger": "",
    "details": {
     "description": ">- Retrieves up-to-date documentation, API references, and code examples for any developer technology. Use this skill whenever the user asks about a specific library, framework, SDK, CLI tool, or clou"
@@ -536,13 +536,13 @@
   }
  ],
  "stats": {
-  "files": 654,
-  "bytes": 28164618,
+  "files": 660,
+  "bytes": 28233630,
   "by_kind": {
    "binary": 131,
    "config": 65,
-   "js": 220,
-   "markdown": 204,
+   "js": 225,
+   "markdown": 205,
    "other": 34
   },
   "vendored_files": 0,
@@ -1255,12 +1255,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 65756,
-  "forks": 3296,
-  "open_issues": 70,
+  "stars": 65853,
+  "forks": 3307,
+  "open_issues": 84,
   "contributors": "100+",
   "created_at": "2025-03-26T23:40:39Z",
-  "pushed_at": "2026-12-01T14:02:22Z",
+  "pushed_at": "2026-12-03T17:01:26Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

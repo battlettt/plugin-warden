@@ -131,6 +131,16 @@
    "auto_runs": 0,
    "files": 664,
    "tool_version": "0.3.0"
+  },
+  {
+   "commit": "0286aedb142e27b60286b444f494cb9dfa47f870",
+   "scanned_at": "2026-12-04T06:20:34+00:00",
+   "level": "caution",
+   "score": 11,
+   "reviewed": false,
+   "auto_runs": 0,
+   "files": 664,
+   "tool_version": "0.3.0"
   }
  ]
 }

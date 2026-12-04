@@ -6,14 +6,14 @@
   "url": "https://github.com/qdrant/mcp-server-qdrant",
   "ref": null,
   "subdir": null,
-  "commit": "a72a777d2214337f74aa820a5996eb7c0f038a47",
+  "commit": "f161fe03b3f577dfae09d999039d57f76e6ff216",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-27T15:33:21+00:00",
+ "generated_at": "2026-12-04T06:20:10+00:00",
  "plugins": [
   {
-   "name": "qdrant__mcp-server-qdrant@a72a777d2214",
+   "name": "qdrant__mcp-server-qdrant@f161fe03b3f5",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "qdrant__mcp-server-qdrant@a72a777d2214",
+   "name": "qdrant__mcp-server-qdrant@f161fe03b3f5",
    "path": ".",
-   "plugin": "qdrant__mcp-server-qdrant@a72a777d2214",
+   "plugin": "qdrant__mcp-server-qdrant@f161fe03b3f5",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -58,13 +58,13 @@
   }
  ],
  "stats": {
-  "files": 41,
-  "bytes": 1000466,
+  "files": 43,
+  "bytes": 1013878,
   "by_kind": {
    "config": 8,
    "markdown": 3,
    "other": 6,
-   "python": 24
+   "python": 26
   },
   "vendored_files": 0,
   "plugins": 1,
@@ -143,12 +143,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 1579,
-  "forks": 310,
-  "open_issues": 63,
+  "stars": 1582,
+  "forks": 313,
+  "open_issues": 59,
   "contributors": "16",
   "created_at": "2024-12-02T12:07:39Z",
-  "pushed_at": "2026-11-27T14:56:26Z",
+  "pushed_at": "2026-12-04T00:13:00Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",
