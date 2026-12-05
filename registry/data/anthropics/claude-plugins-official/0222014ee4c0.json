@@ -6,11 +6,11 @@
   "url": "https://github.com/anthropics/claude-plugins-official",
   "ref": null,
   "subdir": null,
-  "commit": "6a2c7ba960b7d37968f4ed4ea58487ce9989b4dc",
+  "commit": "0222014ee4c005916dd3662a736fa3d0409b89ab",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-02T00:02:48+00:00",
+ "generated_at": "2026-12-05T14:32:42+00:00",
  "plugins": [
   {
    "name": "asana",
@@ -163,7 +163,7 @@
    "name": "code-modernization",
    "path": "plugins/code-modernization",
    "source": "manifest",
-   "version": "1.1.0",
+   "version": "1.2.0",
    "description": "Guided modernization for any legacy codebase: start with /modernize, get an assessment, an interactive map, the business rules mined from the code, and a plan you approve, then an upgrade, a rewrite or a rebuild with independent proof that the new code behaves like the old. Includes security hardening, a one-page report, specialist agents, and an optional live progress pane (early access)."
   },
   {
@@ -373,7 +373,7 @@
    "name": "security-guidance",
    "path": "plugins/security-guidance",
    "source": "manifest",
-   "version": "2.0.21",
+   "version": "2.0.23",
    "description": "Security review for Claude-generated code. Pattern-based warnings on edits, LLM-powered diff review on Stop, and an agentic commit reviewer that catches injection, XSS, SSRF, hardcoded secrets, and 25+ other vulnerability classes."
   },
   {
@@ -1756,7 +1756,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "description": "Guided modernization for any legacy codebase: start with /modernize, get an assessment, an interactive map, the business rules mined from the code, and a plan you approve, then an upgrade, a rewrite or a rebuild with independent proof that the new code behaves like the old. Includes security hardening, a one-page report, specialist agents, and an optional live progress pane (early access).",
     "author": {
      "name": "Anthropic",
@@ -3465,7 +3465,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "2.0.21",
+    "version": "2.0.23",
     "description": "Security review for Claude-generated code. Pattern-based warnings on edits, LLM-powered diff review on Stop, and an agentic commit reviewer that catches injection, XSS, SSRF, hardcoded secrets, and 25+ other vulnerability classes.",
     "author": {
      "name": "David Dworken",
@@ -3853,11 +3853,13 @@
       "description": "Agentforce Agent Development Life Cycle \u2014 author, discover, scaffold, deploy, test, and optimize .agent files",
       "category": "development",
       "source": {
-       "source": "url",
-       "url": "https://github.com/SalesforceAIResearch/agentforce-adlc.git",
-       "sha": "09bf1539d41f9ff355ba3eb5d05d4a75813423bb"
+       "source": "git-subdir",
+       "url": "https://github.com/forcedotcom/sf-skills.git",
+       "path": "plugins/builder/agentforce-adlc",
+       "ref": "main",
+       "sha": "4bbae5c421e51b40e4169afa72c4496372a602a7"
       },
-      "homepage": "https://github.com/SalesforceAIResearch/agentforce-adlc"
+      "homepage": "https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/agentforce-adlc"
      },
      {
       "name": "ai-plugins",
@@ -6259,7 +6261,7 @@
        "url": "https://github.com/mondaycom/mcp.git",
        "path": "plugins/monday-crm",
        "ref": "master",
-       "sha": "8fdc0b4af07a4b7e1059ca3f8320d64968737b8e"
+       "sha": "1261f96cd447d814107ef3496341502c9486d53d"
       },
       "homepage": "https://monday.com"
      },
@@ -6301,7 +6303,7 @@
        "url": "https://github.com/neondatabase/agent-skills.git",
        "path": "plugins/neon-postgres",
        "ref": "main",
-       "sha": "827249744ed96416d799b68fb6bf033f4068b18a"
+       "sha": "a41ede6bd5f3d90b7dfd963283675d386558bee7"
       },
       "homepage": "https://github.com/neondatabase/agent-skills/tree/main/plugins/neon-postgres"
      },
@@ -7235,7 +7237,7 @@
      {
       "name": "security-guidance",
       "description": "Security review for Claude-generated code. Pattern-based warnings on edits, LLM-powered diff review on Stop, and an agentic commit reviewer that catches injection, XSS, SSRF, hardcoded secrets, and 25+ other vulnerability classes.",
-      "version": "2.0.21",
+      "version": "2.0.23",
       "author": {
        "name": "Anthropic",
        "email": "support@anthropic.com"
@@ -7400,7 +7402,7 @@
       "source": {
        "source": "url",
        "url": "https://github.com/slackapi/slack-mcp-plugin.git",
-       "sha": "ad6be88096678812c448b0279390b4d25bce0164"
+       "sha": "6ea15dfc0ae807d72ee61e780ec99e1376d2b095"
       },
       "homepage": "https://github.com/slackapi/slack-mcp-plugin/tree/main"
      },
@@ -8208,15 +8210,15 @@
   }
  ],
  "stats": {
-  "files": 938,
-  "bytes": 19777579,
+  "files": 953,
+  "bytes": 20060302,
   "by_kind": {
    "binary": 21,
    "config": 101,
    "js": 126,
    "markdown": 360,
    "other": 70,
-   "python": 236,
+   "python": 251,
    "shell": 24
   },
   "vendored_files": 0,
@@ -12536,6 +12538,7 @@
    ],
    "cookies": [
     "plugins/claude-security/scripts/sandbox.py",
+    "plugins/security-guidance/hooks/crypto_patterns.py",
     "plugins/security-guidance/hooks/llm.py"
    ],
    ".claude/settings": [
@@ -12661,15 +12664,15 @@
   "vulnerable-dependency": 0
  },
  "notes": [
-  "260 marketplace plugin(s) live in other repositories and were not scanned here: 42crunch-api-security-testing (https://github.com/42Crunch-AI/claude-plugins.git); adobe-for-creativity (https://github.com/adobe/skills.git); agentforce-adlc (https://github.com/SalesforceAIResearch/agentforce-adlc.git); ai-plugins (https://github.com/endorlabs/ai-plugins.git); aikido (https://github.com/AikidoSec/aikido-claude-plugin.git); airtable (https://github.com/Airtable/skills.git); airwallex-agentos (https://github.com/airwallex/airwallex-marketplace.git); aiven (https://github.com/aiven/aiven-ai-plugins.git); alloydb (https://github.com/gemini-cli-extensions/alloydb.git); alloydb-omni (https://github.com/gemini-cli-extensions/alloydb-omni.git); altimate-code (https://github.com/AltimateAI/altimate-claude-plugin.git); amazon-location-service (https://github.com/awslabs/agent-plugins.git); amd-skills (https://github.com/amd/skills.git); amplitude (https://github.com/amplitude/mcp-marketplace.git); apollo (https://github.com/apolloio/apollo-mcp-plugin.git)"
+  "260 marketplace plugin(s) live in other repositories and were not scanned here: 42crunch-api-security-testing (https://github.com/42Crunch-AI/claude-plugins.git); adobe-for-creativity (https://github.com/adobe/skills.git); agentforce-adlc (https://github.com/forcedotcom/sf-skills.git); ai-plugins (https://github.com/endorlabs/ai-plugins.git); aikido (https://github.com/AikidoSec/aikido-claude-plugin.git); airtable (https://github.com/Airtable/skills.git); airwallex-agentos (https://github.com/airwallex/airwallex-marketplace.git); aiven (https://github.com/aiven/aiven-ai-plugins.git); alloydb (https://github.com/gemini-cli-extensions/alloydb.git); alloydb-omni (https://github.com/gemini-cli-extensions/alloydb-omni.git); altimate-code (https://github.com/AltimateAI/altimate-claude-plugin.git); amazon-location-service (https://github.com/awslabs/agent-plugins.git); amd-skills (https://github.com/amd/skills.git); amplitude (https://github.com/amplitude/mcp-marketplace.git); apollo (https://github.com/apolloio/apollo-mcp-plugin.git)"
  ],
  "metadata": {
-  "stars": 48911,
-  "forks": 5166,
-  "open_issues": 1349,
+  "stars": 49192,
+  "forks": 5206,
+  "open_issues": 1360,
   "contributors": "49",
   "created_at": "2025-11-20T18:36:20Z",
-  "pushed_at": "2026-12-01T23:39:56Z",
+  "pushed_at": "2026-12-05T07:29:06Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

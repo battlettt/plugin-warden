@@ -6,14 +6,14 @@
   "url": "https://github.com/github/github-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "9b7b2007fe2062f6ecc4e39b25404eac60f5f5da",
+  "commit": "0f01201313c2858dd127010aa04262747054463c",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-02T00:13:27+00:00",
+ "generated_at": "2026-12-05T14:44:03+00:00",
  "plugins": [
   {
-   "name": "github__github-mcp-server@9b7b2007fe20",
+   "name": "github__github-mcp-server@0f01201313c2",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "github__github-mcp-server@9b7b2007fe20",
+   "name": "github__github-mcp-server@0f01201313c2",
    "path": ".",
-   "plugin": "github__github-mcp-server@9b7b2007fe20",
+   "plugin": "github__github-mcp-server@0f01201313c2",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -259,7 +259,7 @@
  ],
  "stats": {
   "files": 751,
-  "bytes": 7700959,
+  "bytes": 7701761,
   "by_kind": {
    "binary": 64,
    "code": 342,
@@ -475,12 +475,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 34903,
-  "forks": 5460,
-  "open_issues": 498,
+  "stars": 34992,
+  "forks": 5476,
+  "open_issues": 501,
   "contributors": "100+",
   "created_at": "2025-03-04T16:42:04Z",
-  "pushed_at": "2026-12-01T16:25:14Z",
+  "pushed_at": "2026-12-04T13:47:15Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

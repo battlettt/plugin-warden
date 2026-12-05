@@ -6,11 +6,11 @@
   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
   "ref": null,
   "subdir": null,
-  "commit": "9ef93c0d87e466c23a5352ca0bc59f10c5fcca9f",
+  "commit": "d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-03T05:29:30+00:00",
+ "generated_at": "2026-12-05T14:43:23+00:00",
  "plugins": [
   {
    "name": "ui-ux-pro-max",
@@ -216,6 +216,7 @@
      "evaluate:relevance:held-out": "cd .. && node cli/scripts/run-python.mjs scripts/evaluate-relevance.py --split held_out",
      "smoke:domains": "cd .. && bash scripts/smoke-domains.sh",
      "smoke:stacks": "cd .. && bash scripts/smoke-stacks.sh",
+     "smoke:tarball": "node scripts/smoke-tarball.mjs",
      "verify:data": "npm run validate:csv && npm run validate:semantic && npm run validate:agent-guide && npm run validate:catalog-summary && npm run test:python && npm run evaluate:relevance && npm run smoke:domains && npm run smoke:stacks && npm run check:assets",
      "typecheck": "tsc --noEmit",
      "prepublishOnly": "npm run sync:assets && npm run verify:data && npm run typecheck && npm run build"
@@ -348,15 +349,15 @@
   }
  ],
  "stats": {
-  "files": 775,
-  "bytes": 23425166,
+  "files": 787,
+  "bytes": 23648544,
   "by_kind": {
    "binary": 62,
    "config": 126,
-   "js": 78,
-   "markdown": 155,
+   "js": 79,
+   "markdown": 157,
    "other": 196,
-   "python": 154,
+   "python": 163,
    "shell": 4
   },
   "vendored_files": 0,
@@ -976,12 +977,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 157753,
-  "forks": 16625,
-  "open_issues": 90,
+  "stars": 159134,
+  "forks": 16756,
+  "open_issues": 88,
   "contributors": "100+",
   "created_at": "2025-11-30T11:36:31Z",
-  "pushed_at": "2026-12-03T01:06:41Z",
+  "pushed_at": "2026-12-05T13:06:21Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

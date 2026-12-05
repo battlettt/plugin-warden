@@ -6,14 +6,14 @@
   "url": "https://github.com/redis/mcp-redis",
   "ref": null,
   "subdir": null,
-  "commit": "75fd57c0df9125fedcc44e80b44894efc5bbc329",
+  "commit": "047ef515446a679ffa0b5901b720c54fed6e5b65",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-30T17:26:30+00:00",
+ "generated_at": "2026-12-05T14:49:04+00:00",
  "plugins": [
   {
-   "name": "redis__mcp-redis@75fd57c0df91",
+   "name": "redis__mcp-redis@047ef515446a",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -27,9 +27,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "redis__mcp-redis@75fd57c0df91",
+   "name": "redis__mcp-redis@047ef515446a",
    "path": ".",
-   "plugin": "redis__mcp-redis@75fd57c0df91",
+   "plugin": "redis__mcp-redis@047ef515446a",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -47,19 +47,39 @@
   }
  ],
  "stats": {
-  "files": 64,
-  "bytes": 995838,
+  "files": 66,
+  "bytes": 1030476,
   "by_kind": {
    "config": 8,
    "markdown": 2,
    "other": 6,
-   "python": 48
+   "python": 50
   },
   "vendored_files": 0,
   "plugins": 1,
   "components": 2
  },
  "findings": [
+  {
+   "rule_id": "EXFIL-CORRELATED",
+   "title": "Withheld",
+   "severity": "low",
+   "category": "exfiltration",
+   "path": "",
+   "line": null,
+   "snippet": "fp:f30578acf9c0468c",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-001",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "low"
+  },
   {
    "rule_id": "ENV-DUMP",
    "title": "Withheld",
@@ -74,7 +94,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-001",
+   "id": "F-002",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -104,6 +124,9 @@
    ],
    "REDIS_ENTRAID_TOKEN_REQUEST_EXECUTION_TIMEOUT_MS": [
     "src/common/config.py"
+   ],
+   "MCP_HTTP_AUTH_TOKEN": [
+    "src/common/config.py"
    ]
   },
   "path_executables": [],
@@ -112,7 +135,7 @@
  "coverage": {
   "auto-execution": 0,
   "remote-code": 0,
-  "exfiltration": 0,
+  "exfiltration": 1,
   "network": 0,
   "credentials": 1,
   "secrets": 0,
@@ -131,12 +154,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 645,
-  "forks": 126,
-  "open_issues": 4,
-  "contributors": "32",
+  "stars": 648,
+  "forks": 128,
+  "open_issues": 7,
+  "contributors": "33",
   "created_at": "2025-04-02T08:42:13Z",
-  "pushed_at": "2026-11-29T23:52:41Z",
+  "pushed_at": "2026-12-04T12:51:38Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",
@@ -150,20 +173,21 @@
  "verdict": {
   "level": "low",
   "label": "Low risk",
-  "score": 0,
+  "score": 1,
   "counts": {
    "critical": 0,
    "high": 0,
    "medium": 0,
-   "low": 0,
+   "low": 1,
    "info": 1
   },
-  "active": 1,
+  "active": 2,
   "dismissed": 0,
   "injection_guard": false,
   "reasons": []
  },
  "recommended_precautions": [
+  "disable-plugin",
   "deny-secret-reads",
   "sandbox-bash"
  ],

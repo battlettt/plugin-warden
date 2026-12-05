@@ -6,11 +6,11 @@
   "url": "https://github.com/ruvnet/claude-flow",
   "ref": null,
   "subdir": null,
-  "commit": "d76790119134fe82d847e0ebced8fa16389cdbd7",
+  "commit": "c2949a38abfbcd697aceec44a28e2aab90bdbe99",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-02T00:09:19+00:00",
+ "generated_at": "2026-12-05T14:38:35+00:00",
  "plugins": [
   {
    "name": "claude-flow",
@@ -191,7 +191,7 @@
    "name": "ruflo-intelligence",
    "path": "plugins/ruflo-intelligence",
    "source": "manifest",
-   "version": "0.6.1",
+   "version": "0.6.2",
    "description": "User-facing surface for Ruflo's self-learning system: 6 neural_* + 10 hooks_intelligence_* + 6 routing/meta hooks + 3 hooks_model-* + 4 SONA/MicroLoRA tools (29 total). Implements the 4-step pipeline (RETRIEVE \u2192 JUDGE \u2192 DISTILL \u2192 CONSOLIDATE) and IPFS-based cross-project pattern transfer."
   },
   {
@@ -3502,7 +3502,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.6.1",
+    "version": "0.6.2",
     "description": "User-facing surface for Ruflo's self-learning system: 6 neural_* + 10 hooks_intelligence_* + 6 routing/meta hooks + 3 hooks_model-* + 4 SONA/MicroLoRA tools (29 total). Implements the 4-step pipeline (RETRIEVE \u2192 JUDGE \u2192 DISTILL \u2192 CONSOLIDATE) and IPFS-based cross-project pattern transfer.",
     "author": {
      "name": "ruvnet",
@@ -8814,7 +8814,7 @@
      "package:rvf": "bash src/scripts/package-rvf.sh"
     },
     "dependencies": {
-     "@claude-flow/cli": "3.82.0"
+     "@claude-flow/cli": "3.82.1"
     },
     "devDependencies": {},
     "bin": {
@@ -10599,15 +10599,15 @@
   }
  ],
  "stats": {
-  "files": 9195,
-  "bytes": 169701636,
+  "files": 9214,
+  "bytes": 169827337,
   "by_kind": {
    "binary": 169,
    "code": 39,
    "config": 855,
-   "js": 5129,
-   "markdown": 2317,
-   "other": 465,
+   "js": 5142,
+   "markdown": 2319,
+   "other": 469,
    "python": 11,
    "shell": 210
   },
@@ -30745,6 +30745,7 @@
   "hosts": {
    "127.0.0.1": [
     "ruflo/src/mcp-bridge/test-runtime-security.mjs",
+    "ruflo/src/mcp-bridge/test-tool-policy.mjs",
     "v3/@claude-flow/cli/src/mcp-tools/browser-intent-tools.ts"
    ],
    "a.example": [
@@ -31700,12 +31701,12 @@
   "3 marketplace plugin(s) live in other repositories and were not scanned here: agentic-qe-fleet (https://github.com/proffesor-for-testing/agentic-qe.git); agentdb (https://github.com/ruvnet/agentdb.git); agentic-flow (https://github.com/ruvnet/agentic-flow.git)"
  ],
  "metadata": {
-  "stars": 82749,
-  "forks": 9750,
-  "open_issues": 582,
+  "stars": 82892,
+  "forks": 9778,
+  "open_issues": 593,
   "contributors": "98",
   "created_at": "2025-06-02T21:24:20Z",
-  "pushed_at": "2026-12-01T23:38:11Z",
+  "pushed_at": "2026-12-05T07:36:58Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",

@@ -6,17 +6,17 @@
   "url": "https://github.com/vercel/vercel-plugin",
   "ref": null,
   "subdir": null,
-  "commit": "cd52717804e50083ab9060d63ae1cb09312f6d9d",
+  "commit": "6364ee41088f127fc88e96b130869d8e0247c659",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-02T00:13:18+00:00",
+ "generated_at": "2026-12-05T14:43:38+00:00",
  "plugins": [
   {
    "name": "vercel",
    "path": ".",
    "source": "manifest",
-   "version": "0.57.3",
+   "version": "0.58.0",
    "description": "Build and deploy web apps and agents"
   }
  ],
@@ -28,7 +28,7 @@
   "marketplace": 1,
   "mcp_server": 1,
   "package": 1,
-  "skill": 56
+  "skill": 57
  },
  "components": [
   {
@@ -39,7 +39,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.57.3",
+    "version": "0.58.0",
     "description": "Build and deploy web apps and agents",
     "author": {
      "name": "Vercel",
@@ -551,6 +551,16 @@
   },
   {
    "kind": "skill",
+   "name": "vercel-ci",
+   "path": "skills/vercel-ci/SKILL.md",
+   "plugin": "vercel",
+   "trigger": "",
+   "details": {
+    "description": "\"Vercel CI guidance: run the Turborepo tasks tagged `ci` in turbo.json on every git push to GitHub, with affected-task selection, Vercel Remote Cache, and per-task compute. Covers enabling a repositor"
+   }
+  },
+  {
+   "kind": "skill",
    "name": "vercel-cli",
    "path": "skills/vercel-cli/SKILL.md",
    "plugin": "vercel",
@@ -842,18 +852,18 @@
   }
  ],
  "stats": {
-  "files": 538,
-  "bytes": 3597834,
+  "files": 543,
+  "bytes": 3649499,
   "by_kind": {
    "binary": 1,
    "config": 33,
-   "js": 142,
-   "markdown": 315,
-   "other": 47
+   "js": 143,
+   "markdown": 318,
+   "other": 48
   },
   "vendored_files": 0,
   "plugins": 1,
-  "components": 73
+  "components": 74
  },
  "findings": [
   {
@@ -1635,6 +1645,26 @@
    "agent_severity": null,
    "rationale": "",
    "effective_severity": "info"
+  },
+  {
+   "rule_id": "RCE-UNPINNED-RUNNER",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "supply-chain",
+   "path": "",
+   "line": null,
+   "snippet": "fp:0b60111eb74e7952",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-040",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
   }
  ],
  "surface": {
@@ -1742,19 +1772,19 @@
   "surveillance": 0,
   "prompt-injection": 24,
   "permissions": 2,
-  "supply-chain": 4,
+  "supply-chain": 5,
   "integrity": 0,
   "impersonation": 0,
   "vulnerable-dependency": 0
  },
  "notes": [],
  "metadata": {
-  "stars": 356,
-  "forks": 86,
-  "open_issues": 64,
-  "contributors": "54",
+  "stars": 360,
+  "forks": 88,
+  "open_issues": 71,
+  "contributors": "55",
   "created_at": "2026-03-04T16:46:22Z",
-  "pushed_at": "2026-12-01T17:59:06Z",
+  "pushed_at": "2026-12-04T18:29:29Z",
   "license": "NOASSERTION",
   "archived": false,
   "owner_type": "Organization",
@@ -1776,9 +1806,9 @@
    "high": 0,
    "medium": 7,
    "low": 6,
-   "info": 26
+   "info": 27
   },
-  "active": 39,
+  "active": 40,
   "dismissed": 0,
   "injection_guard": false,
   "reasons": []

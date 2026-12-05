@@ -6,14 +6,14 @@
   "url": "https://github.com/neondatabase/mcp-server-neon",
   "ref": null,
   "subdir": null,
-  "commit": "ce7d649a30682c59e38761118827ef5e214170c2",
+  "commit": "9fe264e1a869041be212eb2c29dad1feb75b48aa",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-03T05:35:23+00:00",
+ "generated_at": "2026-12-05T14:49:07+00:00",
  "plugins": [
   {
-   "name": "neondatabase__mcp-server-neon@ce7d649a3068",
+   "name": "neondatabase__mcp-server-neon@9fe264e1a869",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "neondatabase__mcp-server-neon@ce7d649a3068",
+   "name": "neondatabase__mcp-server-neon@9fe264e1a869",
    "path": ".",
-   "plugin": "neondatabase__mcp-server-neon@ce7d649a3068",
+   "plugin": "neondatabase__mcp-server-neon@9fe264e1a869",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -125,9 +125,9 @@
      "@keyv/serialize": "1.1.1",
      "@modelcontextprotocol/sdk": "1.25.3",
      "@modelcontextprotocol/server": "2.4.0",
-     "@neon/effect": "0.5.14",
-     "@neon/sdk": "7.20.0",
-     "@neon/tools": "2.21.5",
+     "@neon/effect": "0.5.15",
+     "@neon/sdk": "7.21.0",
+     "@neon/tools": "2.22.0",
      "@neondatabase/serverless": "1.0.0",
      "@opentelemetry/api": "1.9.1",
      "@segment/analytics-node": "2.2.1",
@@ -199,12 +199,12 @@
   }
  ],
  "stats": {
-  "files": 664,
-  "bytes": 6377906,
+  "files": 668,
+  "bytes": 6414893,
   "by_kind": {
    "binary": 52,
    "config": 21,
-   "js": 505,
+   "js": 509,
    "markdown": 45,
    "other": 41
   },
@@ -1930,6 +1930,9 @@
    "ANALYTICS_HOST_PATTERN": [
     "mcp/sentry/trace-filter.ts"
    ],
+   "REAUTHORIZE": [
+    "mcp/tools/grant-conflict.ts"
+   ],
    "REDACTED_SECRET": [
     "mcp/tools/grant-filter.ts",
     "mcp/utils/secrets.ts"
@@ -1960,12 +1963,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 667,
-  "forks": 133,
-  "open_issues": 59,
+  "stars": 669,
+  "forks": 134,
+  "open_issues": 57,
   "contributors": "27",
   "created_at": "2024-11-29T19:08:55Z",
-  "pushed_at": "2026-12-03T04:29:37Z",
+  "pushed_at": "2026-12-05T00:47:53Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",
