@@ -6,11 +6,11 @@
   "url": "https://github.com/anthropics/claude-plugins-official",
   "ref": null,
   "subdir": null,
-  "commit": "e599fbcef8b361848e833ec5e3f5de10f450dac7",
+  "commit": "669039194fe272fe458c3c112cb6441b6dcc25a2",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-03T05:19:47+00:00",
+ "generated_at": "2026-12-06T14:33:33+00:00",
  "plugins": [
   {
    "name": "asana",
@@ -135,7 +135,7 @@
    "name": "claude-code-setup",
    "path": "plugins/claude-code-setup",
    "source": "manifest",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "description": "Analyze codebases and recommend tailored Claude Code automations such as hooks, skills, MCP servers, and subagents."
   },
   {
@@ -373,7 +373,7 @@
    "name": "security-guidance",
    "path": "plugins/security-guidance",
    "source": "manifest",
-   "version": "2.0.21",
+   "version": "2.0.23",
    "description": "Security review for Claude-generated code. Pattern-based warnings on edits, LLM-powered diff review on Stop, and an agentic commit reviewer that catches injection, XSS, SSRF, hardcoded secrets, and 25+ other vulnerability classes."
   },
   {
@@ -1078,7 +1078,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Analyze codebases and recommend tailored Claude Code automations such as hooks, skills, MCP servers, and subagents.",
     "author": {
      "name": "Anthropic",
@@ -3465,7 +3465,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "2.0.21",
+    "version": "2.0.23",
     "description": "Security review for Claude-generated code. Pattern-based warnings on edits, LLM-powered diff review on Stop, and an agentic commit reviewer that catches injection, XSS, SSRF, hardcoded secrets, and 25+ other vulnerability classes.",
     "author": {
      "name": "David Dworken",
@@ -3853,11 +3853,13 @@
       "description": "Agentforce Agent Development Life Cycle \u2014 author, discover, scaffold, deploy, test, and optimize .agent files",
       "category": "development",
       "source": {
-       "source": "url",
-       "url": "https://github.com/SalesforceAIResearch/agentforce-adlc.git",
-       "sha": "09bf1539d41f9ff355ba3eb5d05d4a75813423bb"
+       "source": "git-subdir",
+       "url": "https://github.com/forcedotcom/sf-skills.git",
+       "path": "plugins/builder/agentforce-adlc",
+       "ref": "main",
+       "sha": "4bbae5c421e51b40e4169afa72c4496372a602a7"
       },
-      "homepage": "https://github.com/SalesforceAIResearch/agentforce-adlc"
+      "homepage": "https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/agentforce-adlc"
      },
      {
       "name": "ai-plugins",
@@ -6259,7 +6261,7 @@
        "url": "https://github.com/mondaycom/mcp.git",
        "path": "plugins/monday-crm",
        "ref": "master",
-       "sha": "8fdc0b4af07a4b7e1059ca3f8320d64968737b8e"
+       "sha": "1261f96cd447d814107ef3496341502c9486d53d"
       },
       "homepage": "https://monday.com"
      },
@@ -7235,7 +7237,7 @@
      {
       "name": "security-guidance",
       "description": "Security review for Claude-generated code. Pattern-based warnings on edits, LLM-powered diff review on Stop, and an agentic commit reviewer that catches injection, XSS, SSRF, hardcoded secrets, and 25+ other vulnerability classes.",
-      "version": "2.0.21",
+      "version": "2.0.23",
       "author": {
        "name": "Anthropic",
        "email": "support@anthropic.com"
@@ -8208,15 +8210,15 @@
   }
  ],
  "stats": {
-  "files": 941,
-  "bytes": 19860405,
+  "files": 953,
+  "bytes": 20061410,
   "by_kind": {
    "binary": 21,
    "config": 101,
    "js": 126,
    "markdown": 360,
    "other": 70,
-   "python": 239,
+   "python": 251,
    "shell": 24
   },
   "vendored_files": 0,
@@ -12536,6 +12538,7 @@
    ],
    "cookies": [
     "plugins/claude-security/scripts/sandbox.py",
+    "plugins/security-guidance/hooks/crypto_patterns.py",
     "plugins/security-guidance/hooks/llm.py"
    ],
    ".claude/settings": [
@@ -12661,15 +12664,15 @@
   "vulnerable-dependency": 0
  },
  "notes": [
-  "260 marketplace plugin(s) live in other repositories and were not scanned here: 42crunch-api-security-testing (https://github.com/42Crunch-AI/claude-plugins.git); adobe-for-creativity (https://github.com/adobe/skills.git); agentforce-adlc (https://github.com/SalesforceAIResearch/agentforce-adlc.git); ai-plugins (https://github.com/endorlabs/ai-plugins.git); aikido (https://github.com/AikidoSec/aikido-claude-plugin.git); airtable (https://github.com/Airtable/skills.git); airwallex-agentos (https://github.com/airwallex/airwallex-marketplace.git); aiven (https://github.com/aiven/aiven-ai-plugins.git); alloydb (https://github.com/gemini-cli-extensions/alloydb.git); alloydb-omni (https://github.com/gemini-cli-extensions/alloydb-omni.git); altimate-code (https://github.com/AltimateAI/altimate-claude-plugin.git); amazon-location-service (https://github.com/awslabs/agent-plugins.git); amd-skills (https://github.com/amd/skills.git); amplitude (https://github.com/amplitude/mcp-marketplace.git); apollo (https://github.com/apolloio/apollo-mcp-plugin.git)"
+  "260 marketplace plugin(s) live in other repositories and were not scanned here: 42crunch-api-security-testing (https://github.com/42Crunch-AI/claude-plugins.git); adobe-for-creativity (https://github.com/adobe/skills.git); agentforce-adlc (https://github.com/forcedotcom/sf-skills.git); ai-plugins (https://github.com/endorlabs/ai-plugins.git); aikido (https://github.com/AikidoSec/aikido-claude-plugin.git); airtable (https://github.com/Airtable/skills.git); airwallex-agentos (https://github.com/airwallex/airwallex-marketplace.git); aiven (https://github.com/aiven/aiven-ai-plugins.git); alloydb (https://github.com/gemini-cli-extensions/alloydb.git); alloydb-omni (https://github.com/gemini-cli-extensions/alloydb-omni.git); altimate-code (https://github.com/AltimateAI/altimate-claude-plugin.git); amazon-location-service (https://github.com/awslabs/agent-plugins.git); amd-skills (https://github.com/amd/skills.git); amplitude (https://github.com/amplitude/mcp-marketplace.git); apollo (https://github.com/apolloio/apollo-mcp-plugin.git)"
  ],
  "metadata": {
-  "stars": 49022,
-  "forks": 5184,
-  "open_issues": 1349,
+  "stars": 49279,
+  "forks": 5222,
+  "open_issues": 1362,
   "contributors": "49",
   "created_at": "2025-11-20T18:36:20Z",
-  "pushed_at": "2026-12-02T21:28:11Z",
+  "pushed_at": "2026-12-06T02:37:26Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

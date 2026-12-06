@@ -6,11 +6,11 @@
   "url": "https://github.com/grafana/mcp-grafana",
   "ref": null,
   "subdir": null,
-  "commit": "56298714ba3fcb351a315ce74254537bfa09c225",
+  "commit": "834f77563c10ce1751644c3a94d4c95ffaacd7a9",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-04T06:19:52+00:00",
+ "generated_at": "2026-12-06T14:37:48+00:00",
  "plugins": [
   {
    "name": "grafana",
@@ -122,7 +122,8 @@
     "ecosystem": "npm",
     "scripts": {
      "renderer": "node scripts/renderer.mjs",
-     "build": "pnpm run renderer && pnpm run build:lib && pnpm run build:apps",
+     "theme": "node scripts/theme.mjs",
+     "build": "pnpm run renderer && pnpm run theme --check && pnpm run build:lib && pnpm run build:apps",
      "build:lib": "vite build && tsc -p tsconfig.build.json",
      "build:apps": "pnpm run renderer && vite build --config viz-renderer.vite.config.ts && vite build --config grafana.vite.config.ts",
      "build:preview": "pnpm run renderer && vite build --config preview/vite.config.ts",
@@ -147,7 +148,7 @@
     "devDependencies": {
      "@grafana/data": "13.3.2",
      "@grafana/ui": "13.3.2",
-     "@grafana/viz-contract": "1.24.0",
+     "@grafana/viz-contract": "1.25.0",
      "@playwright/test": "1.65.1",
      "@testing-library/react": "16.3.3",
      "@testing-library/user-event": "^14.6.1",
@@ -197,15 +198,15 @@
   }
  ],
  "stats": {
-  "files": 836,
-  "bytes": 14273863,
+  "files": 848,
+  "bytes": 14445409,
   "by_kind": {
    "binary": 46,
-   "code": 403,
+   "code": 412,
    "config": 127,
-   "js": 130,
+   "js": 132,
    "markdown": 69,
-   "other": 41,
+   "other": 42,
    "python": 7,
    "shell": 13
   },
@@ -261,7 +262,7 @@
    "category": "obfuscation",
    "path": "",
    "line": null,
-   "snippet": "fp:d6de1c03be38b037",
+   "snippet": "fp:32f05279f47f1fe3",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -1271,12 +1272,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 3730,
-  "forks": 515,
-  "open_issues": 114,
+  "stars": 3736,
+  "forks": 516,
+  "open_issues": 119,
   "contributors": "100+",
   "created_at": "2024-12-24T15:44:23Z",
-  "pushed_at": "2026-12-04T00:42:53Z",
+  "pushed_at": "2026-12-05T23:58:05Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",
