@@ -9,6 +9,13 @@ warden scan obra/superpowers
 warden chat warden-reports/obra-superpowers-<commit>/
 ```
 
+For in-session protection inside Claude Code, install the drop-in `PreToolUse` hook or attach the zero-dependency stdio MCP server:
+
+```
+warden install-hook  # guard .claude/settings.json, .mcp.json and plugin/MCP installs live
+warden mcp           # read-only JSON-RPC 2.0 MCP server (also available as `warden-mcp`)
+```
+
 For a team, the same engine enforces a policy, watches for updates and produces audit evidence:
 
 ```
@@ -160,6 +167,10 @@ uv run warden harden warden-reports/<report-folder>/
 # List every check
 uv run warden rules
 
+# In-session Claude Code protection and MCP server
+uv run warden install-hook --project .       # or --global, --dry-run
+uv run warden mcp                            # or `warden-mcp`
+
 # Team commands (see "For teams" below)
 uv run warden init
 uv run warden check
@@ -180,6 +191,79 @@ Useful flags for `scan`:
 | `--open` | Open the HTML report |
 | `--no-external`, `--scanners gitleaks,semgrep` | Choose which external scanners run |
 | `--marketplace NAME` | Use the real plugin id in generated settings |
+
+## Claude Code PreToolUse hook
+
+Protect your active Claude Code session before a risky plugin, MCP server, or settings edit takes effect. `warden hook-check` reads the Claude Code `PreToolUse` JSON payload from stdin, runs Plugin Warden's fast static scanner (131 built-in checks) and your `warden-policy.toml` (if present), and returns a standard `hookSpecificOutput` JSON decision (`deny` or `ask` with cited rule IDs or policy violations) or exits silently for safe and unrelated tool calls. It never executes untrusted plugin code.
+
+Install the hook into your project or global settings with one idempotent command (existing hooks and settings are preserved):
+
+```bash
+uv run warden install-hook --project .       # merges into .claude/settings.json
+uv run warden install-hook --global          # merges into ~/.claude/settings.json
+uv run warden install-hook --dry-run         # preview merged JSON without writing
+```
+
+Or add the hook entry manually to `.claude/settings.json`:
+
+```json
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "warden hook-check"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+What `warden hook-check` intercepts:
+
+- **Plugin installs (`Bash`):** `claude plugin install`, `claude plugin add`, and `claude plugin marketplace add`. Local plugin directories are scanned immediately with the static engine; remote plugins are checked against `warden-policy.toml` (denying denied, unapproved, expired, or drifted entries) or flagged for confirmation when no policy exists.
+- **MCP server additions (`Bash`):** `claude mcp add`, `claude mcp add-json`, and direct `npx` / `uvx` / `bunx` launches of MCP server packages. Commands are staged as synthetic `.mcp.json` configs (and local scripts are scanned read-only) to catch unpinned runners (`RCE-UNPINNED-RUNNER`), cleartext HTTP servers (`MCP-CLEARTEXT`), inline shell payloads (`RCE-PIPE-SHELL`), and policy violations.
+- **Config edits (`Write`, `Edit`, `MultiEdit`, and shell redirections):** edits to `.claude/settings.json`, `.claude/settings.local.json`, `.mcp.json`, `hooks/hooks.json`, and plugin manifests are scanned in memory before the write lands, catching malicious hooks, `disableAllHooks: true`, `bypassPermissions`, unapproved `enabledPlugins`, and unpinned MCP entries.
+
+## MCP server
+
+Plugin Warden ships a zero-dependency JSON-RPC 2.0 stdio MCP server (`warden mcp` or the `warden-mcp` console script). It supports both newline-delimited JSON (NDJSON) and `Content-Length` framing (`initialize`, `notifications/initialized`, `ping`, `tools/list`, `tools/call`) and exposes three read-only tools:
+
+| Tool | What it does |
+|---|---|
+| `scan_local_plugin` | Runs the 131 built-in static checks on a local plugin, skill pack, or MCP server folder and returns the verdict, execution surface, findings, precautions, and settings snippet. Rejects remote URLs and never executes plugin code. |
+| `check_policy` | Evaluates a local plugin folder or a Claude Code project directory (`.claude/settings.json`, `.mcp.json`) against `warden-policy.toml` or built-in threshold defaults. Read-only and offline. |
+| `lookup_registry` | Queries the local public registry dataset (`registry/data/`) by exact `owner/repo`, keyword, or kind (`plugin`, `marketplace`, `mcp-server`, `skill-pack`), applying the registry's public disclosure rules. |
+
+Add Plugin Warden to `.mcp.json` (or Claude Code's user MCP config):
+
+```json
+{
+  "mcpServers": {
+    "plugin-warden": {
+      "command": "warden-mcp"
+    }
+  }
+}
+```
+
+Or run via `uv` directly from a local checkout:
+
+```json
+{
+  "mcpServers": {
+    "plugin-warden": {
+      "command": "uv",
+      "args": ["run", "--directory", "/path/to/plugin-warden", "warden", "mcp"]
+    }
+  }
+}
+```
 
 ## For teams
 
@@ -316,7 +400,7 @@ uvx ruff check src tests examples
 
 The deliberately malicious demo plugin is generated at test time (`tests/conftest.py`, or `examples/build_demo.py`) so its fake credentials never sit in the repository.
 
-289 tests: 287 offline (about 7 seconds) and 2 live. The offline suite covers target parsing and unsafe-URL rejection, inventory and trigger tracing, every rule family, a matching sample and a near-miss for each rule added in 0.3.0, the coverage benchmark (78 malicious samples that must be detected, 14 ordinary plugins that must stay below "review", 6 known evasions that must stay missed), context levels, scoring and the injection guard, HTML escaping (XSS), secret redaction, settings generation, the agent's tool validation and path guard (symlink escapes, `..` and `~`), the API-key-only environment, a scripted end-to-end triage run, the chat, and the CLI. For the team features it covers policy parsing and every violation code, pinned approvals, exceptions and their expiry, marketplace resolution, fail-closed behaviour, SARIF locations, report diffing (including code that only moved), the update watch, evidence pack signing, tamper detection and path scrubbing, the registry's publication rules, and the site (every page built, repository text escaped, no third-party resources, the interactive parts self-contained, and the Services page listing only what `registry/services.toml` says). The live tests run the real agent and chat against the demo plugin.
+311 tests: 309 offline (about 8 seconds) and 2 live. The offline suite covers target parsing and unsafe-URL rejection, inventory and trigger tracing, every rule family, a matching sample and a near-miss for each rule added in 0.3.0, the coverage benchmark (78 malicious samples that must be detected, 14 ordinary plugins that must stay below "review", 6 known evasions that must stay missed), context levels, scoring and the injection guard, HTML escaping (XSS), secret redaction, settings generation, the agent's tool validation and path guard (symlink escapes, `..` and `~`), the API-key-only environment, a scripted end-to-end triage run, the chat, and the CLI. It also covers the Claude Code `PreToolUse` hook (allow, ask, and deny paths across `Bash`, `Write`, `Edit`, and `MultiEdit`, policy enforcement, and idempotent `install-hook` merges) and live child-process stdio round-trips for the MCP server (`warden mcp` and `warden-mcp`) over both NDJSON and `Content-Length` framing across all three tools. For the team features it covers policy parsing and every violation code, pinned approvals, exceptions and their expiry, marketplace resolution, fail-closed behaviour, SARIF locations, report diffing (including code that only moved), the update watch, evidence pack signing, tamper detection and path scrubbing, the registry's publication rules, and the site (every page built, repository text escaped, no third-party resources, the interactive parts self-contained, and the Services page listing only what `registry/services.toml` says). The live tests run the real agent and chat against the demo plugin.
 
 ## License
 

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+import json
 import os
 import re
 import sys
@@ -18,7 +19,7 @@ from rich.markup import escape
 from rich.panel import Panel
 from rich.table import Table
 
-from . import __version__, cli_org, hardening, render, rules
+from . import __version__, cli_org, hardening, hook, mcp_server, render, rules
 from .acquire import TargetError
 from .policy import PolicyError
 from .report import Report
@@ -302,6 +303,60 @@ def cmd_installed(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_hook_check(args: argparse.Namespace) -> int:
+    raw = sys.stdin.read().strip()
+    if not raw:
+        return 0
+    try:
+        payload = json.loads(raw)
+    except json.JSONDecodeError:
+        return 0
+    decision = hook.evaluate_hook_payload(
+        payload,
+        project_dir=Path(args.project) if args.project else None,
+        policy_path=Path(args.policy) if args.policy else None,
+    )
+    out = decision.to_claude_output()
+    if out is not None:
+        sys.stdout.write(json.dumps(out) + "\n")
+        sys.stdout.flush()
+    return 0
+
+
+def cmd_install_hook(args: argparse.Namespace) -> int:
+    try:
+        res = hook.install_hook(
+            project_dir=Path(args.project) if args.project else None,
+            global_install=bool(args.global_install),
+            dry_run=bool(args.dry_run),
+            command=args.command_str,
+        )
+    except ValueError as exc:
+        err.print(f"[red]Could not install hook:[/] {escape(str(exc))}")
+        return 2
+
+    if args.dry_run:
+        err.print(f"[dim]Dry run ({res.status}): would update {res.path}[/]")
+        sys.stdout.write(json.dumps(res.settings, indent=2) + "\n")
+        return 0
+
+    if res.status == "already_installed":
+        console.print(f"[green]Hook already installed:[/] {res.path}")
+    elif res.status == "updated":
+        console.print(f"[green]Updated PreToolUse hook:[/] {res.path}")
+    else:
+        console.print(f"[green]Installed PreToolUse hook:[/] {res.path}")
+    return 0
+
+
+def cmd_mcp(args: argparse.Namespace) -> int:
+    server = mcp_server.MCPServer(
+        default_registry_dir=Path(args.registry) if args.registry else None,
+        default_policy_path=Path(args.policy) if args.policy else None,
+    )
+    return server.serve()
+
+
 def _agent_flags(p: argparse.ArgumentParser, effort: str, budget: float) -> None:
     p.add_argument("--model", default=os.environ.get("WARDEN_MODEL", "claude-opus-5-5"), help="Claude model for the agent (default claude-opus-5-5)")
     p.add_argument("--effort", default=effort, choices=["low", "medium", "high", "xhigh", "max"], help=f"reasoning effort (default {effort})")
@@ -360,6 +415,25 @@ def build_parser() -> argparse.ArgumentParser:
 
     rl = sub.add_parser("rules", help="list every check")
     rl.set_defaults(func=cmd_rules)
+
+    hc = sub.add_parser("hook-check", help="evaluate a Claude Code PreToolUse JSON payload from stdin")
+    hc.add_argument("--project", help="project directory override (default: payload cwd or current directory)")
+    hc.add_argument("--policy", help="policy file path (default: search upward for warden-policy.toml)")
+    hc.set_defaults(func=cmd_hook_check)
+
+    ih = sub.add_parser("install-hook", help="install Plugin Warden's PreToolUse hook into Claude Code settings")
+    scope = ih.add_mutually_exclusive_group()
+    scope.add_argument("--project", metavar="DIR", help="project directory for .claude/settings.json (default: current directory)")
+    scope.add_argument("--global", dest="global_install", action="store_true", help="install into ~/.claude/settings.json")
+    ih.add_argument("--dry-run", action="store_true", help="print merged settings JSON without writing to disk")
+    ih.add_argument("--command", dest="command_str", default=hook.DEFAULT_HOOK_COMMAND, help="hook command string (default: warden hook-check)")
+    ih.set_defaults(func=cmd_install_hook)
+
+    mc = sub.add_parser("mcp", help="run the read-only JSON-RPC 2.0 MCP server over stdio")
+    mc.add_argument("--registry", help="default registry directory containing data/ and targets.toml")
+    mc.add_argument("--policy", help="default policy file path for check_policy")
+    mc.set_defaults(func=cmd_mcp)
+
     cli_org.register(sub)
     return parser
 
