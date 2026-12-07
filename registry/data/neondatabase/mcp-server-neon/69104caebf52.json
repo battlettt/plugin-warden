@@ -6,14 +6,14 @@
   "url": "https://github.com/neondatabase/mcp-server-neon",
   "ref": null,
   "subdir": null,
-  "commit": "0286aedb142e27b60286b444f494cb9dfa47f870",
+  "commit": "69104caebf5203310dc1b334f0528ac114684fa4",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-04T06:20:34+00:00",
+ "generated_at": "2026-12-07T17:37:31+00:00",
  "plugins": [
   {
-   "name": "neondatabase__mcp-server-neon@0286aedb142e",
+   "name": "neondatabase__mcp-server-neon@69104caebf52",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "neondatabase__mcp-server-neon@0286aedb142e",
+   "name": "neondatabase__mcp-server-neon@69104caebf52",
    "path": ".",
-   "plugin": "neondatabase__mcp-server-neon@0286aedb142e",
+   "plugin": "neondatabase__mcp-server-neon@69104caebf52",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -118,7 +118,8 @@
      "test:e2e:live": "vitest run mcp/__tests__/live/*.e2e.test.ts",
      "test:e2e:web": "tsx scripts/e2e-setup.ts && playwright test",
      "test:ci": "pnpm test:unit && pnpm test:integration && pnpm test:e2e:mcp",
-     "test:e2e": "pnpm test:e2e:mcp && pnpm test:e2e:web"
+     "test:e2e": "pnpm test:e2e:mcp && pnpm test:e2e:web",
+     "smoke:prod": "tsx scripts/prod-smoke.ts"
     },
     "dependencies": {
      "@effect/opentelemetry": "4.1.4",
@@ -199,12 +200,12 @@
   }
  ],
  "stats": {
-  "files": 664,
-  "bytes": 6380562,
+  "files": 670,
+  "bytes": 6422236,
   "by_kind": {
    "binary": 52,
-   "config": 21,
-   "js": 505,
+   "config": 22,
+   "js": 510,
    "markdown": 45,
    "other": 41
   },
@@ -1841,6 +1842,9 @@
    "instagres.com": [
     "e2e/provision-oauth-db.ts"
    ],
+   "mcp.neon.tech": [
+    "scripts/prod-smoke.ts"
+   ],
    "neon.com": [
     "mcp/oauth/auth-complete-page.ts"
    ]
@@ -1930,9 +1934,15 @@
    "ANALYTICS_HOST_PATTERN": [
     "mcp/sentry/trace-filter.ts"
    ],
+   "REAUTHORIZE": [
+    "mcp/tools/grant-conflict.ts"
+   ],
    "REDACTED_SECRET": [
     "mcp/tools/grant-filter.ts",
     "mcp/utils/secrets.ts"
+   ],
+   "NEON_API_KEY": [
+    "scripts/prod-smoke.ts"
    ]
   },
   "path_executables": [],
@@ -1960,12 +1970,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 668,
-  "forks": 133,
+  "stars": 670,
+  "forks": 135,
   "open_issues": 57,
   "contributors": "27",
   "created_at": "2024-11-29T19:08:55Z",
-  "pushed_at": "2026-12-04T03:01:11Z",
+  "pushed_at": "2026-12-07T16:44:09Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

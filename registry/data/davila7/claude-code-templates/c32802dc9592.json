@@ -6,14 +6,14 @@
   "url": "https://github.com/davila7/claude-code-templates",
   "ref": null,
   "subdir": null,
-  "commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
+  "commit": "c32802dc95923c5862b12a462c96e61b5dc0ecd4",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-05T14:36:34+00:00",
+ "generated_at": "2026-12-07T17:23:48+00:00",
  "plugins": [
   {
-   "name": "davila7__claude-code-templates@e7d2e4b27ed6",
+   "name": "davila7__claude-code-templates@c32802dc9592",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -338,7 +338,7 @@
    "name": "gallery",
    "path": "cli-tool/components/mods/ui/gallery",
    "source": "manifest",
-   "version": "0.1.1",
+   "version": "0.1.2",
    "description": "/gallery opens a side pane of picture cards for the aitmpl.com catalog: Rising, This week and one tab per type. Each card is one button holding the component's share card picture, its name, type, unique installers this week and the week-on-week change; pressing it opens the detail with Install here (the fixed CLI argv, no shell, with a progress spinner), put the command in the prompt and open on aitmpl.com. Terminals that cannot draw pictures, Claude Desktop and VS Code get text cards. Order comes from the site's trending lists only. Needs Claude Code 2.1.337 or later."
   },
   {
@@ -396,9 +396,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "davila7__claude-code-templates@e7d2e4b27ed6",
+   "name": "davila7__claude-code-templates@c32802dc9592",
    "path": ".",
-   "plugin": "davila7__claude-code-templates@e7d2e4b27ed6",
+   "plugin": "davila7__claude-code-templates@c32802dc9592",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -408,7 +408,7 @@
    "kind": "mcp_server",
    "name": "linear",
    "path": ".mcp.json",
-   "plugin": "davila7__claude-code-templates@e7d2e4b27ed6",
+   "plugin": "davila7__claude-code-templates@c32802dc9592",
    "trigger": "",
    "details": {
     "command": "npx",
@@ -423,7 +423,7 @@
    "kind": "mcp_server",
    "name": "neon",
    "path": ".mcp.json",
-   "plugin": "davila7__claude-code-templates@e7d2e4b27ed6",
+   "plugin": "davila7__claude-code-templates@c32802dc9592",
    "trigger": "",
    "details": {
     "type": "http",
@@ -2682,7 +2682,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "/gallery opens a side pane of picture cards for the aitmpl.com catalog: Rising, This week and one tab per type. Each card is one button holding the component's share card picture, its name, type, unique installers this week and the week-on-week change; pressing it opens the detail with Install here (the fixed CLI argv, no shell, with a progress spinner), put the command in the prompt and open on aitmpl.com. Terminals that cannot draw pictures, Claude Desktop and VS Code get text cards. Order comes from the site's trending lists only. Needs Claude Code 2.1.337 or later.",
     "author": {
      "name": "claude-code-templates",
@@ -12976,12 +12976,12 @@
   }
  ],
  "stats": {
-  "files": 10529,
-  "bytes": 159588842,
+  "files": 10547,
+  "bytes": 160085122,
   "by_kind": {
    "binary": 163,
    "code": 19,
-   "config": 2917,
+   "config": 2935,
    "js": 575,
    "markdown": 4255,
    "other": 1590,
@@ -16500,7 +16500,7 @@
    "category": "impersonation",
    "path": "",
    "line": null,
-   "snippet": "fp:aad3409a04d85ab6",
+   "snippet": "fp:706543737d13fd10",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -19800,14 +19800,14 @@
     "when": "session start",
     "what": "npx -y mcp-remote https://mcp.linear.app/mcp",
     "type": "MCP server",
-    "plugin": "davila7__claude-code-templates@e7d2e4b27ed6",
+    "plugin": "davila7__claude-code-templates@c32802dc9592",
     "file": ".mcp.json"
    },
    {
     "when": "session start",
     "what": "https://mcp.neon.tech/mcp",
     "type": "MCP server",
-    "plugin": "davila7__claude-code-templates@e7d2e4b27ed6",
+    "plugin": "davila7__claude-code-templates@c32802dc9592",
     "file": ".mcp.json"
    }
   ],
@@ -20448,12 +20448,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 34808,
-  "forks": 4261,
-  "open_issues": 669,
+  "stars": 34882,
+  "forks": 4298,
+  "open_issues": 691,
   "contributors": "100+",
   "created_at": "2025-07-04T01:26:26Z",
-  "pushed_at": "2026-12-05T03:13:24Z",
+  "pushed_at": "2026-12-07T16:06:55Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",

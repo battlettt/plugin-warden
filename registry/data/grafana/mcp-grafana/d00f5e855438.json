@@ -6,11 +6,11 @@
   "url": "https://github.com/grafana/mcp-grafana",
   "ref": null,
   "subdir": null,
-  "commit": "3e2ba2f9f02be38fc22dea5eb478e4723b5b2245",
+  "commit": "d00f5e8554387caccff4919e495aba9765f20c18",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-05T14:48:34+00:00",
+ "generated_at": "2026-12-07T17:36:49+00:00",
  "plugins": [
   {
    "name": "grafana",
@@ -198,11 +198,11 @@
   }
  ],
  "stats": {
-  "files": 841,
-  "bytes": 14376459,
+  "files": 852,
+  "bytes": 14511714,
   "by_kind": {
    "binary": 46,
-   "code": 405,
+   "code": 416,
    "config": 127,
    "js": 132,
    "markdown": 69,
@@ -1272,12 +1272,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 3734,
-  "forks": 516,
-  "open_issues": 121,
+  "stars": 3740,
+  "forks": 517,
+  "open_issues": 117,
   "contributors": "100+",
   "created_at": "2024-12-24T15:44:23Z",
-  "pushed_at": "2026-12-05T05:16:26Z",
+  "pushed_at": "2026-12-07T17:32:16Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",
