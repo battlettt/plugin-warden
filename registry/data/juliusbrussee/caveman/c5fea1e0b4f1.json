@@ -6,11 +6,11 @@
   "url": "https://github.com/juliusbrussee/caveman",
   "ref": null,
   "subdir": null,
-  "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
+  "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-30T17:21:35+00:00",
+ "generated_at": "2026-12-08T17:03:15+00:00",
  "plugins": [
   {
    "name": "caveman",
@@ -864,12 +864,12 @@
   }
  ],
  "stats": {
-  "files": 1948,
-  "bytes": 28452803,
+  "files": 1950,
+  "bytes": 28465001,
   "by_kind": {
    "binary": 68,
    "code": 750,
-   "config": 222,
+   "config": 224,
    "js": 477,
    "markdown": 181,
    "other": 127,
@@ -5699,12 +5699,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 123913,
-  "forks": 7256,
-  "open_issues": 123,
+  "stars": 125589,
+  "forks": 7368,
+  "open_issues": 148,
   "contributors": "100+",
   "created_at": "2026-04-04T10:03:00Z",
-  "pushed_at": "2026-11-30T06:19:05Z",
+  "pushed_at": "2026-12-08T11:03:34Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "User",

@@ -6,14 +6,14 @@
   "url": "https://github.com/heroku/heroku-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "57c094c2a2e1b7b01f9ae8998bea3edc9fc214da",
+  "commit": "301e8d810c3d64dd39dd407f13d75cf64746e3bc",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-17T14:58:31+00:00",
+ "generated_at": "2026-12-08T17:08:29+00:00",
  "plugins": [
   {
-   "name": "heroku__heroku-mcp-server@57c094c2a2e1",
+   "name": "heroku__heroku-mcp-server@301e8d810c3d",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "heroku__heroku-mcp-server@57c094c2a2e1",
+   "name": "heroku__heroku-mcp-server@301e8d810c3d",
    "path": ".",
-   "plugin": "heroku__heroku-mcp-server@57c094c2a2e1",
+   "plugin": "heroku__heroku-mcp-server@301e8d810c3d",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -40,7 +40,7 @@
    "kind": "bin",
    "name": "heroku-mcp-server.mjs",
    "path": "bin/heroku-mcp-server.mjs",
-   "plugin": "heroku__heroku-mcp-server@57c094c2a2e1",
+   "plugin": "heroku__heroku-mcp-server@301e8d810c3d",
    "trigger": "",
    "details": {
     "executable": true,
@@ -112,7 +112,7 @@
  ],
  "stats": {
   "files": 88,
-  "bytes": 810372,
+  "bytes": 810934,
   "by_kind": {
    "binary": 1,
    "config": 22,
@@ -298,12 +298,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 82,
-  "forks": 30,
-  "open_issues": 12,
+  "stars": 83,
+  "forks": 31,
+  "open_issues": 15,
   "contributors": "16",
   "created_at": "2025-03-26T14:15:28Z",
-  "pushed_at": "2026-11-16T22:50:59Z",
+  "pushed_at": "2026-12-08T00:44:12Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

@@ -6,14 +6,14 @@
   "url": "https://github.com/googleapis/genai-toolbox",
   "ref": null,
   "subdir": null,
-  "commit": "e396fc7d4787ac3aaa9b369764d91e4f9241ba9e",
+  "commit": "dbe454936a6d394529c044dbd06846ab8e08c780",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-04T06:21:02+00:00",
+ "generated_at": "2026-12-08T17:08:33+00:00",
  "plugins": [
   {
-   "name": "googleapis__genai-toolbox@e396fc7d4787",
+   "name": "googleapis__genai-toolbox@dbe454936a6d",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -29,9 +29,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "googleapis__genai-toolbox@e396fc7d4787",
+   "name": "googleapis__genai-toolbox@dbe454936a6d",
    "path": ".",
-   "plugin": "googleapis__genai-toolbox@e396fc7d4787",
+   "plugin": "googleapis__genai-toolbox@dbe454936a6d",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -41,7 +41,7 @@
    "kind": "skill",
    "name": "docsite-link-sweep",
    "path": "skills/maintainer/docsite-link-sweep/SKILL.md",
-   "plugin": "googleapis__genai-toolbox@e396fc7d4787",
+   "plugin": "googleapis__genai-toolbox@dbe454936a6d",
    "trigger": "",
    "details": {
     "description": ">- Sweep the googleapis/mcp-toolbox docs for broken and non-canonical links, report each finding with its cause, and apply the safe class of internal link fixes. CI does not check links on this repo, "
@@ -51,7 +51,7 @@
    "kind": "skill",
    "name": "fix-failing-tests",
    "path": "skills/maintainer/fix-failing-tests/SKILL.md",
-   "plugin": "googleapis__genai-toolbox@e396fc7d4787",
+   "plugin": "googleapis__genai-toolbox@dbe454936a6d",
    "trigger": "",
    "details": {
     "description": ">- Diagnose a failing test in the googleapis/mcp-toolbox repo and land a fix by reasoning from the actual error: read the failure, reproduce it, shrink it until the cause is forced into the open, then"
@@ -61,7 +61,7 @@
    "kind": "skill",
    "name": "reproduce-bug",
    "path": "skills/maintainer/reproduce-bug/SKILL.md",
-   "plugin": "googleapis__genai-toolbox@e396fc7d4787",
+   "plugin": "googleapis__genai-toolbox@dbe454936a6d",
    "trigger": "",
    "details": {
     "description": ">- Reproduce a reported bug in googleapis/mcp-toolbox and decide whether it is real, delivering an evidence-backed verdict: confirmed, already fixed, misconfiguration, client-side, works as intended, "
@@ -71,7 +71,7 @@
    "kind": "skill",
    "name": "review-prs",
    "path": "skills/maintainer/review-prs/SKILL.md",
-   "plugin": "googleapis__genai-toolbox@e396fc7d4787",
+   "plugin": "googleapis__genai-toolbox@dbe454936a6d",
    "trigger": "",
    "details": {
     "description": ">- Review a GitHub pull request in the googleapis/mcp-toolbox repo against the team's reviewer checklist: PR title/description conventions, linked issue, logic errors and unhandled edge cases, breakin"
@@ -81,7 +81,7 @@
    "kind": "skill",
    "name": "stale-sweep",
    "path": "skills/maintainer/stale-sweep/SKILL.md",
-   "plugin": "googleapis__genai-toolbox@e396fc7d4787",
+   "plugin": "googleapis__genai-toolbox@dbe454936a6d",
    "trigger": "",
    "details": {
     "description": ">- Sweep the googleapis/mcp-toolbox repo for issues and PRs with no real activity in N days (default 60), sort each by whose silence it is (the author's, ours, or nobody's), and draft the nudge or clo"
@@ -91,7 +91,7 @@
    "kind": "skill",
    "name": "triage-issues",
    "path": "skills/maintainer/triage-issues/SKILL.md",
-   "plugin": "googleapis__genai-toolbox@e396fc7d4787",
+   "plugin": "googleapis__genai-toolbox@dbe454936a6d",
    "trigger": "",
    "details": {
     "description": ">- Triage GitHub issues in the googleapis/mcp-toolbox repo: propose the correct labels (type / priority / product / status), check for duplicates, verify a bug has enough info to act on, and draft a t"
@@ -430,11 +430,11 @@
   }
  ],
  "stats": {
-  "files": 2147,
-  "bytes": 32826672,
+  "files": 2150,
+  "bytes": 32865036,
   "by_kind": {
    "binary": 43,
-   "code": 1094,
+   "code": 1097,
    "config": 142,
    "js": 31,
    "markdown": 709,
@@ -1263,12 +1263,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 17059,
-  "forks": 1826,
-  "open_issues": 451,
+  "stars": 17166,
+  "forks": 1846,
+  "open_issues": 492,
   "contributors": "100+",
   "created_at": "2024-06-07T20:52:54Z",
-  "pushed_at": "2026-12-04T01:27:05Z",
+  "pushed_at": "2026-12-08T17:02:45Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

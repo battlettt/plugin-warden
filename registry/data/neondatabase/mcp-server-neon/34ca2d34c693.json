@@ -6,14 +6,14 @@
   "url": "https://github.com/neondatabase/mcp-server-neon",
   "ref": null,
   "subdir": null,
-  "commit": "9fe264e1a869041be212eb2c29dad1feb75b48aa",
+  "commit": "34ca2d34c6937140de486141c33f40f12147720a",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-05T14:49:07+00:00",
+ "generated_at": "2026-12-08T17:08:04+00:00",
  "plugins": [
   {
-   "name": "neondatabase__mcp-server-neon@9fe264e1a869",
+   "name": "neondatabase__mcp-server-neon@34ca2d34c693",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "neondatabase__mcp-server-neon@9fe264e1a869",
+   "name": "neondatabase__mcp-server-neon@34ca2d34c693",
    "path": ".",
-   "plugin": "neondatabase__mcp-server-neon@9fe264e1a869",
+   "plugin": "neondatabase__mcp-server-neon@34ca2d34c693",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -118,16 +118,17 @@
      "test:e2e:live": "vitest run mcp/__tests__/live/*.e2e.test.ts",
      "test:e2e:web": "tsx scripts/e2e-setup.ts && playwright test",
      "test:ci": "pnpm test:unit && pnpm test:integration && pnpm test:e2e:mcp",
-     "test:e2e": "pnpm test:e2e:mcp && pnpm test:e2e:web"
+     "test:e2e": "pnpm test:e2e:mcp && pnpm test:e2e:web",
+     "smoke:prod": "tsx scripts/prod-smoke.ts"
     },
     "dependencies": {
      "@effect/opentelemetry": "4.1.4",
      "@keyv/serialize": "1.1.1",
      "@modelcontextprotocol/sdk": "1.25.3",
      "@modelcontextprotocol/server": "2.4.0",
-     "@neon/effect": "0.5.15",
-     "@neon/sdk": "7.21.0",
-     "@neon/tools": "2.22.0",
+     "@neon/effect": "0.5.16",
+     "@neon/sdk": "7.22.0",
+     "@neon/tools": "2.22.1",
      "@neondatabase/serverless": "1.0.0",
      "@opentelemetry/api": "1.9.1",
      "@segment/analytics-node": "2.2.1",
@@ -199,12 +200,12 @@
   }
  ],
  "stats": {
-  "files": 668,
-  "bytes": 6414893,
+  "files": 670,
+  "bytes": 6431859,
   "by_kind": {
    "binary": 52,
-   "config": 21,
-   "js": 509,
+   "config": 22,
+   "js": 510,
    "markdown": 45,
    "other": 41
   },
@@ -1841,6 +1842,9 @@
    "instagres.com": [
     "e2e/provision-oauth-db.ts"
    ],
+   "mcp.neon.tech": [
+    "scripts/prod-smoke.ts"
+   ],
    "neon.com": [
     "mcp/oauth/auth-complete-page.ts"
    ]
@@ -1936,6 +1940,9 @@
    "REDACTED_SECRET": [
     "mcp/tools/grant-filter.ts",
     "mcp/utils/secrets.ts"
+   ],
+   "NEON_API_KEY": [
+    "scripts/prod-smoke.ts"
    ]
   },
   "path_executables": [],
@@ -1963,12 +1970,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 669,
-  "forks": 134,
-  "open_issues": 57,
+  "stars": 671,
+  "forks": 135,
+  "open_issues": 55,
   "contributors": "27",
   "created_at": "2024-11-29T19:08:55Z",
-  "pushed_at": "2026-12-05T00:47:53Z",
+  "pushed_at": "2026-12-07T22:16:27Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

@@ -6,17 +6,17 @@
   "url": "https://github.com/vercel/vercel-plugin",
   "ref": null,
   "subdir": null,
-  "commit": "5363f61347e57554956e8e9ebb007a7a6307efed",
+  "commit": "bc469e6cd513254e8358a414dfae747d5a65c9e9",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-04T06:15:24+00:00",
+ "generated_at": "2026-12-08T17:04:09+00:00",
  "plugins": [
   {
    "name": "vercel",
    "path": ".",
    "source": "manifest",
-   "version": "0.57.3",
+   "version": "0.58.0",
    "description": "Build and deploy web apps and agents"
   }
  ],
@@ -39,7 +39,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.57.3",
+    "version": "0.58.0",
     "description": "Build and deploy web apps and agents",
     "author": {
      "name": "Vercel",
@@ -853,7 +853,7 @@
  ],
  "stats": {
   "files": 543,
-  "bytes": 3648716,
+  "bytes": 3649853,
   "by_kind": {
    "binary": 1,
    "config": 33,
@@ -1779,12 +1779,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 358,
-  "forks": 87,
-  "open_issues": 74,
+  "stars": 362,
+  "forks": 88,
+  "open_issues": 77,
   "contributors": "55",
   "created_at": "2026-03-04T16:46:22Z",
-  "pushed_at": "2026-12-03T15:39:08Z",
+  "pushed_at": "2026-12-08T17:04:01Z",
   "license": "NOASSERTION",
   "archived": false,
   "owner_type": "Organization",

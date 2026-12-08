@@ -6,14 +6,14 @@
   "url": "https://github.com/firecrawl/firecrawl-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "72de8ffce60f6e0697668489368f52b34dad6d27",
+  "commit": "ab5af9bb7b05d0a4bf2308334996bd2383d2e5ab",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-06T14:38:09+00:00",
+ "generated_at": "2026-12-08T17:07:53+00:00",
  "plugins": [
   {
-   "name": "firecrawl__firecrawl-mcp-server@72de8ffce60f",
+   "name": "firecrawl__firecrawl-mcp-server@ab5af9bb7b05",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -27,9 +27,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "firecrawl__firecrawl-mcp-server@72de8ffce60f",
+   "name": "firecrawl__firecrawl-mcp-server@ab5af9bb7b05",
    "path": ".",
-   "plugin": "firecrawl__firecrawl-mcp-server@72de8ffce60f",
+   "plugin": "firecrawl__firecrawl-mcp-server@ab5af9bb7b05",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -95,7 +95,7 @@
  ],
  "stats": {
   "files": 148,
-  "bytes": 4921090,
+  "bytes": 4927972,
   "by_kind": {
    "binary": 3,
    "config": 27,
@@ -538,12 +538,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 8001,
-  "forks": 957,
-  "open_issues": 205,
+  "stars": 8023,
+  "forks": 962,
+  "open_issues": 207,
   "contributors": "37",
   "created_at": "2024-12-06T07:50:27Z",
-  "pushed_at": "2026-12-06T08:05:07Z",
+  "pushed_at": "2026-12-08T15:18:04Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

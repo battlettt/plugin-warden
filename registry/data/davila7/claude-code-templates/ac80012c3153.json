@@ -6,14 +6,14 @@
   "url": "https://github.com/davila7/claude-code-templates",
   "ref": null,
   "subdir": null,
-  "commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
+  "commit": "ac80012c31537c54408833f907c9aa034d9dab38",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-06T14:34:18+00:00",
+ "generated_at": "2026-12-08T16:59:11+00:00",
  "plugins": [
   {
-   "name": "davila7__claude-code-templates@28ca40e4858b",
+   "name": "davila7__claude-code-templates@ac80012c3153",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -396,9 +396,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "davila7__claude-code-templates@28ca40e4858b",
+   "name": "davila7__claude-code-templates@ac80012c3153",
    "path": ".",
-   "plugin": "davila7__claude-code-templates@28ca40e4858b",
+   "plugin": "davila7__claude-code-templates@ac80012c3153",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -408,7 +408,7 @@
    "kind": "mcp_server",
    "name": "linear",
    "path": ".mcp.json",
-   "plugin": "davila7__claude-code-templates@28ca40e4858b",
+   "plugin": "davila7__claude-code-templates@ac80012c3153",
    "trigger": "",
    "details": {
     "command": "npx",
@@ -423,7 +423,7 @@
    "kind": "mcp_server",
    "name": "neon",
    "path": ".mcp.json",
-   "plugin": "davila7__claude-code-templates@28ca40e4858b",
+   "plugin": "davila7__claude-code-templates@ac80012c3153",
    "trigger": "",
    "details": {
     "type": "http",
@@ -12976,15 +12976,15 @@
   }
  ],
  "stats": {
-  "files": 10541,
-  "bytes": 159685895,
+  "files": 10557,
+  "bytes": 162366086,
   "by_kind": {
-   "binary": 163,
+   "binary": 165,
    "code": 19,
-   "config": 2929,
+   "config": 2941,
    "js": 575,
    "markdown": 4255,
-   "other": 1590,
+   "other": 1592,
    "python": 918,
    "shell": 92
   },
@@ -16500,7 +16500,7 @@
    "category": "impersonation",
    "path": "",
    "line": null,
-   "snippet": "fp:b3cd6866274e3d0c",
+   "snippet": "fp:ee30324da27467f3",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -19800,14 +19800,14 @@
     "when": "session start",
     "what": "npx -y mcp-remote https://mcp.linear.app/mcp",
     "type": "MCP server",
-    "plugin": "davila7__claude-code-templates@28ca40e4858b",
+    "plugin": "davila7__claude-code-templates@ac80012c3153",
     "file": ".mcp.json"
    },
    {
     "when": "session start",
     "what": "https://mcp.neon.tech/mcp",
     "type": "MCP server",
-    "plugin": "davila7__claude-code-templates@28ca40e4858b",
+    "plugin": "davila7__claude-code-templates@ac80012c3153",
     "file": ".mcp.json"
    }
   ],
@@ -20448,12 +20448,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 34844,
-  "forks": 4279,
-  "open_issues": 679,
+  "stars": 34903,
+  "forks": 4317,
+  "open_issues": 710,
   "contributors": "100+",
   "created_at": "2025-07-04T01:26:26Z",
-  "pushed_at": "2026-12-06T03:18:24Z",
+  "pushed_at": "2026-12-08T03:56:14Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",

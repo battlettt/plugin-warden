@@ -1,0 +1,339 @@
+{
+ "target": {
+  "display": "21st-dev/magic-mcp",
+  "raw": "21st-dev/magic-mcp",
+  "kind": "github",
+  "url": "https://github.com/21st-dev/magic-mcp",
+  "ref": null,
+  "subdir": null,
+  "commit": "4c9de1cef4d47d37a5a5a02880c93e4a8c3b0847",
+  "marketplace": null
+ },
+ "root": "",
+ "generated_at": "2026-12-08T17:08:27+00:00",
+ "plugins": [
+  {
+   "name": "21st",
+   "path": ".",
+   "source": "manifest",
+   "version": "1.1.0",
+   "description": "Find, build, explore and review UI with nine 21st.dev skills plus the 21st MCP server: component search, code retrieval, and hosted 21st AI when enabled."
+  }
+ ],
+ "component_counts": {
+  "manifest": 1,
+  "marketplace": 1,
+  "mcp_server": 1,
+  "package": 1,
+  "skill": 9
+ },
+ "components": [
+  {
+   "kind": "manifest",
+   "name": "21st",
+   "path": ".claude-plugin/plugin.json",
+   "plugin": "21st",
+   "trigger": "",
+   "details": {
+    "source": "manifest",
+    "version": "1.1.0",
+    "description": "Find, build, explore and review UI with nine 21st.dev skills plus the 21st MCP server: component search, code retrieval, and hosted 21st AI when enabled.",
+    "author": {
+     "name": "21st.dev",
+     "email": "sergey@21st.dev",
+     "url": "https://21st.dev"
+    },
+    "repository": "https://github.com/21st-dev/magic-mcp",
+    "license": "ISC"
+   }
+  },
+  {
+   "kind": "mcp_server",
+   "name": "21st",
+   "path": ".mcp.json",
+   "plugin": "21st",
+   "trigger": "",
+   "details": {
+    "type": "http",
+    "url": "https://21st.dev/api/mcp"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "21st-ai",
+   "path": "skills/21st-ai/SKILL.md",
+   "plugin": "21st",
+   "trigger": "",
+   "details": {
+    "description": ">- Generate and iterate on UI with 21st AI from the terminal via the `21st` CLI (`@21st-dev/cli`): sketch a UI from a prompt, preview the variants in the browser, edit any variant in place with a natu"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "21st-cli-use",
+   "path": "skills/21st-cli-use/SKILL.md",
+   "plugin": "21st",
+   "trigger": "",
+   "details": {
+    "description": ">- Find one component, theme or template on 21st.dev and fetch its code or install it, through the 21st MCP tools (`search`, `get_component`, `get_theme`) or the `21st` CLI (`@21st-dev/cli`). Use when"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "21st-design-sync",
+   "path": "skills/21st-design-sync/SKILL.md",
+   "plugin": "21st",
+   "trigger": "",
+   "details": {
+    "description": ">- Look at the current project's design (its shadcn / Tailwind CSS variables and color tokens) and publish it to the 21st.dev community as a shareable theme, using `21st publish-theme`. Use when the u"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "21st-registry",
+   "path": "skills/21st-registry/SKILL.md",
+   "plugin": "21st",
+   "trigger": "",
+   "details": {
+    "description": ">- Publish your own work to 21st.dev and manage it from the terminal with the `21st` CLI (`@21st-dev/cli`): publish a React component to a team library, publish a CSS theme or a template listing, edit"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "21st-ui-build",
+   "path": "skills/21st-ui-build/SKILL.md",
+   "plugin": "21st",
+   "trigger": "",
+   "details": {
+    "description": "Build or substantially change production UI using the current project's design context, existing components, and grounded 21st inspiration. Use when implementing a page, section, component, responsive"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "21st-ui-explore",
+   "path": "skills/21st-ui-explore/SKILL.md",
+   "plugin": "21st",
+   "trigger": "",
+   "details": {
+    "description": "Explore and compare multiple meaningfully different UI directions grounded in the current project's design system and 21st inspiration. Use when the user wants options, variants, concepts, a redesign "
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "21st-ui-reference",
+   "path": "skills/21st-ui-reference/SKILL.md",
+   "plugin": "21st",
+   "trigger": "",
+   "details": {
+    "description": "Research how real interfaces solve a UI problem on 21st before designing or changing any screen, section or component, then build from what the references agree on and cite them. Use at the start of U"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "21st-ui-review",
+   "path": "skills/21st-ui-review/SKILL.md",
+   "plugin": "21st",
+   "trigger": "",
+   "details": {
+    "description": "Review existing UI against the project's design context, accessibility expectations, responsive behavior, interaction quality, and high-confidence production rules. Use for UI audits, design QA, front"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "21st-video",
+   "path": "skills/21st-video/SKILL.md",
+   "plugin": "21st",
+   "trigger": "",
+   "details": {
+    "description": ">- Create and edit a product, launch, demo, or social video from the current project with 21st video MCP tools. Open the editable project alongside the chat, apply small revision-aware edits, check re"
+   }
+  },
+  {
+   "kind": "package",
+   "name": "@21st-dev/magic",
+   "path": "package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {
+     "build": "tsc && shx chmod +x dist/*.js",
+     "prepublishOnly": "npm run build",
+     "start": "node dist/index.js"
+    },
+    "dependencies": {},
+    "devDependencies": {
+     "@types/node": "^22.13.4",
+     "shx": "^0.3.4",
+     "typescript": "^5.8.2"
+    },
+    "bin": {
+     "magic": "dist/index.js"
+    }
+   }
+  },
+  {
+   "kind": "marketplace",
+   "name": "21st-dev",
+   "path": ".claude-plugin/marketplace.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "plugins": [
+     {
+      "name": "21st",
+      "source": "./",
+      "description": "Find, build, explore and review UI with nine 21st.dev skills plus the 21st MCP server: component search, code retrieval, and hosted 21st AI when enabled.",
+      "category": "design",
+      "homepage": "https://21st.dev/mcp",
+      "keywords": [
+       "21st",
+       "21st.dev",
+       "magic-mcp",
+       "ui-components",
+       "react",
+       "tailwind"
+      ]
+     }
+    ],
+    "owner": {
+     "name": "21st.dev",
+     "email": "sergey@21st.dev"
+    }
+   }
+  }
+ ],
+ "stats": {
+  "files": 34,
+  "bytes": 119557,
+  "by_kind": {
+   "binary": 1,
+   "config": 18,
+   "js": 1,
+   "markdown": 11,
+   "other": 3
+  },
+  "vendored_files": 0,
+  "plugins": 1,
+  "components": 13
+ },
+ "findings": [
+  {
+   "rule_id": "MCP-REMOTE",
+   "title": "Withheld",
+   "severity": "low",
+   "category": "network",
+   "path": "",
+   "line": null,
+   "snippet": "fp:2bc239c0aad8f295",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-001",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "low"
+  }
+ ],
+ "surface": {
+  "auto_runs": [
+   {
+    "when": "session start",
+    "what": "https://21st.dev/api/mcp",
+    "type": "MCP server",
+    "plugin": "21st",
+    "file": ".mcp.json"
+   }
+  ],
+  "processes": [
+   {
+    "name": "21st",
+    "kind": "MCP server",
+    "launch": "https://21st.dev/api/mcp",
+    "file": ".mcp.json"
+   }
+  ],
+  "hosts": {
+   "21st.dev": [
+    "src/index.ts",
+    ".mcp.json"
+   ]
+  },
+  "sensitive_paths": {},
+  "env_vars": {
+   "TWENTY_FIRST_API_KEY": [
+    "src/index.ts"
+   ],
+   "API_KEY_21ST": [
+    "src/index.ts"
+   ],
+   "API_KEY": [
+    "src/index.ts"
+   ]
+  },
+  "path_executables": [],
+  "context_injection": []
+ },
+ "coverage": {
+  "auto-execution": 0,
+  "remote-code": 0,
+  "exfiltration": 0,
+  "network": 1,
+  "credentials": 0,
+  "secrets": 0,
+  "persistence": 0,
+  "config-tampering": 0,
+  "destructive": 0,
+  "privilege": 0,
+  "obfuscation": 0,
+  "surveillance": 0,
+  "prompt-injection": 0,
+  "permissions": 0,
+  "supply-chain": 0,
+  "integrity": 0,
+  "impersonation": 0,
+  "vulnerable-dependency": 0
+ },
+ "notes": [],
+ "metadata": {
+  "stars": 6910,
+  "forks": 586,
+  "open_issues": 10,
+  "contributors": "6",
+  "created_at": "2025-02-19T13:17:50Z",
+  "pushed_at": "2026-12-07T23:15:16Z",
+  "license": "ISC",
+  "archived": false,
+  "owner_type": "Organization",
+  "description": "It's like v0, but in your Cursor / Claude Code / Windsurf: search 10,000+ React/Tailwind components, generate new UI with AI, and publish your own \u2014 right from your editor. Magic MCP is now the 21st MCP; this package keeps old configs working. Setup: 21st.dev/mcp",
+  "signals": [],
+  "error": null
+ },
+ "scanners": {},
+ "agent": null,
+ "tool_version": "0.3.0",
+ "verdict": {
+  "level": "low",
+  "label": "Low risk",
+  "score": 1,
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "medium": 0,
+   "low": 1,
+   "info": 0
+  },
+  "active": 1,
+  "dismissed": 0,
+  "injection_guard": false,
+  "reasons": []
+ },
+ "recommended_precautions": [
+  "deny-mcp-server"
+ ],
+ "settings_snippet": {}
+}

@@ -6,11 +6,11 @@
   "url": "https://github.com/wshobson/agents",
   "ref": null,
   "subdir": null,
-  "commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "commit": "9d52e668604840a521880eca430e4a6f1cf7b0e3",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-24T16:01:12+00:00",
+ "generated_at": "2026-12-08T16:56:27+00:00",
  "plugins": [
   {
    "name": "accessibility-compliance",
@@ -450,7 +450,7 @@
    "name": "observability-monitoring",
    "path": "plugins/observability-monitoring",
    "source": "manifest",
-   "version": "1.2.4",
+   "version": "1.2.5",
    "description": "Metrics collection, logging infrastructure, distributed tracing, SLO implementation, and monitoring dashboards"
   },
   {
@@ -478,7 +478,7 @@
    "name": "plugin-eval",
    "path": "plugins/plugin-eval",
    "source": "manifest",
-   "version": "0.1.5",
+   "version": "0.1.6",
    "description": "Static lint for Claude Code plugins and skills, with experimental LLM scoring for skills"
   },
   {
@@ -492,7 +492,7 @@
    "name": "protect-mcp",
    "path": "plugins/protect-mcp",
    "source": "manifest",
-   "version": "0.2.0",
+   "version": "0.2.1",
    "description": "Cedar policy enforcement + Ed25519 signed receipts for every Claude Code tool call. First cryptographic governance plugin \u2014 receipts independently verifiable offline."
   },
   {
@@ -520,7 +520,7 @@
    "name": "review-agent-governance",
    "path": "plugins/review-agent-governance",
    "source": "manifest",
-   "version": "0.2.0",
+   "version": "0.2.1",
    "description": "Require a human approval signal before an AI agent can post PR reviews, comments, merges, or writes to CI config. Cedar-gated, receipt-signed, designed for the Hermes-style failure mode where a review bot posts without oversight."
   },
   {
@@ -5076,7 +5076,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.2.4",
+    "version": "1.2.5",
     "description": "Metrics collection, logging infrastructure, distributed tracing, SLO implementation, and monitoring dashboards",
     "author": {
      "name": "Seth Hobson",
@@ -5401,7 +5401,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.1.5",
+    "version": "0.1.6",
     "description": "Static lint for Claude Code plugins and skills, with experimental LLM scoring for skills"
    }
   },
@@ -5554,7 +5554,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "Cedar policy enforcement + Ed25519 signed receipts for every Claude Code tool call. First cryptographic governance plugin \u2014 receipts independently verifiable offline.",
     "author": {
      "name": "Tom Farley",
@@ -6016,7 +6016,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "Require a human approval signal before an AI agent can post PR reviews, comments, merges, or writes to CI config. Cedar-gated, receipt-signed, designed for the Hermes-style failure mode where a review bot posts without oversight.",
     "author": {
      "name": "Tom Farley",
@@ -6066,7 +6066,7 @@
    "plugin": "review-agent-governance",
    "trigger": "",
    "details": {
-    "description": "\"List the review actions that the review-governance policy blocked in this session. protect-mcp 0.32.4 writes no receipt for a denied call, so the list comes from the session, not from ./review-receip"
+    "description": "\"List the review actions that the review-governance policy blocked in this session. protect-mcp 0.32.5 writes no receipt for a denied call, so the list comes from the session, not from ./review-receip"
    }
   },
   {
@@ -7678,7 +7678,7 @@
      {
       "name": "observability-monitoring",
       "description": "Metrics collection, logging infrastructure, distributed tracing, SLO implementation, and monitoring dashboards",
-      "version": "1.2.4",
+      "version": "1.2.5",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -8445,7 +8445,7 @@
       "name": "plugin-eval",
       "source": "./plugins/plugin-eval",
       "description": "Static lint for Claude Code plugins and skills, with experimental LLM scoring for skills",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "author": {
        "name": "Seth Hobson"
       },
@@ -8512,7 +8512,7 @@
       "name": "protect-mcp",
       "source": "./plugins/protect-mcp",
       "description": "Cedar policy enforcement + Ed25519 signed receipts for every Claude Code tool call. First cryptographic governance plugin \u2014 decisions are policy-gated before they run and every decision produces a tamper-evident receipt verifiable offline.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "author": {
        "name": "Tom Farley",
        "email": "tommy@scopeblind.com",
@@ -8559,7 +8559,7 @@
       "name": "review-agent-governance",
       "source": "./plugins/review-agent-governance",
       "description": "Require a human approval signal before an AI agent can post PR reviews, comments, merges, or writes to CI configuration. Joins protect-mcp and signed-audit-trails in the governance category; composes with protect-mcp for runtime enforcement.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "author": {
        "name": "Tom Farley",
        "email": "tommy@scopeblind.com",
@@ -8658,15 +8658,15 @@
   }
  ],
  "stats": {
-  "files": 1229,
-  "bytes": 8405810,
+  "files": 1231,
+  "bytes": 8431902,
   "by_kind": {
    "code": 2,
-   "config": 280,
+   "config": 281,
    "js": 2,
    "markdown": 794,
    "other": 23,
-   "python": 118,
+   "python": 119,
    "shell": 10
   },
   "vendored_files": 0,
@@ -9512,12 +9512,12 @@
   "2 marketplace plugin(s) live in other repositories and were not scanned here: pensyve (https://github.com/major7apps/pensyve.git); deja-vu (https://github.com/vshulcz/deja-vu.git)"
  ],
  "metadata": {
-  "stars": 42863,
-  "forks": 4536,
-  "open_issues": 6,
-  "contributors": "95",
+  "stars": 43349,
+  "forks": 4592,
+  "open_issues": 16,
+  "contributors": "97",
   "created_at": "2025-07-24T23:28:14Z",
-  "pushed_at": "2026-11-24T14:32:25Z",
+  "pushed_at": "2026-12-08T16:04:51Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",
