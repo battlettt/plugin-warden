@@ -6,14 +6,14 @@
   "url": "https://github.com/supabase-community/supabase-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "627ee4968208b9ee8c4f3b23292b09e2c463d036",
+  "commit": "8e3d4b2071b12132a2eb6f08cee708c66d6e9ec9",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-05T14:47:00+00:00",
+ "generated_at": "2026-12-09T19:21:01+00:00",
  "plugins": [
   {
-   "name": "supabase-community__supabase-mcp@627ee4968208",
+   "name": "supabase-community__supabase-mcp@8e3d4b2071b1",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "supabase-community__supabase-mcp@627ee4968208",
+   "name": "supabase-community__supabase-mcp@8e3d4b2071b1",
    "path": ".",
-   "plugin": "supabase-community__supabase-mcp@627ee4968208",
+   "plugin": "supabase-community__supabase-mcp@8e3d4b2071b1",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -258,11 +258,11 @@
   }
  ],
  "stats": {
-  "files": 279,
-  "bytes": 3255703,
+  "files": 283,
+  "bytes": 3267607,
   "by_kind": {
    "config": 28,
-   "js": 213,
+   "js": 217,
    "markdown": 14,
    "other": 23,
    "shell": 1
@@ -439,7 +439,7 @@
    "category": "network",
    "path": "",
    "line": null,
-   "snippet": "fp:07fb40620e2efaec",
+   "snippet": "fp:640f40cb9836ea08",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -459,7 +459,7 @@
    "category": "network",
    "path": "",
    "line": null,
-   "snippet": "fp:f2d3223fdd7ab5af",
+   "snippet": "fp:5c0c2008caba099a",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -479,7 +479,7 @@
    "category": "network",
    "path": "",
    "line": null,
-   "snippet": "fp:02950b68aa685604",
+   "snippet": "fp:ed2612f2f7617390",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -499,7 +499,7 @@
    "category": "network",
    "path": "",
    "line": null,
-   "snippet": "fp:393bd9af5d01b6ac",
+   "snippet": "fp:2694a9e7a04d2bc1",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -721,12 +721,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 3035,
-  "forks": 456,
-  "open_issues": 127,
-  "contributors": "45",
+  "stars": 3045,
+  "forks": 462,
+  "open_issues": 138,
+  "contributors": "49",
   "created_at": "2024-12-20T23:52:42Z",
-  "pushed_at": "2026-12-04T18:36:22Z",
+  "pushed_at": "2026-12-09T19:16:22Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

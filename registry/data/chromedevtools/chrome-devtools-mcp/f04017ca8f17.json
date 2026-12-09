@@ -6,17 +6,17 @@
   "url": "https://github.com/chromedevtools/chrome-devtools-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "f5ca95af0bbf0a909f0d5a142c591f598399d58a",
+  "commit": "f04017ca8f17410b8b2b9df923b4d47386b7a620",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-07T17:31:45+00:00",
+ "generated_at": "2026-12-09T19:18:53+00:00",
  "plugins": [
   {
    "name": "chrome-devtools-mcp",
    "path": ".",
    "source": "manifest",
-   "version": "1.15.0",
+   "version": "1.16.0",
    "description": "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer"
   }
  ],
@@ -36,7 +36,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.15.0",
+    "version": "1.16.0",
     "description": "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer"
    }
   },
@@ -51,7 +51,7 @@
     "args": [
      "--prefix",
      "${CLAUDE_PLUGIN_DATA}",
-     "chrome-devtools-mcp@1.15.0"
+     "chrome-devtools-mcp@1.16.0"
     ]
    }
   },
@@ -159,6 +159,8 @@
      "test:only": "npm run build && node ../out/Default/gen/for_agents/tests/run-tests.js --test-only",
      "test:update-snapshots": "npm run build && node ../out/Default/gen/for_agents/tests/run-tests.js --test-update-snapshots",
      "prepare": "node scripts/prepare.ts",
+     "release": "node scripts/release/index.ts",
+     "release:tag": "node scripts/release/tag_index.ts",
      "verify-server-json-version": "node scripts/verify-server-json-version.ts",
      "update-lighthouse": "node scripts/update-lighthouse.ts",
      "update-metrics": "node scripts/update_metrics.ts",
@@ -229,14 +231,14 @@
   }
  ],
  "stats": {
-  "files": 423,
-  "bytes": 15168913,
+  "files": 434,
+  "bytes": 15214250,
   "by_kind": {
    "binary": 2,
-   "config": 38,
-   "js": 311,
+   "config": 32,
+   "js": 327,
    "markdown": 33,
-   "other": 39
+   "other": 40
   },
   "vendored_files": 0,
   "plugins": 1,
@@ -648,7 +650,7 @@
   "auto_runs": [
    {
     "when": "session start",
-    "what": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.15.0",
+    "what": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.16.0",
     "type": "MCP server",
     "plugin": "chrome-devtools-mcp",
     "file": ".claude-plugin/plugin.json"
@@ -658,7 +660,7 @@
    {
     "name": "chrome-devtools",
     "kind": "MCP server",
-    "launch": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.15.0",
+    "launch": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.16.0",
     "file": ".claude-plugin/plugin.json"
    }
   ],
@@ -729,12 +731,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 61685,
-  "forks": 5167,
-  "open_issues": 78,
+  "stars": 62882,
+  "forks": 5297,
+  "open_issues": 0,
   "contributors": "100+",
   "created_at": "2025-09-11T10:39:55Z",
-  "pushed_at": "2026-12-07T16:16:41Z",
+  "pushed_at": "2026-12-09T18:49:59Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

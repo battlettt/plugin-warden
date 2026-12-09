@@ -6,14 +6,14 @@
   "url": "https://github.com/brave/brave-search-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "78f32e1d552231638d3f1afd9bc1572db635a651",
+  "commit": "8c0284b17996d0e1f582f819e04db0bf5637eb2f",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-20T14:28:06+00:00",
+ "generated_at": "2026-12-09T19:24:23+00:00",
  "plugins": [
   {
-   "name": "brave__brave-search-mcp-server@78f32e1d5522",
+   "name": "brave__brave-search-mcp-server@8c0284b17996",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -27,9 +27,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "brave__brave-search-mcp-server@78f32e1d5522",
+   "name": "brave__brave-search-mcp-server@8c0284b17996",
    "path": ".",
-   "plugin": "brave__brave-search-mcp-server@78f32e1d5522",
+   "plugin": "brave__brave-search-mcp-server@8c0284b17996",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -80,7 +80,7 @@
  ],
  "stats": {
   "files": 98,
-  "bytes": 416162,
+  "bytes": 419199,
   "by_kind": {
    "config": 13,
    "js": 72,
@@ -167,12 +167,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 1585,
-  "forks": 233,
-  "open_issues": 45,
+  "stars": 1624,
+  "forks": 245,
+  "open_issues": 43,
   "contributors": "21",
   "created_at": "2025-06-12T18:09:34Z",
-  "pushed_at": "2026-11-19T17:16:14Z",
+  "pushed_at": "2026-12-09T16:15:52Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",
