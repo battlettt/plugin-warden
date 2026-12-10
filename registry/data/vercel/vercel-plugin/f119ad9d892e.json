@@ -6,17 +6,17 @@
   "url": "https://github.com/vercel/vercel-plugin",
   "ref": null,
   "subdir": null,
-  "commit": "bc469e6cd513254e8358a414dfae747d5a65c9e9",
+  "commit": "f119ad9d892e8d44daf5f3adfe1d851796c725f4",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-08T17:04:09+00:00",
+ "generated_at": "2026-12-10T21:11:03+00:00",
  "plugins": [
   {
    "name": "vercel",
    "path": ".",
    "source": "manifest",
-   "version": "0.58.0",
+   "version": "0.58.1",
    "description": "Build and deploy web apps and agents"
   }
  ],
@@ -39,7 +39,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.58.0",
+    "version": "0.58.1",
     "description": "Build and deploy web apps and agents",
     "author": {
      "name": "Vercel",
@@ -853,7 +853,7 @@
  ],
  "stats": {
   "files": 543,
-  "bytes": 3649853,
+  "bytes": 3659331,
   "by_kind": {
    "binary": 1,
    "config": 33,
@@ -1779,12 +1779,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 362,
-  "forks": 88,
-  "open_issues": 77,
-  "contributors": "55",
+  "stars": 367,
+  "forks": 91,
+  "open_issues": 75,
+  "contributors": "56",
   "created_at": "2026-03-04T16:46:22Z",
-  "pushed_at": "2026-12-08T17:04:01Z",
+  "pushed_at": "2026-12-10T18:07:46Z",
   "license": "NOASSERTION",
   "archived": false,
   "owner_type": "Organization",

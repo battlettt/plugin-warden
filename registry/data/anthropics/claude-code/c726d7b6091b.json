@@ -6,11 +6,11 @@
   "url": "https://github.com/anthropics/claude-code",
   "ref": null,
   "subdir": null,
-  "commit": "63f4f77c15cfb649db61d7fce58e387974aa3722",
+  "commit": "c726d7b6091b61f6424cfaecb6117b704c7b7f6c",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-08T16:56:15+00:00",
+ "generated_at": "2026-12-10T21:04:27+00:00",
  "plugins": [
   {
    "name": "agents-md",
@@ -405,12 +405,12 @@
   }
  ],
  "stats": {
-  "files": 3458,
-  "bytes": 16558936,
+  "files": 3460,
+  "bytes": 16588522,
   "by_kind": {
    "binary": 1,
    "config": 45,
-   "js": 3350,
+   "js": 3352,
    "markdown": 24,
    "other": 28,
    "python": 2,
@@ -1063,12 +1063,12 @@
   "12 marketplace plugin(s) live in other repositories and were not scanned here: agent-sdk-dev (https://github.com/anthropics/claude-plugins-official.git); code-review (https://github.com/anthropics/claude-plugins-official.git); commit-commands (https://github.com/anthropics/claude-plugins-official.git); explanatory-output-style (https://github.com/anthropics/claude-plugins-official.git); feature-dev (https://github.com/anthropics/claude-plugins-official.git); frontend-design (https://github.com/anthropics/claude-plugins-official.git); hookify (https://github.com/anthropics/claude-plugins-official.git); learning-output-style (https://github.com/anthropics/claude-plugins-official.git); plugin-dev (https://github.com/anthropics/claude-plugins-official.git); pr-review-toolkit (https://github.com/anthropics/claude-plugins-official.git); ralph-loop (https://github.com/anthropics/claude-plugins-official.git); security-guidance (https://github.com/anthropics/claude-plugins-official.git)"
  ],
  "metadata": {
-  "stars": 158507,
-  "forks": 25222,
-  "open_issues": 14349,
+  "stars": 158844,
+  "forks": 25270,
+  "open_issues": 13564,
   "contributors": "57",
   "created_at": "2025-02-22T17:41:21Z",
-  "pushed_at": "2026-12-08T15:19:13Z",
+  "pushed_at": "2026-12-10T18:24:58Z",
   "license": null,
   "archived": false,
   "owner_type": "Organization",

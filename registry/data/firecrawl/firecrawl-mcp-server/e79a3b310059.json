@@ -6,14 +6,14 @@
   "url": "https://github.com/firecrawl/firecrawl-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "ab5af9bb7b05d0a4bf2308334996bd2383d2e5ab",
+  "commit": "e79a3b310059298182ec10bb8569dcb1ad40aab1",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-08T17:07:53+00:00",
+ "generated_at": "2026-12-10T21:15:09+00:00",
  "plugins": [
   {
-   "name": "firecrawl__firecrawl-mcp-server@ab5af9bb7b05",
+   "name": "firecrawl__firecrawl-mcp-server@e79a3b310059",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -27,9 +27,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "firecrawl__firecrawl-mcp-server@ab5af9bb7b05",
+   "name": "firecrawl__firecrawl-mcp-server@e79a3b310059",
    "path": ".",
-   "plugin": "firecrawl__firecrawl-mcp-server@ab5af9bb7b05",
+   "plugin": "firecrawl__firecrawl-mcp-server@e79a3b310059",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -58,9 +58,9 @@
     "dependencies": {
      "@modelcontextprotocol/server": "2.4.0",
      "firecrawl": "4.51.0",
-     "hono": "^4.12.27",
+     "hono": "^4.13.16",
      "xsschema": "^0.4.4",
-     "zod": "^4.2.1"
+     "zod": "~4.2.1"
     },
     "devDependencies": {
      "@modelcontextprotocol/client": "2.4.0",
@@ -94,12 +94,12 @@
   }
  ],
  "stats": {
-  "files": 148,
-  "bytes": 4927972,
+  "files": 153,
+  "bytes": 5073505,
   "by_kind": {
    "binary": 3,
    "config": 27,
-   "js": 106,
+   "js": 111,
    "markdown": 5,
    "other": 5,
    "shell": 2
@@ -458,6 +458,7 @@
     "scripts/surface-common.mjs"
    ],
    "api.firecrawl.dev": [
+    "src/job-runs.ts",
     "src/monitor.ts",
     "src/server.ts"
    ],
@@ -538,12 +539,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 8023,
-  "forks": 962,
-  "open_issues": 207,
-  "contributors": "37",
+  "stars": 8039,
+  "forks": 964,
+  "open_issues": 210,
+  "contributors": "38",
   "created_at": "2024-12-06T07:50:27Z",
-  "pushed_at": "2026-12-08T15:18:04Z",
+  "pushed_at": "2026-12-10T21:13:23Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

@@ -6,17 +6,17 @@
   "url": "https://github.com/chromedevtools/chrome-devtools-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "df9c2410fd016eb67514afb07f5b2d8c548b6cc7",
+  "commit": "fa590dc689738fe3f19148be4c3de1e0664e951e",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-08T17:04:29+00:00",
+ "generated_at": "2026-12-10T21:11:34+00:00",
  "plugins": [
   {
    "name": "chrome-devtools-mcp",
    "path": ".",
    "source": "manifest",
-   "version": "1.15.0",
+   "version": "1.16.0",
    "description": "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer"
   }
  ],
@@ -36,7 +36,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.15.0",
+    "version": "1.16.0",
     "description": "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer"
    }
   },
@@ -51,7 +51,7 @@
     "args": [
      "--prefix",
      "${CLAUDE_PLUGIN_DATA}",
-     "chrome-devtools-mcp@1.15.0"
+     "chrome-devtools-mcp@1.16.0"
     ]
    }
   },
@@ -144,13 +144,12 @@
    "details": {
     "ecosystem": "npm",
     "scripts": {
-     "cli:generate": "node scripts/generate-cli.ts",
      "build": "autoninja -C ../out/Default for_agents",
-     "build:release": "autoninja -C ../out/Release for_agents",
+     "build:release": "gn gen ../out/Release --args=is_debug=false && autoninja -C ../out/Release for_agents",
      "typecheck": "autoninja -C ../out/Default for_agents",
-     "format": "eslint --cache --fix . && prettier --write --cache .",
-     "check-format": "eslint --cache . && prettier --check --cache .",
-     "gen": "npm run build && npm run cli:generate && npm run docs:generate && npm run update-metrics && npm run format",
+     "format": "node ../scripts/lint/run_lint_check.mjs . && prettier --write --cache .",
+     "check-format": "node ../scripts/lint/run_lint_check.mjs --no-fix . && prettier --check --cache .",
+     "gen": "npm run build && npm run docs:generate && npm run update-metrics && npm run format",
      "docs:generate": "node scripts/generate-docs.ts",
      "start": "npm run build && node ../out/Default/gen/for_agents/src/bin/chrome-devtools-mcp.js",
      "start-debug": "npm run build && NODE_DEBUG=mcp:* node ../out/Default/gen/for_agents/src/bin/chrome-devtools-mcp.js",
@@ -158,9 +157,9 @@
      "test:no-build": "node ../out/Default/gen/for_agents/tests/run-tests.js",
      "test:only": "npm run build && node ../out/Default/gen/for_agents/tests/run-tests.js --test-only",
      "test:update-snapshots": "npm run build && node ../out/Default/gen/for_agents/tests/run-tests.js --test-update-snapshots",
-     "prepare": "node scripts/prepare.ts",
+     "release": "node scripts/release/index.ts",
+     "release:tag": "node scripts/release/tag_index.ts",
      "verify-server-json-version": "node scripts/verify-server-json-version.ts",
-     "update-lighthouse": "node scripts/update-lighthouse.ts",
      "update-metrics": "node scripts/update_metrics.ts",
      "verify-npm-package": "node scripts/verify-npm-package.js",
      "eval": "npm run build && node scripts/eval_gemini.ts",
@@ -176,28 +175,17 @@
      "@modelcontextprotocol/client": "2.4.0",
      "@modelcontextprotocol/core": "2.4.0",
      "@modelcontextprotocol/server": "2.4.0",
-     "@stylistic/eslint-plugin": "6.0.1",
      "@toon-format/toon": "4.4.0",
      "@types/node": "26.6.6",
      "@types/semver": "7.8.0",
      "@types/sinon": "22.0.2",
      "@types/yargs": "17.0.35",
-     "@typescript-eslint/eslint-plugin": "8.73.0",
-     "@typescript-eslint/parser": "8.73.0",
      "core-js": "3.51.0",
-     "eslint": "10.16.0",
-     "eslint-import-resolver-typescript": "4.4.5",
-     "eslint-plugin-eslint-plugin": "7.6.2",
-     "eslint-plugin-import": "2.32.0",
-     "eslint-plugin-jsdoc": "65.5.1",
-     "eslint-plugin-mocha": "12.0.2",
-     "globals": "17.14.0",
      "prettier": "3.10.1",
-     "puppeteer": "26.0.0",
+     "puppeteer": "26.1.0",
      "semver": "7.8.6",
      "sinon": "22.1.0",
      "typescript": "npm:@typescript/typescript6@6.0.2",
-     "typescript-eslint": "8.73.0",
      "yargs": "18.2.0",
      "zod": "4.6.7"
     },
@@ -229,14 +217,14 @@
   }
  ],
  "stats": {
-  "files": 423,
-  "bytes": 15170920,
+  "files": 449,
+  "bytes": 11117487,
   "by_kind": {
    "binary": 2,
-   "config": 38,
-   "js": 311,
+   "config": 32,
+   "js": 315,
    "markdown": 33,
-   "other": 39
+   "other": 67
   },
   "vendored_files": 0,
   "plugins": 1,
@@ -404,26 +392,6 @@
    "effective_severity": "low"
   },
   {
-   "rule_id": "NPM-INSTALL-SCRIPT",
-   "title": "Withheld",
-   "severity": "low",
-   "category": "supply-chain",
-   "path": "",
-   "line": null,
-   "snippet": "fp:84855792fb8aef9c",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "high",
-   "id": "F-009",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "low"
-  },
-  {
    "rule_id": "RCE-UNPINNED-RUNNER",
    "title": "Withheld",
    "severity": "low",
@@ -437,7 +405,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-010",
+   "id": "F-009",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -457,7 +425,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-011",
+   "id": "F-010",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -477,7 +445,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-012",
+   "id": "F-011",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -497,7 +465,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-013",
+   "id": "F-012",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -517,7 +485,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-014",
+   "id": "F-013",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -537,7 +505,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-015",
+   "id": "F-014",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -557,7 +525,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-016",
+   "id": "F-015",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -577,7 +545,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-017",
+   "id": "F-016",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -597,7 +565,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-018",
+   "id": "F-017",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -617,7 +585,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-019",
+   "id": "F-018",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -637,7 +605,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-020",
+   "id": "F-019",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -648,7 +616,7 @@
   "auto_runs": [
    {
     "when": "session start",
-    "what": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.15.0",
+    "what": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.16.0",
     "type": "MCP server",
     "plugin": "chrome-devtools-mcp",
     "file": ".claude-plugin/plugin.json"
@@ -658,7 +626,7 @@
    {
     "name": "chrome-devtools",
     "kind": "MCP server",
-    "launch": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.15.0",
+    "launch": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.16.0",
     "file": ".claude-plugin/plugin.json"
    }
   ],
@@ -680,15 +648,11 @@
    ],
    "registry.npmjs.org": [
     "src/bin/check-latest-version.ts"
-   ],
-   "w3c.github.io": [
-    "src/config/cli-options.ts"
    ]
   },
   "sensitive_paths": {
    "cookies": [
     "src/NetworkOverrideManager.ts",
-    "src/config/cli-options.ts",
     "src/tools/pages.ts"
    ],
    ".npmrc": [
@@ -699,9 +663,6 @@
    "GEMINI_API_KEY": [
     "scripts/count_tokens.ts",
     "scripts/eval_gemini.ts"
-   ],
-   "OUTPUT_PATH": [
-    "scripts/generate-cli.ts"
    ]
   },
   "path_executables": [],
@@ -722,19 +683,19 @@
   "surveillance": 0,
   "prompt-injection": 1,
   "permissions": 0,
-  "supply-chain": 3,
+  "supply-chain": 2,
   "integrity": 2,
   "impersonation": 0,
   "vulnerable-dependency": 0
  },
  "notes": [],
  "metadata": {
-  "stars": 62114,
-  "forks": 5258,
-  "open_issues": 78,
+  "stars": 63293,
+  "forks": 5314,
+  "open_issues": 0,
   "contributors": "100+",
   "created_at": "2025-09-11T10:39:55Z",
-  "pushed_at": "2026-12-08T15:10:55Z",
+  "pushed_at": "2026-12-10T19:41:23Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",
@@ -748,15 +709,15 @@
  "verdict": {
   "level": "review",
   "label": "Review before installing",
-  "score": 50,
+  "score": 49,
   "counts": {
    "critical": 0,
    "high": 2,
    "medium": 3,
-   "low": 5,
+   "low": 4,
    "info": 10
   },
-  "active": 20,
+  "active": 19,
   "dismissed": 0,
   "injection_guard": true,
   "reasons": []
@@ -765,7 +726,6 @@
   "disable-plugin",
   "rotate-secret",
   "deny-secret-reads",
-  "review-before-run",
   "pin-mcp-version",
   "pin-commit",
   "sandbox-bash",

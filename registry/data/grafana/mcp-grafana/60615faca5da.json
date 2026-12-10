@@ -6,11 +6,11 @@
   "url": "https://github.com/grafana/mcp-grafana",
   "ref": null,
   "subdir": null,
-  "commit": "553d7b3e4e24c3fc43d0042d05fb396912ff2f99",
+  "commit": "60615faca5dafe1208455393134c96428b09e07f",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-08T17:07:35+00:00",
+ "generated_at": "2026-12-10T21:14:52+00:00",
  "plugins": [
   {
    "name": "grafana",
@@ -64,8 +64,8 @@
    "plugin": "",
    "trigger": "",
    "details": {
-    "description": "Draft a new release. Bumps version, generates CHANGELOG.md from git history, and creates a PR.",
-    "allowed-tools": "Bash(git *), Bash(gh *), Bash(date *), Read, Write, Edit, Glob"
+    "description": "Prepare customer communications (What's new / What's next) for the open release-please release PR.",
+    "allowed-tools": "Bash(git *), Bash(gh *), Read, Write, Edit, Glob"
    }
   },
   {
@@ -198,17 +198,17 @@
   }
  ],
  "stats": {
-  "files": 859,
-  "bytes": 14573591,
+  "files": 867,
+  "bytes": 15112757,
   "by_kind": {
    "binary": 46,
-   "code": 418,
-   "config": 128,
+   "code": 420,
+   "config": 133,
    "js": 136,
    "markdown": 69,
    "other": 42,
    "python": 7,
-   "shell": 13
+   "shell": 14
   },
   "vendored_files": 0,
   "plugins": 1,
@@ -1292,12 +1292,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 3742,
-  "forks": 518,
-  "open_issues": 104,
+  "stars": 3752,
+  "forks": 522,
+  "open_issues": 118,
   "contributors": "100+",
   "created_at": "2024-12-24T15:44:23Z",
-  "pushed_at": "2026-12-08T17:03:05Z",
+  "pushed_at": "2026-12-10T20:29:46Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

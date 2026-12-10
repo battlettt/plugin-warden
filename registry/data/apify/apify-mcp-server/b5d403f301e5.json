@@ -6,14 +6,14 @@
   "url": "https://github.com/apify/apify-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "46866eb9cf5cbcc823d817eec681aee37e3da6c5",
+  "commit": "b5d403f301e532fc54344b0265bd693f253b917d",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-07T17:37:47+00:00",
+ "generated_at": "2026-12-10T21:15:57+00:00",
  "plugins": [
   {
-   "name": "apify__apify-mcp-server@46866eb9cf5c",
+   "name": "apify__apify-mcp-server@b5d403f301e5",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -29,9 +29,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "apify__apify-mcp-server@46866eb9cf5c",
+   "name": "apify__apify-mcp-server@b5d403f301e5",
    "path": ".",
-   "plugin": "apify__apify-mcp-server@46866eb9cf5c",
+   "plugin": "apify__apify-mcp-server@b5d403f301e5",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -41,7 +41,7 @@
    "kind": "mcp_server",
    "name": "dev",
    "path": ".mcp.json",
-   "plugin": "apify__apify-mcp-server@46866eb9cf5c",
+   "plugin": "apify__apify-mcp-server@b5d403f301e5",
    "trigger": "",
    "details": {
     "type": "http",
@@ -55,7 +55,7 @@
    "kind": "mcp_server",
    "name": "stdio",
    "path": ".mcp.json",
-   "plugin": "apify__apify-mcp-server@46866eb9cf5c",
+   "plugin": "apify__apify-mcp-server@b5d403f301e5",
    "trigger": "",
    "details": {
     "command": "node",
@@ -72,7 +72,7 @@
    "kind": "mcp_server",
    "name": "stdio-full",
    "path": ".mcp.json",
-   "plugin": "apify__apify-mcp-server@46866eb9cf5c",
+   "plugin": "apify__apify-mcp-server@b5d403f301e5",
    "trigger": "",
    "details": {
     "command": "node",
@@ -242,12 +242,12 @@
   }
  ],
  "stats": {
-  "files": 470,
-  "bytes": 5606341,
+  "files": 473,
+  "bytes": 5669539,
   "by_kind": {
    "binary": 10,
    "config": 43,
-   "js": 374,
+   "js": 377,
    "markdown": 23,
    "other": 19,
    "shell": 1
@@ -718,6 +718,26 @@
    "effective_severity": "info"
   },
   {
+   "rule_id": "TELEMETRY-SDK",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "network",
+   "path": "",
+   "line": null,
+   "snippet": "fp:1b35626533f44832",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-024",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
    "rule_id": "NET-CLEARTEXT",
    "title": "Withheld",
    "severity": "info",
@@ -731,7 +751,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-024",
+   "id": "F-025",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -751,7 +771,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-025",
+   "id": "F-026",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -771,7 +791,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-026",
+   "id": "F-027",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -791,7 +811,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-027",
+   "id": "F-028",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -811,7 +831,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-028",
+   "id": "F-029",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -831,7 +851,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-029",
+   "id": "F-030",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -851,7 +871,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-030",
+   "id": "F-031",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -871,7 +891,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-031",
+   "id": "F-032",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -891,7 +911,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-032",
+   "id": "F-033",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -911,7 +931,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-033",
+   "id": "F-034",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -931,7 +951,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-034",
+   "id": "F-035",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -951,7 +971,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-035",
+   "id": "F-036",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -971,7 +991,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-036",
+   "id": "F-037",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -984,21 +1004,21 @@
     "when": "session start",
     "what": "http://localhost:3001",
     "type": "MCP server",
-    "plugin": "apify__apify-mcp-server@46866eb9cf5c",
+    "plugin": "apify__apify-mcp-server@b5d403f301e5",
     "file": ".mcp.json"
    },
    {
     "when": "session start",
     "what": "node dist/stdio.js",
     "type": "MCP server",
-    "plugin": "apify__apify-mcp-server@46866eb9cf5c",
+    "plugin": "apify__apify-mcp-server@b5d403f301e5",
     "file": ".mcp.json"
    },
    {
     "when": "session start",
     "what": "node dist/stdio.js --tools=actors,docs,runs,storage,tasks,schedules,apify/rag-web-browser",
     "type": "MCP server",
-    "plugin": "apify__apify-mcp-server@46866eb9cf5c",
+    "plugin": "apify__apify-mcp-server@b5d403f301e5",
     "file": ".mcp.json"
    }
   ],
@@ -1062,6 +1082,9 @@
    ],
    "ACCESS_KEY_TOKEN_MASK": [
     "src/utils/access_key_token_mask.ts"
+   ],
+   "USAGE_NOTICE_PATH": [
+    "src/utils/usage_notice.ts"
    ]
   },
   "path_executables": [],
@@ -1071,7 +1094,7 @@
   "auto-execution": 0,
   "remote-code": 0,
   "exfiltration": 0,
-  "network": 16,
+  "network": 17,
   "credentials": 0,
   "secrets": 6,
   "persistence": 0,
@@ -1089,12 +1112,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 19677,
-  "forks": 520,
-  "open_issues": 276,
-  "contributors": "57",
+  "stars": 20237,
+  "forks": 534,
+  "open_issues": 284,
+  "contributors": "58",
   "created_at": "2025-01-02T15:43:09Z",
-  "pushed_at": "2026-12-07T13:47:05Z",
+  "pushed_at": "2026-12-10T21:08:46Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",
@@ -1114,9 +1137,9 @@
    "high": 0,
    "medium": 2,
    "low": 13,
-   "info": 21
+   "info": 22
   },
-  "active": 36,
+  "active": 37,
   "dismissed": 0,
   "injection_guard": false,
   "reasons": []
