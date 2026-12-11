@@ -6,14 +6,14 @@
   "url": "https://github.com/firecrawl/firecrawl-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "481fa3c18948c342d68452c9fdaa9b04f74f36c4",
+  "commit": "ed88354aa3724ce88b455f023f5e1920df9467b4",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-09T19:23:12+00:00",
+ "generated_at": "2026-12-11T22:24:06+00:00",
  "plugins": [
   {
-   "name": "firecrawl__firecrawl-mcp-server@481fa3c18948",
+   "name": "firecrawl__firecrawl-mcp-server@ed88354aa372",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -27,9 +27,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "firecrawl__firecrawl-mcp-server@481fa3c18948",
+   "name": "firecrawl__firecrawl-mcp-server@ed88354aa372",
    "path": ".",
-   "plugin": "firecrawl__firecrawl-mcp-server@481fa3c18948",
+   "plugin": "firecrawl__firecrawl-mcp-server@ed88354aa372",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -94,12 +94,12 @@
   }
  ],
  "stats": {
-  "files": 150,
-  "bytes": 4994305,
+  "files": 153,
+  "bytes": 5079151,
   "by_kind": {
    "binary": 3,
    "config": 27,
-   "js": 108,
+   "js": 111,
    "markdown": 5,
    "other": 5,
    "shell": 2
@@ -458,6 +458,7 @@
     "scripts/surface-common.mjs"
    ],
    "api.firecrawl.dev": [
+    "src/job-runs.ts",
     "src/monitor.ts",
     "src/server.ts"
    ],
@@ -538,12 +539,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 8030,
-  "forks": 963,
+  "stars": 8043,
+  "forks": 967,
   "open_issues": 211,
   "contributors": "38",
   "created_at": "2024-12-06T07:50:27Z",
-  "pushed_at": "2026-12-09T19:14:27Z",
+  "pushed_at": "2026-12-11T20:37:49Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

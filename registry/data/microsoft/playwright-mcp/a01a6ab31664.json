@@ -6,14 +6,14 @@
   "url": "https://github.com/microsoft/playwright-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "3027823c721ee107609d3a15e36bf1920c9d8b46",
+  "commit": "a01a6ab31664b05cae989d2037fa3aa373002f46",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-09T19:18:43+00:00",
+ "generated_at": "2026-12-11T22:19:37+00:00",
  "plugins": [
   {
-   "name": "microsoft__playwright-mcp@3027823c721e",
+   "name": "microsoft__playwright-mcp@a01a6ab31664",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -27,9 +27,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "microsoft__playwright-mcp@3027823c721e",
+   "name": "microsoft__playwright-mcp@a01a6ab31664",
    "path": ".",
-   "plugin": "microsoft__playwright-mcp@3027823c721e",
+   "plugin": "microsoft__playwright-mcp@a01a6ab31664",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -52,18 +52,17 @@
      "dtest": "MCP_IN_DOCKER=1 playwright test --project=chromium-docker",
      "build": "echo OK",
      "npm-publish": "npm run lint && npm run test && npm publish",
-     "docker-build": "docker build --no-cache -t playwright-mcp-dev:latest .",
      "docker-rm": "docker rm playwright-mcp-dev",
      "docker-run": "docker run -it -p 8080:8080 --name playwright-mcp-dev playwright-mcp-dev:latest",
      "roll": "node roll.js"
     },
     "dependencies": {
-     "playwright": "1.66.0-alpha-2026-11-18",
-     "playwright-core": "1.66.0-alpha-2026-11-18"
+     "playwright": "1.66.0-alpha-2026-12-10",
+     "playwright-core": "1.66.0-alpha-2026-12-10"
     },
     "devDependencies": {
      "@modelcontextprotocol/sdk": "^1.25.2",
-     "@playwright/test": "1.66.0-alpha-2026-11-18",
+     "@playwright/test": "1.66.0-alpha-2026-12-10",
      "@types/node": "^24.3.0"
     },
     "bin": {
@@ -74,7 +73,7 @@
  ],
  "stats": {
   "files": 45,
-  "bytes": 237658,
+  "bytes": 241496,
   "by_kind": {
    "config": 13,
    "js": 14,
@@ -177,12 +176,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 40826,
-  "forks": 3569,
-  "open_issues": 2,
+  "stars": 40919,
+  "forks": 3583,
+  "open_issues": 0,
   "contributors": "72",
   "created_at": "2025-03-21T17:48:36Z",
-  "pushed_at": "2026-12-09T19:15:28Z",
+  "pushed_at": "2026-12-10T22:52:22Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

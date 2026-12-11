@@ -6,11 +6,11 @@
   "url": "https://github.com/everyinc/compound-engineering-plugin",
   "ref": null,
   "subdir": null,
-  "commit": "fc5b828b43fbed47dc05e07dd9d1967b0b1bce13",
+  "commit": "1edbd516a642fe058fd6f8b70db9ce85d306f9e8",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-04T06:09:58+00:00",
+ "generated_at": "2026-12-11T22:10:45+00:00",
  "plugins": [
   {
    "name": "compound-engineering",
@@ -1648,14 +1648,14 @@
   }
  ],
  "stats": {
-  "files": 2322,
-  "bytes": 21495931,
+  "files": 2323,
+  "bytes": 21505859,
   "by_kind": {
    "binary": 3,
    "code": 6,
    "config": 299,
    "js": 672,
-   "markdown": 1128,
+   "markdown": 1129,
    "other": 121,
    "python": 60,
    "shell": 33
@@ -4014,12 +4014,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 26330,
-  "forks": 2056,
-  "open_issues": 89,
+  "stars": 26423,
+  "forks": 2067,
+  "open_issues": 96,
   "contributors": "100+",
   "created_at": "2025-10-09T19:43:46Z",
-  "pushed_at": "2026-12-04T05:04:18Z",
+  "pushed_at": "2026-12-11T18:38:17Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

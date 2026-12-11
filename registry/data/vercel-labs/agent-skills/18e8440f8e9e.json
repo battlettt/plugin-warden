@@ -6,14 +6,14 @@
   "url": "https://github.com/vercel-labs/agent-skills",
   "ref": null,
   "subdir": null,
-  "commit": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62",
+  "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-15T02:00:50+00:00",
+ "generated_at": "2026-12-11T22:19:09+00:00",
  "plugins": [
   {
-   "name": "vercel-labs__agent-skills@1a2c79d4e6c4",
+   "name": "vercel-labs__agent-skills@18e8440f8e9e",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "vercel-labs__agent-skills@1a2c79d4e6c4",
+   "name": "vercel-labs__agent-skills@18e8440f8e9e",
    "path": ".",
-   "plugin": "vercel-labs__agent-skills@1a2c79d4e6c4",
+   "plugin": "vercel-labs__agent-skills@18e8440f8e9e",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -40,7 +40,7 @@
    "kind": "skill",
    "name": "vercel-composition-patterns",
    "path": "skills/composition-patterns/SKILL.md",
-   "plugin": "vercel-labs__agent-skills@1a2c79d4e6c4",
+   "plugin": "vercel-labs__agent-skills@18e8440f8e9e",
    "trigger": "",
    "details": {
     "description": "React composition patterns that scale. Use when refactoring components with boolean prop proliferation, building flexible component libraries, or designing reusable APIs. Triggers on tasks involving c"
@@ -50,7 +50,7 @@
    "kind": "skill",
    "name": "deploy-to-vercel",
    "path": "skills/deploy-to-vercel/SKILL.md",
-   "plugin": "vercel-labs__agent-skills@1a2c79d4e6c4",
+   "plugin": "vercel-labs__agent-skills@18e8440f8e9e",
    "trigger": "",
    "details": {
     "description": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this live\", or \"create a preview deployment\"."
@@ -60,7 +60,7 @@
    "kind": "skill",
    "name": "vercel-react-best-practices",
    "path": "skills/react-best-practices/SKILL.md",
-   "plugin": "vercel-labs__agent-skills@1a2c79d4e6c4",
+   "plugin": "vercel-labs__agent-skills@18e8440f8e9e",
    "trigger": "",
    "details": {
     "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patter"
@@ -70,7 +70,7 @@
    "kind": "skill",
    "name": "vercel-react-native-skills",
    "path": "skills/react-native-skills/SKILL.md",
-   "plugin": "vercel-labs__agent-skills@1a2c79d4e6c4",
+   "plugin": "vercel-labs__agent-skills@18e8440f8e9e",
    "trigger": "",
    "details": {
     "description": "React Native and Expo best practices for building performant mobile apps. Use when building React Native components, optimizing list performance, implementing animations, or working with native module"
@@ -80,7 +80,7 @@
    "kind": "skill",
    "name": "vercel-react-view-transitions",
    "path": "skills/react-view-transitions/SKILL.md",
-   "plugin": "vercel-labs__agent-skills@1a2c79d4e6c4",
+   "plugin": "vercel-labs__agent-skills@18e8440f8e9e",
    "trigger": "",
    "details": {
     "description": "Guide for implementing smooth, native-feeling animations using React's View Transition API (`<ViewTransition>` component, `addTransitionType`, and CSS view transition pseudo-elements). Use this skill "
@@ -90,7 +90,7 @@
    "kind": "skill",
    "name": "vercel-cli-with-tokens",
    "path": "skills/vercel-cli-with-tokens/SKILL.md",
-   "plugin": "vercel-labs__agent-skills@1a2c79d4e6c4",
+   "plugin": "vercel-labs__agent-skills@18e8440f8e9e",
    "trigger": "",
    "details": {
     "description": "Deploy and manage projects on Vercel using token-based authentication. Use when working with Vercel CLI using access tokens rather than interactive login \u2014 e.g. \"deploy to vercel\", \"set up vercel\", \"a"
@@ -100,7 +100,7 @@
    "kind": "skill",
    "name": "vercel-optimize",
    "path": "skills/vercel-optimize/SKILL.md",
-   "plugin": "vercel-labs__agent-skills@1a2c79d4e6c4",
+   "plugin": "vercel-labs__agent-skills@18e8440f8e9e",
    "trigger": "",
    "details": {
     "description": "\"Use for Vercel cost and performance optimization on deployed projects, especially Next.js, SvelteKit, Nuxt, and limited Astro apps. Collect Vercel metrics, usage, project config, and code scan result"
@@ -110,7 +110,7 @@
    "kind": "skill",
    "name": "web-design-guidelines",
    "path": "skills/web-design-guidelines/SKILL.md",
-   "plugin": "vercel-labs__agent-skills@1a2c79d4e6c4",
+   "plugin": "vercel-labs__agent-skills@18e8440f8e9e",
    "trigger": "",
    "details": {
     "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\"."
@@ -120,7 +120,7 @@
    "kind": "skill",
    "name": "writing-guidelines",
    "path": "skills/writing-guidelines/SKILL.md",
-   "plugin": "vercel-labs__agent-skills@1a2c79d4e6c4",
+   "plugin": "vercel-labs__agent-skills@18e8440f8e9e",
    "trigger": "",
    "details": {
     "description": "Review docs/prose for Writing Guidelines compliance. Use when asked to \"review my docs\", \"check writing style\", \"audit prose\", \"review docs voice and tone\", or \"check this page against the writing han"
@@ -191,13 +191,13 @@
   }
  ],
  "stats": {
-  "files": 444,
-  "bytes": 7659804,
+  "files": 445,
+  "bytes": 7673277,
   "by_kind": {
    "binary": 5,
    "config": 61,
    "js": 164,
-   "markdown": 209,
+   "markdown": 210,
    "other": 5
   },
   "vendored_files": 0,
@@ -312,7 +312,7 @@
    "category": "integrity",
    "path": "",
    "line": null,
-   "snippet": "fp:b4a74d131ed601bb",
+   "snippet": "fp:1f7960913950e3e0",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -403,6 +403,7 @@
   "destructive": 0,
   "privilege": 0,
   "obfuscation": 0,
+  "surveillance": 0,
   "prompt-injection": 1,
   "permissions": 0,
   "supply-chain": 1,
@@ -412,12 +413,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 34069,
-  "forks": 2971,
-  "open_issues": 199,
-  "contributors": "27",
+  "stars": 35820,
+  "forks": 3135,
+  "open_issues": 216,
+  "contributors": "29",
   "created_at": "2025-12-08T19:10:06Z",
-  "pushed_at": "2026-11-12T14:09:10Z",
+  "pushed_at": "2026-12-11T12:34:38Z",
   "license": null,
   "archived": false,
   "owner_type": "Organization",
@@ -429,7 +430,7 @@
  },
  "scanners": {},
  "agent": null,
- "tool_version": "0.2.0",
+ "tool_version": "0.3.0",
  "verdict": {
   "level": "review",
   "label": "Review before installing",

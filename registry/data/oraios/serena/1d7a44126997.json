@@ -6,14 +6,14 @@
   "url": "https://github.com/oraios/serena",
   "ref": null,
   "subdir": null,
-  "commit": "ea2578fd3a9e4c6e4ecd6ecabca5b303a5621950",
+  "commit": "1d7a441269972ab66590696bb29aaa02b4066e9d",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-05T14:44:34+00:00",
+ "generated_at": "2026-12-11T22:19:56+00:00",
  "plugins": [
   {
-   "name": "oraios__serena@ea2578fd3a9e",
+   "name": "oraios__serena@1d7a44126997",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -27,9 +27,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "oraios__serena@ea2578fd3a9e",
+   "name": "oraios__serena@1d7a44126997",
    "path": ".",
-   "plugin": "oraios__serena@ea2578fd3a9e",
+   "plugin": "oraios__serena@1d7a44126997",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -147,16 +147,16 @@
   }
  ],
  "stats": {
-  "files": 1217,
-  "bytes": 9667269,
+  "files": 1222,
+  "bytes": 9719315,
   "by_kind": {
    "binary": 23,
    "code": 55,
    "config": 116,
    "js": 48,
    "markdown": 67,
-   "other": 361,
-   "python": 534,
+   "other": 364,
+   "python": 536,
    "shell": 13
   },
   "vendored_files": 0,
@@ -628,12 +628,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 31985,
-  "forks": 2193,
-  "open_issues": 167,
+  "stars": 32131,
+  "forks": 2215,
+  "open_issues": 179,
   "contributors": "100+",
   "created_at": "2025-03-23T22:35:24Z",
-  "pushed_at": "2026-12-04T10:19:52Z",
+  "pushed_at": "2026-12-11T16:22:47Z",
   "license": "NOASSERTION",
   "archived": false,
   "owner_type": "Organization",
