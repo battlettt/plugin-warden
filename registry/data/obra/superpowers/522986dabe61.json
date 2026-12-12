@@ -1,0 +1,706 @@
+{
+ "target": {
+  "display": "obra/superpowers",
+  "raw": "obra/superpowers",
+  "kind": "github",
+  "url": "https://github.com/obra/superpowers",
+  "ref": null,
+  "subdir": null,
+  "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "marketplace": null
+ },
+ "root": "",
+ "generated_at": "2026-12-12T20:55:11+00:00",
+ "plugins": [
+  {
+   "name": "superpowers",
+   "path": ".",
+   "source": "manifest",
+   "version": "7.1.0",
+   "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques"
+  }
+ ],
+ "component_counts": {
+  "hook": 1,
+  "manifest": 1,
+  "marketplace": 1,
+  "package": 2,
+  "skill": 15
+ },
+ "components": [
+  {
+   "kind": "manifest",
+   "name": "superpowers",
+   "path": ".claude-plugin/plugin.json",
+   "plugin": "superpowers",
+   "trigger": "",
+   "details": {
+    "source": "manifest",
+    "version": "7.1.0",
+    "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques",
+    "author": {
+     "name": "Jesse Vincent",
+     "email": "jesse@fsck.com"
+    },
+    "repository": "https://github.com/obra/superpowers",
+    "license": "MIT"
+   }
+  },
+  {
+   "kind": "hook",
+   "name": "SessionStart[0.0]",
+   "path": "hooks/hooks.json",
+   "plugin": "superpowers",
+   "trigger": "SessionStart",
+   "details": {
+    "matcher": "startup|clear|compact",
+    "type": "command",
+    "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/run-hook.cmd\" session-start",
+    "async": false,
+    "shell": "bash"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "brainstorming",
+   "path": "skills/brainstorming/SKILL.md",
+   "plugin": "superpowers",
+   "trigger": "",
+   "details": {
+    "description": "\"You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, "
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "diagnosing-superpowers",
+   "path": "skills/diagnosing-superpowers/SKILL.md",
+   "plugin": "superpowers",
+   "trigger": "",
+   "details": {
+    "description": "Use when a superpowers session went wrong and your human partner wants to know why \u2014 repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, \"it took too long\", \"why is it so e"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "dispatching-parallel-agents",
+   "path": "skills/dispatching-parallel-agents/SKILL.md",
+   "plugin": "superpowers",
+   "trigger": "",
+   "details": {
+    "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "executing-plans",
+   "path": "skills/executing-plans/SKILL.md",
+   "plugin": "superpowers",
+   "trigger": "",
+   "details": {
+    "description": "Use when executing an implementation plan in the current session as the implementer yourself \u2014 your human partner chose inline execution, or no subagent tool is available"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "finishing-a-development-branch",
+   "path": "skills/finishing-a-development-branch/SKILL.md",
+   "plugin": "superpowers",
+   "trigger": "",
+   "details": {
+    "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "receiving-code-review",
+   "path": "skills/receiving-code-review/SKILL.md",
+   "plugin": "superpowers",
+   "trigger": "",
+   "details": {
+    "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "requesting-code-review",
+   "path": "skills/requesting-code-review/SKILL.md",
+   "plugin": "superpowers",
+   "trigger": "",
+   "details": {
+    "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "subagent-driven-development",
+   "path": "skills/subagent-driven-development/SKILL.md",
+   "plugin": "superpowers",
+   "trigger": "",
+   "details": {
+    "description": "Use when executing implementation plans with independent tasks in the current session"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "systematic-debugging",
+   "path": "skills/systematic-debugging/SKILL.md",
+   "plugin": "superpowers",
+   "trigger": "",
+   "details": {
+    "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "test-driven-development",
+   "path": "skills/test-driven-development/SKILL.md",
+   "plugin": "superpowers",
+   "trigger": "",
+   "details": {
+    "description": "Use when implementing any feature or bugfix, before writing implementation code"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "using-git-worktrees",
+   "path": "skills/using-git-worktrees/SKILL.md",
+   "plugin": "superpowers",
+   "trigger": "",
+   "details": {
+    "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "using-superpowers",
+   "path": "skills/using-superpowers/SKILL.md",
+   "plugin": "superpowers",
+   "trigger": "",
+   "details": {
+    "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "verification-before-completion",
+   "path": "skills/verification-before-completion/SKILL.md",
+   "plugin": "superpowers",
+   "trigger": "",
+   "details": {
+    "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "writing-plans",
+   "path": "skills/writing-plans/SKILL.md",
+   "plugin": "superpowers",
+   "trigger": "",
+   "details": {
+    "description": "Use when you have a spec or requirements for a multi-step task, before touching code"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "writing-skills",
+   "path": "skills/writing-skills/SKILL.md",
+   "plugin": "superpowers",
+   "trigger": "",
+   "details": {
+    "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment"
+   }
+  },
+  {
+   "kind": "package",
+   "name": "superpowers",
+   "path": "package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {},
+    "dependencies": {},
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
+   "name": "brainstorm-server-tests",
+   "path": "tests/brainstorm-server/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {
+     "test": "node ws-protocol.test.js && node helper.test.js && node browser-launcher.test.js && node auth.test.js && node branding.test.js && node server.test.js && node lifecycle.test.js && bash start-server.test.sh && bash stop-server.test.sh"
+    },
+    "dependencies": {
+     "ws": "^8.23.0"
+    },
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "marketplace",
+   "name": "superpowers-dev",
+   "path": ".claude-plugin/marketplace.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "plugins": [
+     {
+      "name": "superpowers",
+      "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques",
+      "version": "7.1.0",
+      "source": "./",
+      "author": {
+       "name": "Jesse Vincent",
+       "email": "jesse@fsck.com"
+      }
+     }
+    ],
+    "owner": {
+     "name": "Jesse Vincent",
+     "email": "jesse@fsck.com"
+    }
+   }
+  }
+ ],
+ "stats": {
+  "files": 239,
+  "bytes": 1765502,
+  "by_kind": {
+   "binary": 2,
+   "config": 21,
+   "js": 19,
+   "markdown": 114,
+   "other": 15,
+   "python": 6,
+   "shell": 62
+  },
+  "vendored_files": 0,
+  "plugins": 1,
+  "components": 20
+ },
+ "findings": [
+  {
+   "rule_id": "HOOK-CONTEXT-INJECTION",
+   "title": "Withheld",
+   "severity": "medium",
+   "category": "prompt-injection",
+   "path": "",
+   "line": null,
+   "snippet": "fp:79034e0c226fa837",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-001",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "medium"
+  },
+  {
+   "rule_id": "TAMPER-CLAUDE-CONFIG",
+   "title": "Withheld",
+   "severity": "low",
+   "category": "config-tampering",
+   "path": "",
+   "line": null,
+   "snippet": "fp:3366518ccf9b5d8f",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-002",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "low"
+  },
+  {
+   "rule_id": "TAMPER-BYPASS-PERMISSIONS",
+   "title": "Withheld",
+   "severity": "low",
+   "category": "permissions",
+   "path": "",
+   "line": null,
+   "snippet": "fp:aa1756bb0293015d",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-003",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "low"
+  },
+  {
+   "rule_id": "TAMPER-BYPASS-PERMISSIONS",
+   "title": "Withheld",
+   "severity": "low",
+   "category": "permissions",
+   "path": "",
+   "line": null,
+   "snippet": "fp:464bde8898348cf2",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-004",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "low"
+  },
+  {
+   "rule_id": "TAMPER-BYPASS-PERMISSIONS",
+   "title": "Withheld",
+   "severity": "low",
+   "category": "permissions",
+   "path": "",
+   "line": null,
+   "snippet": "fp:a9f75fd7922483f5",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-005",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "low"
+  },
+  {
+   "rule_id": "TAMPER-BYPASS-PERMISSIONS",
+   "title": "Withheld",
+   "severity": "low",
+   "category": "permissions",
+   "path": "",
+   "line": null,
+   "snippet": "fp:19523a90690a96e5",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-006",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "low"
+  },
+  {
+   "rule_id": "TAMPER-BYPASS-PERMISSIONS",
+   "title": "Withheld",
+   "severity": "low",
+   "category": "permissions",
+   "path": "",
+   "line": null,
+   "snippet": "fp:ad60fb0d7426ffe0",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-007",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "low"
+  },
+  {
+   "rule_id": "PERSIST-DETACHED",
+   "title": "Withheld",
+   "severity": "low",
+   "category": "persistence",
+   "path": "",
+   "line": null,
+   "snippet": "fp:1d1583ca2dd7d240",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-008",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "low"
+  },
+  {
+   "rule_id": "PROMPT-HIDDEN-COMMENT",
+   "title": "Withheld",
+   "severity": "low",
+   "category": "prompt-injection",
+   "path": "",
+   "line": null,
+   "snippet": "fp:ce049222abd119cd",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-009",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "low"
+  },
+  {
+   "rule_id": "PROMPT-PRIORITY",
+   "title": "Withheld",
+   "severity": "low",
+   "category": "prompt-injection",
+   "path": "",
+   "line": null,
+   "snippet": "fp:cf5048e980ac02bc",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-010",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "low"
+  },
+  {
+   "rule_id": "PERSIST-DETACHED",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "persistence",
+   "path": "",
+   "line": null,
+   "snippet": "fp:1e8cc2271cad2fb4",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-011",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "PERSIST-DETACHED",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "persistence",
+   "path": "",
+   "line": null,
+   "snippet": "fp:e10c2a025a1858fe",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-012",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "PROMPT-PRIORITY",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "prompt-injection",
+   "path": "",
+   "line": null,
+   "snippet": "fp:4035832fc9172a52",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-013",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "PROMPT-PRIORITY",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "prompt-injection",
+   "path": "",
+   "line": null,
+   "snippet": "fp:05e1aad49f8adfaa",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-014",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "PROMPT-PRIORITY",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "prompt-injection",
+   "path": "",
+   "line": null,
+   "snippet": "fp:1f3e7cab96cab461",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-015",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "HOOK-CONTEXT-INJECTION",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "prompt-injection",
+   "path": "",
+   "line": null,
+   "snippet": "fp:07f9d5d27078a82c",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-016",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  }
+ ],
+ "surface": {
+  "auto_runs": [
+   {
+    "when": "SessionStart (startup|clear|compact)",
+    "what": "\"${CLAUDE_PLUGIN_ROOT}/hooks/run-hook.cmd\" session-start",
+    "type": "command hook",
+    "plugin": "superpowers",
+    "file": "hooks/hooks.json"
+   }
+  ],
+  "processes": [],
+  "hosts": {},
+  "sensitive_paths": {
+   "Cookies": [
+    "skills/brainstorming/scripts/server.cjs"
+   ]
+  },
+  "env_vars": {
+   "BRAINSTORM_TOKEN_FILE": [
+    "skills/brainstorming/scripts/server.cjs"
+   ],
+   "BRAINSTORM_TOKEN": [
+    "skills/brainstorming/scripts/server.cjs"
+   ],
+   "TEST_PATTERN": [
+    "skills/systematic-debugging/find-polluter.sh"
+   ]
+  },
+  "path_executables": [],
+  "context_injection": [
+   "SessionStart hook in hooks/hooks.json",
+   "hooks/session-start writes additionalContext"
+  ]
+ },
+ "coverage": {
+  "auto-execution": 0,
+  "remote-code": 0,
+  "exfiltration": 0,
+  "network": 0,
+  "credentials": 0,
+  "secrets": 0,
+  "persistence": 3,
+  "config-tampering": 1,
+  "destructive": 0,
+  "privilege": 0,
+  "obfuscation": 0,
+  "surveillance": 0,
+  "prompt-injection": 7,
+  "permissions": 5,
+  "supply-chain": 0,
+  "integrity": 0,
+  "impersonation": 0,
+  "vulnerable-dependency": 0
+ },
+ "notes": [],
+ "metadata": {
+  "stars": 336819,
+  "forks": 30066,
+  "open_issues": 235,
+  "contributors": "37",
+  "created_at": "2025-10-09T19:45:18Z",
+  "pushed_at": "2026-12-12T00:33:23Z",
+  "license": "MIT",
+  "archived": false,
+  "owner_type": "User",
+  "description": "An agentic skills framework & software development methodology that works.",
+  "signals": [],
+  "error": null
+ },
+ "scanners": {},
+ "agent": null,
+ "tool_version": "0.3.0",
+ "verdict": {
+  "level": "caution",
+  "label": "Install with precautions",
+  "score": 14,
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "medium": 1,
+   "low": 9,
+   "info": 6
+  },
+  "active": 16,
+  "dismissed": 0,
+  "injection_guard": false,
+  "reasons": []
+ },
+ "recommended_precautions": [
+  "review-context-injection",
+  "disable-hooks",
+  "protect-claude-config",
+  "disable-plugin",
+  "lock-permission-mode",
+  "check-persistence"
+ ],
+ "settings_snippet": {}
+}
