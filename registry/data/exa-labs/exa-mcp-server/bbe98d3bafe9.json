@@ -6,24 +6,24 @@
   "url": "https://github.com/exa-labs/exa-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "46fdb113e6c7c8e4fa75fb833cf411bb12bb4d77",
+  "commit": "bbe98d3bafe9f6ed08e76d549e6947c34775296b",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-02T00:18:33+00:00",
+ "generated_at": "2026-12-13T20:11:49+00:00",
  "plugins": [
   {
    "name": "exa",
    "path": ".",
    "source": "manifest",
-   "version": "3.5.1",
+   "version": "3.5.2",
    "description": "Exa web search, content fetching, and multi-step research via MCP tools and skills."
   },
   {
    "name": "exa",
    "path": "plugins/exa",
    "source": "manifest",
-   "version": "3.5.1",
+   "version": "3.5.2",
    "description": "Exa web search, content fetching, and multi-step research via MCP tools and skills."
   }
  ],
@@ -43,7 +43,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "3.5.1",
+    "version": "3.5.2",
     "description": "Exa web search, content fetching, and multi-step research via MCP tools and skills.",
     "author": {
      "name": "Exa",
@@ -68,7 +68,7 @@
   },
   {
    "kind": "skill",
-   "name": "Exa Agent",
+   "name": "exa-agent",
    "path": "skills/exa-agent/SKILL.md",
    "plugin": "exa",
    "trigger": "",
@@ -94,7 +94,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "3.5.1",
+    "version": "3.5.2",
     "description": "Exa web search, content fetching, and multi-step research via MCP tools and skills.",
     "author": {
      "name": "Exa",
@@ -120,7 +120,7 @@
   },
   {
    "kind": "skill",
-   "name": "Exa Agent",
+   "name": "exa-agent",
    "path": "plugins/exa/skills/exa-agent/SKILL.md",
    "plugin": "exa",
    "trigger": "",
@@ -170,7 +170,6 @@
     },
     "dependencies": {
      "@modelcontextprotocol/sdk": "^1.12.1",
-     "agnost": "^0.2.0",
      "exa-js": "^2.16.0",
      "jose": "^6.2.2",
      "mcp-handler": "^1.0.4",
@@ -205,7 +204,7 @@
       "name": "exa",
       "source": "./plugins/exa",
       "description": "Connect AI agents to Exa for web search, content fetching, and multi-step research.",
-      "version": "3.5.1",
+      "version": "3.5.2",
       "author": {
        "name": "Exa",
        "email": "hello@exa.ai"
@@ -242,7 +241,7 @@
  ],
  "stats": {
   "files": 89,
-  "bytes": 669892,
+  "bytes": 659276,
   "by_kind": {
    "binary": 1,
    "config": 18,
@@ -416,12 +415,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 5288,
-  "forks": 414,
-  "open_issues": 9,
+  "stars": 5331,
+  "forks": 422,
+  "open_issues": 10,
   "contributors": "32",
   "created_at": "2024-11-27T23:38:35Z",
-  "pushed_at": "2026-12-01T20:45:06Z",
+  "pushed_at": "2026-12-13T04:53:52Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

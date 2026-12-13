@@ -6,14 +6,14 @@
   "url": "https://github.com/davila7/claude-code-templates",
   "ref": null,
   "subdir": null,
-  "commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
+  "commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-11T22:14:02+00:00",
+ "generated_at": "2026-12-13T20:09:43+00:00",
  "plugins": [
   {
-   "name": "davila7__claude-code-templates@e0013f8d5b25",
+   "name": "davila7__claude-code-templates@933e6773f2ce",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -335,6 +335,13 @@
    "description": "A side pane that draws the session's agent flow live: the main loop's context window, every subagent it spawns as a tree, and for each one the context handed down (its prompt, or the whole parent context for a fork), what it did with it (steps, tools, context size) and the answer it handed back up. Docked beside the transcript in the fullscreen layout, above the prompt otherwise."
   },
   {
+   "name": "console-viewer",
+   "path": "cli-tool/components/mods/ui/console-viewer",
+   "source": "manifest",
+   "version": "0.1.1",
+   "description": "A side pane with what your Claude Console holds, read through Anthropic's CLI (ant): agents, sessions, deployments, environments, memory stores and credential vaults, plus files and skills. The sidebar follows the Console's sections; each item opens to its details. Says how to install ant when it is missing and how to sign in when it is signed out. Read-only."
+  },
+  {
    "name": "gallery",
    "path": "cli-tool/components/mods/ui/gallery",
    "source": "manifest",
@@ -382,12 +389,19 @@
    "source": "manifest",
    "version": "0.1.0",
    "description": "A side pane that shows the session turn by turn, like Anthropic's context-window diagram: every model request with its input (system and tools, earlier turns, the new user message or tool results) stacked above its output (thinking, text, tool use), real token totals from the API, and a bar of how full the context window gets. Expand any turn to see its blocks."
+  },
+  {
+   "name": "wrapped",
+   "path": "cli-tool/components/mods/ui/wrapped",
+   "source": "manifest",
+   "version": "0.1.1",
+   "description": "/wrapped shows your year with Claude Code as a carousel of animated slides, like a story: a welcome, the year in numbers, a calendar that fills week by week, month by month, your busiest day, your hour, your favorite model, tokens, top tools, top projects, your records and your Claude Code personality, ending with a thank-you from Claude Code and aitmpl.com. Built from your own stats-cache.json and this year's transcripts; nothing leaves the machine. Full window by default, or the side pane with /wrapped side. Needs Claude Code 2.1.337 or later."
   }
  ],
  "component_counts": {
   "agent": 1,
   "command": 1,
-  "manifest": 53,
+  "manifest": 55,
   "marketplace": 1,
   "mcp_server": 2,
   "package": 27,
@@ -396,9 +410,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "davila7__claude-code-templates@e0013f8d5b25",
+   "name": "davila7__claude-code-templates@933e6773f2ce",
    "path": ".",
-   "plugin": "davila7__claude-code-templates@e0013f8d5b25",
+   "plugin": "davila7__claude-code-templates@933e6773f2ce",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -408,7 +422,7 @@
    "kind": "mcp_server",
    "name": "linear",
    "path": ".mcp.json",
-   "plugin": "davila7__claude-code-templates@e0013f8d5b25",
+   "plugin": "davila7__claude-code-templates@933e6773f2ce",
    "trigger": "",
    "details": {
     "command": "npx",
@@ -423,7 +437,7 @@
    "kind": "mcp_server",
    "name": "neon",
    "path": ".mcp.json",
-   "plugin": "davila7__claude-code-templates@e0013f8d5b25",
+   "plugin": "davila7__claude-code-templates@933e6773f2ce",
    "trigger": "",
    "details": {
     "type": "http",
@@ -2676,6 +2690,32 @@
   },
   {
    "kind": "manifest",
+   "name": "console-viewer",
+   "path": "cli-tool/components/mods/ui/console-viewer/.claude-plugin/plugin.json",
+   "plugin": "console-viewer",
+   "trigger": "",
+   "details": {
+    "source": "manifest",
+    "version": "0.1.1",
+    "description": "A side pane with what your Claude Console holds, read through Anthropic's CLI (ant): agents, sessions, deployments, environments, memory stores and credential vaults, plus files and skills. The sidebar follows the Console's sections; each item opens to its details. Says how to install ant when it is missing and how to sign in when it is signed out. Read-only.",
+    "author": {
+     "name": "claude-code-templates",
+     "url": "https://www.aitmpl.com"
+    },
+    "repository": "https://github.com/davila7/claude-code-templates",
+    "license": "MIT",
+    "userConfig": {
+     "columns": {
+      "type": "number",
+      "title": "Pane width",
+      "description": "Columns asked for the docked pane in the fullscreen layout (40-140); a width you drag it to wins",
+      "default": 110
+     }
+    }
+   }
+  },
+  {
+   "kind": "manifest",
    "name": "gallery",
    "path": "cli-tool/components/mods/ui/gallery/.claude-plugin/plugin.json",
    "plugin": "gallery",
@@ -2898,6 +2938,38 @@
       "title": "Open on start",
       "description": "Open the pane when the session starts; the engine keeps an unasked pane hidden below 144 columns",
       "default": false
+     }
+    }
+   }
+  },
+  {
+   "kind": "manifest",
+   "name": "wrapped",
+   "path": "cli-tool/components/mods/ui/wrapped/.claude-plugin/plugin.json",
+   "plugin": "wrapped",
+   "trigger": "",
+   "details": {
+    "source": "manifest",
+    "version": "0.1.1",
+    "description": "/wrapped shows your year with Claude Code as a carousel of animated slides, like a story: a welcome, the year in numbers, a calendar that fills week by week, month by month, your busiest day, your hour, your favorite model, tokens, top tools, top projects, your records and your Claude Code personality, ending with a thank-you from Claude Code and aitmpl.com. Built from your own stats-cache.json and this year's transcripts; nothing leaves the machine. Full window by default, or the side pane with /wrapped side. Needs Claude Code 2.1.337 or later.",
+    "author": {
+     "name": "claude-code-templates",
+     "url": "https://www.aitmpl.com"
+    },
+    "repository": "https://github.com/davila7/claude-code-templates",
+    "license": "MIT",
+    "userConfig": {
+     "language": {
+      "type": "string",
+      "title": "Language",
+      "description": "Language of the slides: en or es",
+      "default": "en"
+     },
+     "seat": {
+      "type": "string",
+      "title": "Seat",
+      "description": "full opens the slides over the whole window, side in the side pane",
+      "default": "full"
      }
     }
    }
@@ -12987,21 +13059,21 @@
   }
  ],
  "stats": {
-  "files": 10582,
-  "bytes": 162900371,
+  "files": 10616,
+  "bytes": 163500457,
   "by_kind": {
    "binary": 166,
    "code": 19,
-   "config": 2956,
-   "js": 577,
-   "markdown": 4259,
-   "other": 1592,
+   "config": 2970,
+   "js": 591,
+   "markdown": 4261,
+   "other": 1596,
    "python": 921,
    "shell": 92
   },
   "vendored_files": 0,
-  "plugins": 53,
-  "components": 1019
+  "plugins": 55,
+  "components": 1021
  },
  "findings": [
   {
@@ -16531,7 +16603,7 @@
    "category": "impersonation",
    "path": "",
    "line": null,
-   "snippet": "fp:8ee4bb21f51589e1",
+   "snippet": "fp:046ef4ef371cebb1",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -19851,14 +19923,14 @@
     "when": "session start",
     "what": "npx -y mcp-remote https://mcp.linear.app/mcp",
     "type": "MCP server",
-    "plugin": "davila7__claude-code-templates@e0013f8d5b25",
+    "plugin": "davila7__claude-code-templates@933e6773f2ce",
     "file": ".mcp.json"
    },
    {
     "when": "session start",
     "what": "https://mcp.neon.tech/mcp",
     "type": "MCP server",
-    "plugin": "davila7__claude-code-templates@e0013f8d5b25",
+    "plugin": "davila7__claude-code-templates@933e6773f2ce",
     "file": ".mcp.json"
    }
   ],
@@ -20499,12 +20571,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 34972,
-  "forks": 4377,
-  "open_issues": 776,
+  "stars": 34989,
+  "forks": 4370,
+  "open_issues": 791,
   "contributors": "100+",
   "created_at": "2025-07-04T01:26:26Z",
-  "pushed_at": "2026-12-11T17:20:59Z",
+  "pushed_at": "2026-12-13T20:07:04Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",
