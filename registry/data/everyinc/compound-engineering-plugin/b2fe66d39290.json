@@ -6,11 +6,11 @@
   "url": "https://github.com/everyinc/compound-engineering-plugin",
   "ref": null,
   "subdir": null,
-  "commit": "e0f0e825bed60dbbee0f3d3a2463e2c6975aea39",
+  "commit": "b2fe66d39290a23108a24b97ade6bfbfd746fce7",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-12T20:55:27+00:00",
+ "generated_at": "2026-12-14T22:59:50+00:00",
  "plugins": [
   {
    "name": "compound-engineering",
@@ -23,7 +23,7 @@
  "component_counts": {
   "manifest": 1,
   "marketplace": 1,
-  "package": 66,
+  "package": 67,
   "skill": 47
  },
  "components": [
@@ -1616,6 +1616,20 @@
    }
   },
   {
+   "kind": "package",
+   "name": "tests/skill-eval-cell/fixtures/work-ticket-linked-plan/package.json",
+   "path": "tests/skill-eval-cell/fixtures/work-ticket-linked-plan/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {},
+    "dependencies": {},
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
    "kind": "marketplace",
    "name": "compound-engineering-plugin",
    "path": ".claude-plugin/marketplace.json",
@@ -1648,21 +1662,21 @@
   }
  ],
  "stats": {
-  "files": 2329,
-  "bytes": 21592448,
+  "files": 2333,
+  "bytes": 21602590,
   "by_kind": {
    "binary": 3,
    "code": 6,
-   "config": 299,
-   "js": 674,
-   "markdown": 1131,
+   "config": 300,
+   "js": 676,
+   "markdown": 1132,
    "other": 123,
    "python": 60,
    "shell": 33
   },
   "vendored_files": 0,
   "plugins": 1,
-  "components": 115
+  "components": 116
  },
  "findings": [
   {
@@ -4014,12 +4028,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 26433,
-  "forks": 2043,
+  "stars": 26461,
+  "forks": 2048,
   "open_issues": 94,
   "contributors": "100+",
   "created_at": "2025-10-09T19:43:46Z",
-  "pushed_at": "2026-12-12T01:46:47Z",
+  "pushed_at": "2026-12-14T09:31:29Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

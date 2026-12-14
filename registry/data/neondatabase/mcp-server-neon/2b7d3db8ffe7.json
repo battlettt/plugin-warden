@@ -6,14 +6,14 @@
   "url": "https://github.com/neondatabase/mcp-server-neon",
   "ref": null,
   "subdir": null,
-  "commit": "5168b5128cdc05636e02b0fa356b3af16493e92c",
+  "commit": "2b7d3db8ffe79fe5ed2eff5f665037511215ed92",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-11T22:24:31+00:00",
+ "generated_at": "2026-12-14T23:10:54+00:00",
  "plugins": [
   {
-   "name": "neondatabase__mcp-server-neon@5168b5128cdc",
+   "name": "neondatabase__mcp-server-neon@2b7d3db8ffe7",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "neondatabase__mcp-server-neon@5168b5128cdc",
+   "name": "neondatabase__mcp-server-neon@2b7d3db8ffe7",
    "path": ".",
-   "plugin": "neondatabase__mcp-server-neon@5168b5128cdc",
+   "plugin": "neondatabase__mcp-server-neon@2b7d3db8ffe7",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -134,7 +134,7 @@
      "@segment/analytics-node": "2.2.1",
      "@sentry/node": "10.78.0",
      "@vercel/functions": "3.3.4",
-     "effect": "4.1.4",
+     "effect": "4.2.1",
      "he": "1.2.0",
      "jose": "6.2.2",
      "keyv": "5.3.2",
@@ -200,12 +200,12 @@
   }
  ],
  "stats": {
-  "files": 691,
-  "bytes": 6580917,
+  "files": 692,
+  "bytes": 6590167,
   "by_kind": {
    "binary": 53,
    "config": 22,
-   "js": 528,
+   "js": 529,
    "markdown": 45,
    "other": 43
   },
@@ -2085,11 +2085,11 @@
  "notes": [],
  "metadata": {
   "stars": 672,
-  "forks": 136,
-  "open_issues": 49,
+  "forks": 138,
+  "open_issues": 53,
   "contributors": "27",
   "created_at": "2024-11-29T19:08:55Z",
-  "pushed_at": "2026-12-11T13:24:42Z",
+  "pushed_at": "2026-12-14T22:02:19Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

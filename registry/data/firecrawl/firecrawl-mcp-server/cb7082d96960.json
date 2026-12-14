@@ -6,14 +6,14 @@
   "url": "https://github.com/firecrawl/firecrawl-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "8e9582e9775c57836c38f0d30b7cc1782385b84a",
+  "commit": "cb7082d969606866812de5dfb5195ca2010549b9",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-12T21:04:09+00:00",
+ "generated_at": "2026-12-14T23:10:33+00:00",
  "plugins": [
   {
-   "name": "firecrawl__firecrawl-mcp-server@8e9582e9775c",
+   "name": "firecrawl__firecrawl-mcp-server@cb7082d96960",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -27,9 +27,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "firecrawl__firecrawl-mcp-server@8e9582e9775c",
+   "name": "firecrawl__firecrawl-mcp-server@cb7082d96960",
    "path": ".",
-   "plugin": "firecrawl__firecrawl-mcp-server@8e9582e9775c",
+   "plugin": "firecrawl__firecrawl-mcp-server@cb7082d96960",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -56,22 +56,22 @@
      "publish-beta": "npm run build && npm publish --tag beta"
     },
     "dependencies": {
-     "@modelcontextprotocol/server": "2.4.0",
-     "firecrawl": "4.51.0",
+     "@modelcontextprotocol/server": "2.5.0",
+     "firecrawl": "4.59.0",
      "hono": "^4.13.16",
      "xsschema": "^0.4.4",
-     "zod": "~4.2.1"
+     "zod": "~4.6.7"
     },
     "devDependencies": {
-     "@modelcontextprotocol/client": "2.4.0",
-     "@modelcontextprotocol/sdk": "1.32.1",
-     "@types/node": "^24.3.1",
-     "@typescript-eslint/eslint-plugin": "8.48.1",
-     "@typescript-eslint/parser": "8.48.1",
+     "@modelcontextprotocol/client": "2.5.0",
+     "@modelcontextprotocol/sdk": "1.32.2",
+     "@types/node": "^24.19.5",
+     "@typescript-eslint/eslint-plugin": "8.75.0",
+     "@typescript-eslint/parser": "8.75.0",
      "eslint": "8.57.1",
-     "eslint-config-prettier": "10.1.8",
+     "eslint-config-prettier": "10.2.0",
      "tsup": "^8.5.0",
-     "typescript": "^5.9.2"
+     "typescript": "^5.9.3"
     },
     "bin": {
      "firecrawl-mcp": "dist/index.js"
@@ -94,12 +94,12 @@
   }
  ],
  "stats": {
-  "files": 153,
-  "bytes": 5079660,
+  "files": 154,
+  "bytes": 5060570,
   "by_kind": {
    "binary": 3,
    "config": 27,
-   "js": 111,
+   "js": 112,
    "markdown": 5,
    "other": 5,
    "shell": 2
@@ -539,12 +539,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 8052,
-  "forks": 968,
-  "open_issues": 214,
+  "stars": 8063,
+  "forks": 973,
+  "open_issues": 209,
   "contributors": "38",
   "created_at": "2024-12-06T07:50:27Z",
-  "pushed_at": "2026-12-12T09:52:38Z",
+  "pushed_at": "2026-12-14T22:48:36Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

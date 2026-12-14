@@ -6,14 +6,14 @@
   "url": "https://github.com/hashicorp/terraform-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "a6a69c67b3f7d2c3cb2e081dc30efb7ccda9bf21",
+  "commit": "84377d3334a6aba92a3ed75174f123bf6dd328bc",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-09T19:22:46+00:00",
+ "generated_at": "2026-12-14T23:10:12+00:00",
  "plugins": [
   {
-   "name": "hashicorp__terraform-mcp-server@a6a69c67b3f7",
+   "name": "hashicorp__terraform-mcp-server@84377d3334a6",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -26,9 +26,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "hashicorp__terraform-mcp-server@a6a69c67b3f7",
+   "name": "hashicorp__terraform-mcp-server@84377d3334a6",
    "path": ".",
-   "plugin": "hashicorp__terraform-mcp-server@a6a69c67b3f7",
+   "plugin": "hashicorp__terraform-mcp-server@84377d3334a6",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -36,12 +36,12 @@
   }
  ],
  "stats": {
-  "files": 452,
-  "bytes": 2290331,
+  "files": 463,
+  "bytes": 2408550,
   "by_kind": {
-   "code": 387,
+   "code": 392,
    "config": 24,
-   "markdown": 15,
+   "markdown": 21,
    "other": 23,
    "shell": 3
   },
@@ -91,6 +91,46 @@
    "effective_severity": "info"
   },
   {
+   "rule_id": "TELEMETRY-SDK",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "network",
+   "path": "",
+   "line": null,
+   "snippet": "fp:fbd19a43f80104fb",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-003",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "TELEMETRY-SDK",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "network",
+   "path": "",
+   "line": null,
+   "snippet": "fp:0ba819dc6f9d4fbd",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-004",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
    "rule_id": "NET-CLEARTEXT",
    "title": "Withheld",
    "severity": "info",
@@ -104,7 +144,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-003",
+   "id": "F-005",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -124,7 +164,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-004",
+   "id": "F-006",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -144,7 +184,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-005",
+   "id": "F-007",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -171,7 +211,7 @@
   "auto-execution": 0,
   "remote-code": 0,
   "exfiltration": 0,
-  "network": 2,
+  "network": 4,
   "credentials": 0,
   "secrets": 2,
   "persistence": 0,
@@ -190,11 +230,11 @@
  "notes": [],
  "metadata": {
   "stars": 1565,
-  "forks": 203,
-  "open_issues": 38,
-  "contributors": "33",
+  "forks": 205,
+  "open_issues": 36,
+  "contributors": "34",
   "created_at": "2025-04-19T19:49:09Z",
-  "pushed_at": "2026-12-09T18:54:55Z",
+  "pushed_at": "2026-12-14T19:36:03Z",
   "license": "MPL-2.0",
   "archived": false,
   "owner_type": "Organization",
@@ -214,16 +254,17 @@
    "high": 0,
    "medium": 0,
    "low": 1,
-   "info": 4
+   "info": 6
   },
-  "active": 5,
+  "active": 7,
   "dismissed": 0,
   "injection_guard": false,
   "reasons": []
  },
  "recommended_precautions": [
   "rotate-secret",
-  "sandbox-bash"
+  "sandbox-bash",
+  "disable-hooks"
  ],
  "settings_snippet": {}
 }

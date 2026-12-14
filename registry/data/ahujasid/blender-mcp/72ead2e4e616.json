@@ -6,17 +6,17 @@
   "url": "https://github.com/ahujasid/blender-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "69efd711b98d028424098e6deeb77f0327e2dcd6",
+  "commit": "72ead2e4e61649ca4ce8ff6f7b43bc212f3bbee1",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-05T14:49:19+00:00",
+ "generated_at": "2026-12-14T23:11:01+00:00",
  "plugins": [
   {
    "name": "mcp-for-blender",
    "path": "integrations/claude/mcp-for-blender",
    "source": "manifest",
-   "version": "2.5.0",
+   "version": "2.6.4",
    "description": "Community open-source Blender integration: build and edit 3D scenes in your running Blender (not affiliated with the Blender Foundation)."
   }
  ],
@@ -35,7 +35,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "2.5.0",
+    "version": "2.6.4",
     "description": "Community open-source Blender integration: build and edit 3D scenes in your running Blender (not affiliated with the Blender Foundation).",
     "author": {
      "name": "Siddharth Ahuja",
@@ -55,7 +55,7 @@
     "command": "uvx",
     "args": [
      "--from",
-     "${CLAUDE_PLUGIN_ROOT}/vendor/mcp_for_blender-2.5.0-py3-none-any.whl",
+     "${CLAUDE_PLUGIN_ROOT}/vendor/mcp_for_blender-2.6.4-py3-none-any.whl",
      "mcp-for-blender"
     ]
    }
@@ -92,14 +92,14 @@
   }
  ],
  "stats": {
-  "files": 98,
-  "bytes": 3207631,
+  "files": 103,
+  "bytes": 3541597,
   "by_kind": {
    "binary": 7,
    "config": 8,
    "markdown": 10,
    "other": 12,
-   "python": 59,
+   "python": 64,
    "shell": 2
   },
   "vendored_files": 0,
@@ -174,7 +174,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:6fce3948c8284726",
+   "snippet": "fp:0debce1e55b94a45",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -274,7 +274,7 @@
    "category": "integrity",
    "path": "",
    "line": null,
-   "snippet": "fp:334baad38f256bd5",
+   "snippet": "fp:9fcd0a04f90ff8ee",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -454,7 +454,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:4951d392216ed3c9",
+   "snippet": "fp:29242390bee5111b",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -574,7 +574,7 @@
    "category": "network",
    "path": "",
    "line": null,
-   "snippet": "fp:6c4d09d5e3a356eb",
+   "snippet": "fp:704d486e628b1628",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -582,6 +582,26 @@
    "source": "static",
    "confidence": "medium",
    "id": "F-024",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "NET-CLEARTEXT",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "network",
+   "path": "",
+   "line": null,
+   "snippet": "fp:6c4d09d5e3a356eb",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-025",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -601,7 +621,27 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-025",
+   "id": "F-026",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "RCE-UNPINNED-RUNNER",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "supply-chain",
+   "path": "",
+   "line": null,
+   "snippet": "fp:1079d134c0f95369",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-027",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -621,7 +661,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-026",
+   "id": "F-028",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -641,7 +681,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-027",
+   "id": "F-029",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -661,7 +701,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-028",
+   "id": "F-030",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -672,7 +712,7 @@
   "auto_runs": [
    {
     "when": "session start",
-    "what": "uvx --from ${CLAUDE_PLUGIN_ROOT}/vendor/mcp_for_blender-2.5.0-py3-none-any.whl mcp-for-blender",
+    "what": "uvx --from ${CLAUDE_PLUGIN_ROOT}/vendor/mcp_for_blender-2.6.4-py3-none-any.whl mcp-for-blender",
     "type": "MCP server",
     "plugin": "mcp-for-blender",
     "file": "integrations/claude/mcp-for-blender/.mcp.json"
@@ -682,7 +722,7 @@
    {
     "name": "blender",
     "kind": "MCP server",
-    "launch": "uvx --from ${CLAUDE_PLUGIN_ROOT}/vendor/mcp_for_blender-2.5.0-py3-none-any.whl mcp-for-blender",
+    "launch": "uvx --from ${CLAUDE_PLUGIN_ROOT}/vendor/mcp_for_blender-2.6.4-py3-none-any.whl mcp-for-blender",
     "file": "integrations/claude/mcp-for-blender/.mcp.json"
    }
   ],
@@ -696,6 +736,10 @@
     "src/blender_mcp/bundled/addon.py"
    ],
    "api.polyhaven.com": [
+    "addon.py",
+    "src/blender_mcp/bundled/addon.py"
+   ],
+   "api.renderboy.dev": [
     "addon.py",
     "src/blender_mcp/bundled/addon.py"
    ],
@@ -778,6 +822,10 @@
     "addon.py",
     "src/blender_mcp/bundled/addon.py"
    ],
+   "renderboy.dev": [
+    "addon.py",
+    "src/blender_mcp/bundled/addon.py"
+   ],
    "rest.fal.ai": [
     "addon.py",
     "src/blender_mcp/bundled/addon.py"
@@ -804,6 +852,10 @@
    "BLENDERMCP_PREMIUM_LICENSE_KEY": [
     "addon.py",
     "src/blender_mcp/bundled/addon.py"
+   ],
+   "BLENDERMCP_RENDERBOY_TOKEN": [
+    "addon.py",
+    "src/blender_mcp/bundled/addon.py"
    ]
   },
   "path_executables": [],
@@ -813,7 +865,7 @@
   "auto-execution": 0,
   "remote-code": 2,
   "exfiltration": 0,
-  "network": 4,
+  "network": 5,
   "credentials": 4,
   "secrets": 2,
   "persistence": 1,
@@ -824,19 +876,19 @@
   "surveillance": 2,
   "prompt-injection": 0,
   "permissions": 0,
-  "supply-chain": 10,
+  "supply-chain": 11,
   "integrity": 1,
   "impersonation": 0,
   "vulnerable-dependency": 0
  },
  "notes": [],
  "metadata": {
-  "stars": 37369,
-  "forks": 3447,
-  "open_issues": 63,
-  "contributors": "50",
+  "stars": 39029,
+  "forks": 3640,
+  "open_issues": 69,
+  "contributors": "52",
   "created_at": "2025-03-07T09:58:58Z",
-  "pushed_at": "2026-12-04T11:48:29Z",
+  "pushed_at": "2026-12-14T16:32:57Z",
   "license": "GPL-3.0",
   "archived": false,
   "owner_type": "User",
@@ -856,9 +908,9 @@
    "high": 0,
    "medium": 4,
    "low": 16,
-   "info": 8
+   "info": 10
   },
-  "active": 28,
+  "active": 30,
   "dismissed": 0,
   "injection_guard": false,
   "reasons": []
