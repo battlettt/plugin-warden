@@ -6,14 +6,14 @@
   "url": "https://github.com/supabase-community/supabase-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "e22b8d5bda7748e4af6e05a4ed1b2f81bf63703c",
+  "commit": "29fbd19d55595aa8f0d662f4437fa87c46a7ad47",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-14T23:08:46+00:00",
+ "generated_at": "2026-12-16T16:14:00+00:00",
  "plugins": [
   {
-   "name": "supabase-community__supabase-mcp@e22b8d5bda77",
+   "name": "supabase-community__supabase-mcp@29fbd19d5559",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "supabase-community__supabase-mcp@e22b8d5bda77",
+   "name": "supabase-community__supabase-mcp@29fbd19d5559",
    "path": ".",
-   "plugin": "supabase-community__supabase-mcp@e22b8d5bda77",
+   "plugin": "supabase-community__supabase-mcp@29fbd19d5559",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -258,12 +258,12 @@
   }
  ],
  "stats": {
-  "files": 288,
-  "bytes": 3316294,
+  "files": 291,
+  "bytes": 3355689,
   "by_kind": {
-   "config": 28,
+   "config": 30,
    "js": 222,
-   "markdown": 14,
+   "markdown": 15,
    "other": 23,
    "shell": 1
   },
@@ -721,12 +721,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 3057,
-  "forks": 469,
-  "open_issues": 143,
-  "contributors": "49",
+  "stars": 3060,
+  "forks": 472,
+  "open_issues": 134,
+  "contributors": "50",
   "created_at": "2024-12-20T23:52:42Z",
-  "pushed_at": "2026-12-14T21:27:16Z",
+  "pushed_at": "2026-12-16T10:40:09Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

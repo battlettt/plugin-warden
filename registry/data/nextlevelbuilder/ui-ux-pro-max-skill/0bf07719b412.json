@@ -6,11 +6,11 @@
   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
   "ref": null,
   "subdir": null,
-  "commit": "8b1c52645dde6310ec1e2635b26ee59cd54a28c1",
+  "commit": "0bf07719b412086693192540fadcb6a25da4cea3",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-14T23:07:40+00:00",
+ "generated_at": "2026-12-16T16:11:35+00:00",
  "plugins": [
   {
    "name": "ui-ux-pro-max",
@@ -70,7 +70,7 @@
    "plugin": "ui-ux-pro-max",
    "trigger": "",
    "details": {
-    "description": "\"Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP mockups"
+    "description": "\"Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups"
    }
   },
   {
@@ -140,7 +140,7 @@
    "plugin": "",
    "trigger": "",
    "details": {
-    "description": "\"Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP mockups"
+    "description": "\"Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups"
    }
   },
   {
@@ -349,12 +349,12 @@
   }
  ],
  "stats": {
-  "files": 794,
-  "bytes": 23710513,
+  "files": 795,
+  "bytes": 23734951,
   "by_kind": {
    "binary": 62,
    "config": 126,
-   "js": 80,
+   "js": 81,
    "markdown": 157,
    "other": 196,
    "python": 169,
@@ -1017,12 +1017,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 163757,
-  "forks": 17198,
-  "open_issues": 89,
+  "stars": 164440,
+  "forks": 17253,
+  "open_issues": 95,
   "contributors": "100+",
   "created_at": "2025-11-30T11:36:31Z",
-  "pushed_at": "2026-12-14T19:05:51Z",
+  "pushed_at": "2026-12-16T16:04:59Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",
