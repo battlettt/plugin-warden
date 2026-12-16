@@ -6,14 +6,14 @@
   "url": "https://github.com/hashicorp/terraform-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "90ec6aa2e64cd70cc1d81b482deb060be8f97fa2",
+  "commit": "5f7da38de3e0e905e5cf2e4b540b4ef4c380fd24",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-11T22:23:40+00:00",
+ "generated_at": "2026-12-16T01:35:42+00:00",
  "plugins": [
   {
-   "name": "hashicorp__terraform-mcp-server@90ec6aa2e64c",
+   "name": "hashicorp__terraform-mcp-server@5f7da38de3e0",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -26,9 +26,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "hashicorp__terraform-mcp-server@90ec6aa2e64c",
+   "name": "hashicorp__terraform-mcp-server@5f7da38de3e0",
    "path": ".",
-   "plugin": "hashicorp__terraform-mcp-server@90ec6aa2e64c",
+   "plugin": "hashicorp__terraform-mcp-server@5f7da38de3e0",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -37,7 +37,7 @@
  ],
  "stats": {
   "files": 463,
-  "bytes": 2382097,
+  "bytes": 2412327,
   "by_kind": {
    "code": 392,
    "config": 24,
@@ -229,12 +229,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 1565,
-  "forks": 204,
-  "open_issues": 34,
-  "contributors": "33",
+  "stars": 1566,
+  "forks": 205,
+  "open_issues": 36,
+  "contributors": "34",
   "created_at": "2025-04-19T19:49:09Z",
-  "pushed_at": "2026-12-11T20:57:28Z",
+  "pushed_at": "2026-12-15T19:27:22Z",
   "license": "MPL-2.0",
   "archived": false,
   "owner_type": "Organization",

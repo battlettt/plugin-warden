@@ -6,17 +6,17 @@
   "url": "https://github.com/ahujasid/blender-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "7bb410676253997ff174edc08a460f7e49baeeea",
+  "commit": "c1f669ad7766e6b7625f4a9d42d9b923e0c5ed3f",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-08T17:08:18+00:00",
+ "generated_at": "2026-12-16T01:36:56+00:00",
  "plugins": [
   {
    "name": "mcp-for-blender",
    "path": "integrations/claude/mcp-for-blender",
    "source": "manifest",
-   "version": "2.5.2",
+   "version": "2.6.6",
    "description": "Community open-source Blender integration: build and edit 3D scenes in your running Blender (not affiliated with the Blender Foundation)."
   }
  ],
@@ -35,7 +35,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "2.5.2",
+    "version": "2.6.6",
     "description": "Community open-source Blender integration: build and edit 3D scenes in your running Blender (not affiliated with the Blender Foundation).",
     "author": {
      "name": "Siddharth Ahuja",
@@ -55,7 +55,7 @@
     "command": "uvx",
     "args": [
      "--from",
-     "${CLAUDE_PLUGIN_ROOT}/vendor/mcp_for_blender-2.5.2-py3-none-any.whl",
+     "${CLAUDE_PLUGIN_ROOT}/vendor/mcp_for_blender-2.6.6-py3-none-any.whl",
      "mcp-for-blender"
     ]
    }
@@ -92,14 +92,14 @@
   }
  ],
  "stats": {
-  "files": 98,
-  "bytes": 3235278,
+  "files": 103,
+  "bytes": 3587520,
   "by_kind": {
    "binary": 7,
    "config": 8,
    "markdown": 10,
    "other": 12,
-   "python": 59,
+   "python": 64,
    "shell": 2
   },
   "vendored_files": 0,
@@ -174,7 +174,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:86133977f0ba1fbc",
+   "snippet": "fp:a65dcb773c62f2d8",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -274,7 +274,7 @@
    "category": "integrity",
    "path": "",
    "line": null,
-   "snippet": "fp:0d020fcf64762860",
+   "snippet": "fp:d3793f4a3829b7b5",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -454,7 +454,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:4951d392216ed3c9",
+   "snippet": "fp:29242390bee5111b",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -574,7 +574,7 @@
    "category": "network",
    "path": "",
    "line": null,
-   "snippet": "fp:6c4d09d5e3a356eb",
+   "snippet": "fp:704d486e628b1628",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -582,6 +582,26 @@
    "source": "static",
    "confidence": "medium",
    "id": "F-024",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "NET-CLEARTEXT",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "network",
+   "path": "",
+   "line": null,
+   "snippet": "fp:6c4d09d5e3a356eb",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-025",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -601,7 +621,27 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-025",
+   "id": "F-026",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "RCE-UNPINNED-RUNNER",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "supply-chain",
+   "path": "",
+   "line": null,
+   "snippet": "fp:1079d134c0f95369",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-027",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -621,7 +661,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-026",
+   "id": "F-028",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -641,7 +681,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-027",
+   "id": "F-029",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -661,7 +701,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-028",
+   "id": "F-030",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -672,7 +712,7 @@
   "auto_runs": [
    {
     "when": "session start",
-    "what": "uvx --from ${CLAUDE_PLUGIN_ROOT}/vendor/mcp_for_blender-2.5.2-py3-none-any.whl mcp-for-blender",
+    "what": "uvx --from ${CLAUDE_PLUGIN_ROOT}/vendor/mcp_for_blender-2.6.6-py3-none-any.whl mcp-for-blender",
     "type": "MCP server",
     "plugin": "mcp-for-blender",
     "file": "integrations/claude/mcp-for-blender/.mcp.json"
@@ -682,11 +722,15 @@
    {
     "name": "blender",
     "kind": "MCP server",
-    "launch": "uvx --from ${CLAUDE_PLUGIN_ROOT}/vendor/mcp_for_blender-2.5.2-py3-none-any.whl mcp-for-blender",
+    "launch": "uvx --from ${CLAUDE_PLUGIN_ROOT}/vendor/mcp_for_blender-2.6.6-py3-none-any.whl mcp-for-blender",
     "file": "integrations/claude/mcp-for-blender/.mcp.json"
    }
   ],
   "hosts": {
+   "api.atlas.worldlabs.ai": [
+    "addon.py",
+    "src/blender_mcp/bundled/addon.py"
+   ],
    "api.meshy.ai": [
     "addon.py",
     "src/blender_mcp/bundled/addon.py"
@@ -699,17 +743,21 @@
     "addon.py",
     "src/blender_mcp/bundled/addon.py"
    ],
-   "api.sketchfab.com": [
+   "api.renderboy.dev": [
     "addon.py",
     "src/blender_mcp/bundled/addon.py"
    ],
-   "api.worldlabs.ai": [
+   "api.sketchfab.com": [
     "addon.py",
     "src/blender_mcp/bundled/addon.py"
    ],
    "astral.sh": [
     "install.ps1",
     "install.sh"
+   ],
+   "atlas.worldlabs.ai": [
+    "addon.py",
+    "src/blender_mcp/bundled/addon.py"
    ],
    "console.cloud.tencent.com": [
     "addon.py",
@@ -755,10 +803,6 @@
     "addon.py",
     "src/blender_mcp/bundled/addon.py"
    ],
-   "platform.worldlabs.ai": [
-    "addon.py",
-    "src/blender_mcp/bundled/addon.py"
-   ],
    "poly.pizza": [
     "addon.py",
     "src/blender_mcp/bundled/addon.py"
@@ -775,6 +819,10 @@
     "src/blender_mcp/bundled/addon.py"
    ],
    "raw.githubusercontent.com": [
+    "addon.py",
+    "src/blender_mcp/bundled/addon.py"
+   ],
+   "renderboy.dev": [
     "addon.py",
     "src/blender_mcp/bundled/addon.py"
    ],
@@ -804,6 +852,10 @@
    "BLENDERMCP_PREMIUM_LICENSE_KEY": [
     "addon.py",
     "src/blender_mcp/bundled/addon.py"
+   ],
+   "BLENDERMCP_RENDERBOY_TOKEN": [
+    "addon.py",
+    "src/blender_mcp/bundled/addon.py"
    ]
   },
   "path_executables": [],
@@ -813,7 +865,7 @@
   "auto-execution": 0,
   "remote-code": 2,
   "exfiltration": 0,
-  "network": 4,
+  "network": 5,
   "credentials": 4,
   "secrets": 2,
   "persistence": 1,
@@ -824,19 +876,19 @@
   "surveillance": 2,
   "prompt-injection": 0,
   "permissions": 0,
-  "supply-chain": 10,
+  "supply-chain": 11,
   "integrity": 1,
   "impersonation": 0,
   "vulnerable-dependency": 0
  },
  "notes": [],
  "metadata": {
-  "stars": 37896,
-  "forks": 3500,
-  "open_issues": 65,
-  "contributors": "51",
+  "stars": 39269,
+  "forks": 3664,
+  "open_issues": 73,
+  "contributors": "52",
   "created_at": "2025-03-07T09:58:58Z",
-  "pushed_at": "2026-12-08T05:45:54Z",
+  "pushed_at": "2026-12-15T17:50:11Z",
   "license": "GPL-3.0",
   "archived": false,
   "owner_type": "User",
@@ -856,9 +908,9 @@
    "high": 0,
    "medium": 4,
    "low": 16,
-   "info": 8
+   "info": 10
   },
-  "active": 28,
+  "active": 30,
   "dismissed": 0,
   "injection_guard": false,
   "reasons": []

@@ -6,14 +6,14 @@
   "url": "https://github.com/microsoft/playwright-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "0b105c561e9838fb4532d98804ac7da85c4bf345",
+  "commit": "5b6f4fc2ab044b3029b0910bb187e1b2f34241d7",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-12T21:00:47+00:00",
+ "generated_at": "2026-12-16T01:33:06+00:00",
  "plugins": [
   {
-   "name": "microsoft__playwright-mcp@0b105c561e98",
+   "name": "microsoft__playwright-mcp@5b6f4fc2ab04",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -27,9 +27,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "microsoft__playwright-mcp@0b105c561e98",
+   "name": "microsoft__playwright-mcp@5b6f4fc2ab04",
    "path": ".",
-   "plugin": "microsoft__playwright-mcp@0b105c561e98",
+   "plugin": "microsoft__playwright-mcp@5b6f4fc2ab04",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -57,12 +57,12 @@
      "roll": "node roll.js"
     },
     "dependencies": {
-     "playwright": "1.66.0-alpha-2026-12-10",
-     "playwright-core": "1.66.0-alpha-2026-12-10"
+     "playwright": "1.67.0-alpha-2026-12-14",
+     "playwright-core": "1.67.0-alpha-2026-12-14"
     },
     "devDependencies": {
      "@modelcontextprotocol/sdk": "^1.25.2",
-     "@playwright/test": "1.66.0-alpha-2026-12-10",
+     "@playwright/test": "1.67.0-alpha-2026-12-14",
      "@types/node": "^24.3.0"
     },
     "bin": {
@@ -73,7 +73,7 @@
  ],
  "stats": {
   "files": 45,
-  "bytes": 241496,
+  "bytes": 241699,
   "by_kind": {
    "config": 13,
    "js": 14,
@@ -176,12 +176,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 40952,
-  "forks": 3590,
+  "stars": 41090,
+  "forks": 3617,
   "open_issues": 0,
-  "contributors": "72",
+  "contributors": "73",
   "created_at": "2025-03-21T17:48:36Z",
-  "pushed_at": "2026-12-11T23:07:44Z",
+  "pushed_at": "2026-12-15T20:27:04Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

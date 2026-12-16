@@ -6,14 +6,14 @@
   "url": "https://github.com/github/github-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "4a307cb0dcac677c66d1df04b346a3745bcceefb",
+  "commit": "c3201da4a4d9f16e7fb7a2adaa8a9210a24de857",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-10T21:11:10+00:00",
+ "generated_at": "2026-12-16T01:32:48+00:00",
  "plugins": [
   {
-   "name": "github__github-mcp-server@4a307cb0dcac",
+   "name": "github__github-mcp-server@c3201da4a4d9",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "github__github-mcp-server@4a307cb0dcac",
+   "name": "github__github-mcp-server@c3201da4a4d9",
    "path": ".",
-   "plugin": "github__github-mcp-server@4a307cb0dcac",
+   "plugin": "github__github-mcp-server@c3201da4a4d9",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -236,8 +236,8 @@
      "@modelcontextprotocol/client": "^2.4.0",
      "@modelcontextprotocol/ext-apps": "^2.0.4",
      "@primer/octicons-react": "^19.43.0",
-     "@primer/primitives": "^11.10.0",
-     "@primer/react": "^38.47.0",
+     "@primer/primitives": "^11.10.1",
+     "@primer/react": "^38.48.0",
      "react": "^19.3.0",
      "react-dom": "^19.3.1",
      "react-markdown": "^10.1.0",
@@ -248,9 +248,9 @@
      "@types/node": "^26.6.11",
      "@types/react": "^19.3.3",
      "@types/react-dom": "^19.3.0",
-     "@vitejs/plugin-react": "^6.3.0",
+     "@vitejs/plugin-react": "^6.3.1",
      "typescript": "^7.0.2",
-     "vite": "^8.4.0",
+     "vite": "^8.4.1",
      "vite-plugin-singlefile": "^2.3.4"
     },
     "bin": null
@@ -259,7 +259,7 @@
  ],
  "stats": {
   "files": 764,
-  "bytes": 7816344,
+  "bytes": 7834474,
   "by_kind": {
    "binary": 64,
    "code": 347,
@@ -495,12 +495,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 35123,
-  "forks": 5525,
-  "open_issues": 520,
+  "stars": 35303,
+  "forks": 5559,
+  "open_issues": 532,
   "contributors": "100+",
   "created_at": "2025-03-04T16:42:04Z",
-  "pushed_at": "2026-12-10T20:14:54Z",
+  "pushed_at": "2026-12-15T22:33:57Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

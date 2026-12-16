@@ -6,11 +6,11 @@
   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
   "ref": null,
   "subdir": null,
-  "commit": "dc798091282c826f85948d65968ac75492e62b9d",
+  "commit": "221ca2ca90b6df76718e14ba60e00266eefb4fd1",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-13T20:11:31+00:00",
+ "generated_at": "2026-12-16T01:32:23+00:00",
  "plugins": [
   {
    "name": "ui-ux-pro-max",
@@ -70,7 +70,7 @@
    "plugin": "ui-ux-pro-max",
    "trigger": "",
    "details": {
-    "description": "\"Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP mockups"
+    "description": "\"Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups"
    }
   },
   {
@@ -140,7 +140,7 @@
    "plugin": "",
    "trigger": "",
    "details": {
-    "description": "\"Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP mockups"
+    "description": "\"Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups"
    }
   },
   {
@@ -350,7 +350,7 @@
  ],
  "stats": {
   "files": 794,
-  "bytes": 23710576,
+  "bytes": 23728202,
   "by_kind": {
    "binary": 62,
    "config": 126,
@@ -1017,12 +1017,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 163287,
-  "forks": 17149,
-  "open_issues": 90,
+  "stars": 164151,
+  "forks": 17233,
+  "open_issues": 96,
   "contributors": "100+",
   "created_at": "2025-11-30T11:36:31Z",
-  "pushed_at": "2026-12-13T13:04:24Z",
+  "pushed_at": "2026-12-16T01:05:39Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",
