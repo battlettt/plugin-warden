@@ -6,14 +6,14 @@
   "url": "https://github.com/redis/mcp-redis",
   "ref": null,
   "subdir": null,
-  "commit": "45cba690db63f22ffa7f0ced459ad4e7a4ca86cc",
+  "commit": "4f16d5c49d9dea228a9d9b9f9116741c8e8bd9fc",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-16T01:36:41+00:00",
+ "generated_at": "2026-12-18T11:38:58+00:00",
  "plugins": [
   {
-   "name": "redis__mcp-redis@45cba690db63",
+   "name": "redis__mcp-redis@4f16d5c49d9d",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -27,9 +27,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "redis__mcp-redis@45cba690db63",
+   "name": "redis__mcp-redis@4f16d5c49d9d",
    "path": ".",
-   "plugin": "redis__mcp-redis@45cba690db63",
+   "plugin": "redis__mcp-redis@4f16d5c49d9d",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -48,7 +48,7 @@
  ],
  "stats": {
   "files": 69,
-  "bytes": 1070849,
+  "bytes": 1082203,
   "by_kind": {
    "config": 8,
    "markdown": 2,
@@ -154,12 +154,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 648,
-  "forks": 132,
-  "open_issues": 4,
-  "contributors": "36",
+  "stars": 651,
+  "forks": 133,
+  "open_issues": 6,
+  "contributors": "37",
   "created_at": "2025-04-02T08:42:13Z",
-  "pushed_at": "2026-12-15T14:49:33Z",
+  "pushed_at": "2026-12-18T11:12:26Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

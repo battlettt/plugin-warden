@@ -6,14 +6,14 @@
   "url": "https://github.com/clickhouse/mcp-clickhouse",
   "ref": null,
   "subdir": null,
-  "commit": "4a220a84f0802fec824897e17a45bcaaa84674d1",
+  "commit": "df7da491cf31f276824e3920f886c3352278ce69",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-08T17:08:12+00:00",
+ "generated_at": "2026-12-18T11:39:07+00:00",
  "plugins": [
   {
-   "name": "ClickHouse__mcp-clickhouse@4a220a84f080",
+   "name": "ClickHouse__mcp-clickhouse@df7da491cf31",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "ClickHouse__mcp-clickhouse@4a220a84f080",
+   "name": "ClickHouse__mcp-clickhouse@df7da491cf31",
    "path": ".",
-   "plugin": "ClickHouse__mcp-clickhouse@4a220a84f080",
+   "plugin": "ClickHouse__mcp-clickhouse@df7da491cf31",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -60,7 +60,7 @@
  ],
  "stats": {
   "files": 83,
-  "bytes": 1420687,
+  "bytes": 1438345,
   "by_kind": {
    "config": 17,
    "markdown": 13,
@@ -264,12 +264,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 923,
-  "forks": 210,
-  "open_issues": 4,
-  "contributors": "34",
+  "stars": 935,
+  "forks": 218,
+  "open_issues": 7,
+  "contributors": "36",
   "created_at": "2024-12-25T14:15:46Z",
-  "pushed_at": "2026-12-07T19:34:16Z",
+  "pushed_at": "2026-12-17T20:49:48Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

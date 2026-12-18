@@ -1,0 +1,229 @@
+{
+ "target": {
+  "display": "glips/figma-context-mcp",
+  "raw": "glips/figma-context-mcp",
+  "kind": "github",
+  "url": "https://github.com/glips/figma-context-mcp",
+  "ref": null,
+  "subdir": null,
+  "commit": "7591d31afb610c013b070a799fc82eb777bdf9bb",
+  "marketplace": null
+ },
+ "root": "",
+ "generated_at": "2026-12-18T11:38:55+00:00",
+ "plugins": [
+  {
+   "name": "GLips__Figma-Context-MCP@7591d31afb61",
+   "path": ".",
+   "source": "fallback",
+   "version": null,
+   "description": null
+  }
+ ],
+ "component_counts": {
+  "manifest": 1,
+  "package": 1
+ },
+ "components": [
+  {
+   "kind": "manifest",
+   "name": "GLips__Figma-Context-MCP@7591d31afb61",
+   "path": ".",
+   "plugin": "GLips__Figma-Context-MCP@7591d31afb61",
+   "trigger": "",
+   "details": {
+    "source": "fallback"
+   }
+  },
+  {
+   "kind": "package",
+   "name": "figma-developer-mcp",
+   "path": "package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {
+     "build": "tsup --dts",
+     "type-check": "tsc --noEmit",
+     "test": "vitest run",
+     "start": "node dist/bin.js",
+     "start:cli": "cross-env NODE_ENV=cli node dist/bin.js",
+     "start:http": "node dist/bin.js",
+     "dev": "cross-env NODE_ENV=development tsup --watch",
+     "dev:cli": "cross-env NODE_ENV=development tsup --watch -- --stdio",
+     "lint": "eslint .",
+     "format": "prettier --write \"src/**/*.ts\"",
+     "inspect": "pnpx @modelcontextprotocol/inspector",
+     "benchmark:simplify": "tsx scripts/benchmark-simplify.ts",
+     "prepack": "pnpm build"
+    },
+    "dependencies": {
+     "@figma/rest-api-spec": "^0.37.0",
+     "@jimp/core": "^1.6.0",
+     "@jimp/js-gif": "^1.6.0",
+     "@jimp/js-jpeg": "^1.6.0",
+     "@jimp/js-png": "^1.6.0",
+     "@jimp/plugin-crop": "^1.6.0",
+     "@modelcontextprotocol/sdk": "1.29.0",
+     "cleye": "^2.2.1",
+     "cross-env": "^7.0.3",
+     "dotenv": "^16.4.7",
+     "express": "^5.2.1",
+     "js-yaml": "^4.1.1",
+     "posthog-node": "^5.29.2",
+     "remeda": "^2.20.1",
+     "undici": "^7.25.0",
+     "zod": "^3.25.76"
+    },
+    "devDependencies": {
+     "@eslint/js": "^9.33.0",
+     "@types/express": "^5.0.0",
+     "@types/js-yaml": "^4.0.9",
+     "@types/node": "^25.3.3",
+     "@typescript-eslint/eslint-plugin": "^8.56.1",
+     "@typescript-eslint/parser": "^8.56.1",
+     "eslint": "^9.39.3",
+     "eslint-config-prettier": "^10.0.1",
+     "globals": "^17.3.0",
+     "lefthook": "^2.0.15",
+     "prettier": "^3.5.0",
+     "tsup": "^8.5.1",
+     "tsx": "^4.21.0",
+     "typescript": "^5.7.3",
+     "vitest": "^4.0.18"
+    },
+    "bin": {
+     "figma-developer-mcp": "dist/bin.js"
+    }
+   }
+  }
+ ],
+ "stats": {
+  "files": 106,
+  "bytes": 636516,
+  "by_kind": {
+   "config": 11,
+   "js": 80,
+   "markdown": 10,
+   "other": 5
+  },
+  "vendored_files": 0,
+  "plugins": 1,
+  "components": 2
+ },
+ "findings": [
+  {
+   "rule_id": "TELEMETRY-SDK",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "network",
+   "path": "",
+   "line": null,
+   "snippet": "fp:a03293e9763dcdc3",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-001",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "TELEMETRY-SDK",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "network",
+   "path": "",
+   "line": null,
+   "snippet": "fp:79f6112a75893c09",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-002",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  }
+ ],
+ "surface": {
+  "auto_runs": [],
+  "processes": [],
+  "hosts": {},
+  "sensitive_paths": {},
+  "env_vars": {
+   "INPUT_PATH": [
+    "scripts/benchmark-simplify.ts"
+   ]
+  },
+  "path_executables": [],
+  "context_injection": []
+ },
+ "coverage": {
+  "auto-execution": 0,
+  "remote-code": 0,
+  "exfiltration": 0,
+  "network": 2,
+  "credentials": 0,
+  "secrets": 0,
+  "persistence": 0,
+  "config-tampering": 0,
+  "destructive": 0,
+  "privilege": 0,
+  "obfuscation": 0,
+  "surveillance": 0,
+  "prompt-injection": 0,
+  "permissions": 0,
+  "supply-chain": 0,
+  "integrity": 0,
+  "impersonation": 0,
+  "vulnerable-dependency": 0
+ },
+ "notes": [],
+ "metadata": {
+  "stars": 16458,
+  "forks": 1315,
+  "open_issues": 2,
+  "contributors": "29",
+  "created_at": "2025-02-13T02:55:06Z",
+  "pushed_at": "2026-12-17T20:58:48Z",
+  "license": "MIT",
+  "archived": false,
+  "owner_type": "User",
+  "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
+  "signals": [],
+  "error": null
+ },
+ "scanners": {},
+ "agent": null,
+ "tool_version": "0.3.0",
+ "verdict": {
+  "level": "low",
+  "label": "Low risk",
+  "score": 0,
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "medium": 0,
+   "low": 0,
+   "info": 2
+  },
+  "active": 2,
+  "dismissed": 0,
+  "injection_guard": false,
+  "reasons": []
+ },
+ "recommended_precautions": [
+  "disable-hooks",
+  "sandbox-bash"
+ ],
+ "settings_snippet": {}
+}

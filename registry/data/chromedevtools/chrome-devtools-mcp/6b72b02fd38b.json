@@ -6,17 +6,17 @@
   "url": "https://github.com/chromedevtools/chrome-devtools-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "57eb74e3c917bbd9965a556230a962f35d92e49a",
+  "commit": "6b72b02fd38b39d99d5bfbcb0cd5b977605986d8",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-16T01:33:19+00:00",
+ "generated_at": "2026-12-18T11:35:14+00:00",
  "plugins": [
   {
    "name": "chrome-devtools-mcp",
    "path": ".",
    "source": "manifest",
-   "version": "1.16.0",
+   "version": "1.17.0",
    "description": "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer"
   }
  ],
@@ -36,7 +36,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.16.0",
+    "version": "1.17.0",
     "description": "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer"
    }
   },
@@ -51,7 +51,7 @@
     "args": [
      "--prefix",
      "${CLAUDE_PLUGIN_DATA}",
-     "chrome-devtools-mcp@1.16.0"
+     "chrome-devtools-mcp@1.17.0"
     ]
    }
   },
@@ -182,7 +182,7 @@
      "@types/yargs": "17.0.35",
      "core-js": "3.51.0",
      "prettier": "3.10.1",
-     "puppeteer": "26.2.0",
+     "puppeteer": "26.3.0",
      "semver": "7.8.6",
      "sinon": "22.1.0",
      "typescript": "npm:@typescript/typescript6@6.0.2",
@@ -217,12 +217,12 @@
   }
  ],
  "stats": {
-  "files": 449,
-  "bytes": 11150454,
+  "files": 450,
+  "bytes": 11187212,
   "by_kind": {
    "binary": 2,
    "config": 32,
-   "js": 315,
+   "js": 316,
    "markdown": 33,
    "other": 67
   },
@@ -616,7 +616,7 @@
   "auto_runs": [
    {
     "when": "session start",
-    "what": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.16.0",
+    "what": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.17.0",
     "type": "MCP server",
     "plugin": "chrome-devtools-mcp",
     "file": ".claude-plugin/plugin.json"
@@ -626,7 +626,7 @@
    {
     "name": "chrome-devtools",
     "kind": "MCP server",
-    "launch": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.16.0",
+    "launch": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.17.0",
     "file": ".claude-plugin/plugin.json"
    }
   ],
@@ -690,12 +690,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 63738,
-  "forks": 5031,
-  "open_issues": 1,
+  "stars": 63901,
+  "forks": 4612,
+  "open_issues": 0,
   "contributors": "100+",
   "created_at": "2025-09-11T10:39:55Z",
-  "pushed_at": "2026-12-15T17:58:09Z",
+  "pushed_at": "2026-12-18T11:19:43Z",
   "license": "BSD-3-Clause",
   "archived": false,
   "owner_type": "Organization",

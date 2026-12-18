@@ -6,14 +6,14 @@
   "url": "https://github.com/neondatabase/mcp-server-neon",
   "ref": null,
   "subdir": null,
-  "commit": "042718247239be3465d469550fec87da3eff2db5",
+  "commit": "2f29df00094fa125f0c167c3dd39ae5efb6fe375",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-16T01:36:44+00:00",
+ "generated_at": "2026-12-18T11:39:00+00:00",
  "plugins": [
   {
-   "name": "neondatabase__mcp-server-neon@042718247239",
+   "name": "neondatabase__mcp-server-neon@2f29df00094f",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "neondatabase__mcp-server-neon@042718247239",
+   "name": "neondatabase__mcp-server-neon@2f29df00094f",
    "path": ".",
-   "plugin": "neondatabase__mcp-server-neon@042718247239",
+   "plugin": "neondatabase__mcp-server-neon@2f29df00094f",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -126,9 +126,9 @@
      "@keyv/serialize": "1.1.1",
      "@modelcontextprotocol/sdk": "1.25.3",
      "@modelcontextprotocol/server": "2.4.0",
-     "@neon/effect": "0.5.16",
-     "@neon/sdk": "7.22.0",
-     "@neon/tools": "2.22.1",
+     "@neon/effect": "0.5.20",
+     "@neon/sdk": "7.24.1",
+     "@neon/tools": "3.3.2",
      "@neondatabase/serverless": "1.0.0",
      "@opentelemetry/api": "1.9.1",
      "@segment/analytics-node": "2.2.1",
@@ -200,13 +200,13 @@
   }
  ],
  "stats": {
-  "files": 692,
-  "bytes": 6595306,
+  "files": 693,
+  "bytes": 6586521,
   "by_kind": {
    "binary": 53,
    "config": 22,
-   "js": 529,
-   "markdown": 45,
+   "js": 534,
+   "markdown": 41,
    "other": 43
   },
   "vendored_files": 0,
@@ -2084,12 +2084,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 672,
+  "stars": 674,
   "forks": 138,
-  "open_issues": 51,
-  "contributors": "27",
+  "open_issues": 50,
+  "contributors": "28",
   "created_at": "2024-11-29T19:08:55Z",
-  "pushed_at": "2026-12-16T01:08:28Z",
+  "pushed_at": "2026-12-18T02:02:38Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

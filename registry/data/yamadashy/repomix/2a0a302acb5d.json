@@ -6,14 +6,14 @@
   "url": "https://github.com/yamadashy/repomix",
   "ref": null,
   "subdir": null,
-  "commit": "dfa769a592135c4064cd7cd63278f9c6f34edf14",
+  "commit": "2a0a302acb5d143f626d49b1626ea1a23883a8c8",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-16T01:37:06+00:00",
+ "generated_at": "2026-12-18T11:39:12+00:00",
  "plugins": [
   {
-   "name": "yamadashy__repomix@dfa769a59213",
+   "name": "yamadashy__repomix@2a0a302acb5d",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -54,9 +54,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "yamadashy__repomix@dfa769a59213",
+   "name": "yamadashy__repomix@2a0a302acb5d",
    "path": ".",
-   "plugin": "yamadashy__repomix@dfa769a59213",
+   "plugin": "yamadashy__repomix@2a0a302acb5d",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -66,7 +66,7 @@
    "kind": "skill",
    "name": "repomix-explorer",
    "path": "skills/repomix-explorer/SKILL.md",
-   "plugin": "yamadashy__repomix@dfa769a59213",
+   "plugin": "yamadashy__repomix@2a0a302acb5d",
    "trigger": "",
    "details": {
     "description": "| Analyze or explore a codebase (remote or local repository) by packing it with the Repomix CLI, then reading and searching the generated output. Use when the user wants a high-level understanding of "
@@ -76,7 +76,7 @@
    "kind": "bin",
    "name": "repomix.cjs",
    "path": "bin/repomix.cjs",
-   "plugin": "yamadashy__repomix@dfa769a59213",
+   "plugin": "yamadashy__repomix@2a0a302acb5d",
    "trigger": "",
    "details": {
     "executable": true,
@@ -528,13 +528,13 @@
   }
  ],
  "stats": {
-  "files": 1382,
-  "bytes": 9472017,
+  "files": 1389,
+  "bytes": 9521048,
   "by_kind": {
    "binary": 23,
    "code": 41,
    "config": 114,
-   "js": 439,
+   "js": 446,
    "markdown": 562,
    "other": 194,
    "python": 7,
@@ -1335,12 +1335,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 29939,
-  "forks": 1699,
-  "open_issues": 192,
-  "contributors": "85",
+  "stars": 29997,
+  "forks": 1709,
+  "open_issues": 195,
+  "contributors": "87",
   "created_at": "2024-07-13T07:11:32Z",
-  "pushed_at": "2026-12-15T16:37:30Z",
+  "pushed_at": "2026-12-17T15:02:28Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",

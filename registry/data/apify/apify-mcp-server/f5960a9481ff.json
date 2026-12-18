@@ -6,14 +6,14 @@
   "url": "https://github.com/apify/apify-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "333b30886a42d7ed574660a9e9851bc8c4a073a1",
+  "commit": "f5960a9481ff7c108f3e76d34cf482896ad1440d",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-12T21:04:38+00:00",
+ "generated_at": "2026-12-18T11:39:22+00:00",
  "plugins": [
   {
-   "name": "apify__apify-mcp-server@333b30886a42",
+   "name": "apify__apify-mcp-server@f5960a9481ff",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -29,9 +29,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "apify__apify-mcp-server@333b30886a42",
+   "name": "apify__apify-mcp-server@f5960a9481ff",
    "path": ".",
-   "plugin": "apify__apify-mcp-server@333b30886a42",
+   "plugin": "apify__apify-mcp-server@f5960a9481ff",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -41,7 +41,7 @@
    "kind": "mcp_server",
    "name": "dev",
    "path": ".mcp.json",
-   "plugin": "apify__apify-mcp-server@333b30886a42",
+   "plugin": "apify__apify-mcp-server@f5960a9481ff",
    "trigger": "",
    "details": {
     "type": "http",
@@ -55,7 +55,7 @@
    "kind": "mcp_server",
    "name": "stdio",
    "path": ".mcp.json",
-   "plugin": "apify__apify-mcp-server@333b30886a42",
+   "plugin": "apify__apify-mcp-server@f5960a9481ff",
    "trigger": "",
    "details": {
     "command": "node",
@@ -72,7 +72,7 @@
    "kind": "mcp_server",
    "name": "stdio-full",
    "path": ".mcp.json",
-   "plugin": "apify__apify-mcp-server@333b30886a42",
+   "plugin": "apify__apify-mcp-server@f5960a9481ff",
    "trigger": "",
    "details": {
     "command": "node",
@@ -242,11 +242,11 @@
   }
  ],
  "stats": {
-  "files": 512,
-  "bytes": 5824371,
+  "files": 516,
+  "bytes": 5865966,
   "by_kind": {
    "binary": 10,
-   "config": 79,
+   "config": 83,
    "js": 380,
    "markdown": 23,
    "other": 19,
@@ -1024,21 +1024,21 @@
     "when": "session start",
     "what": "http://localhost:3001",
     "type": "MCP server",
-    "plugin": "apify__apify-mcp-server@333b30886a42",
+    "plugin": "apify__apify-mcp-server@f5960a9481ff",
     "file": ".mcp.json"
    },
    {
     "when": "session start",
     "what": "node dist/stdio.js",
     "type": "MCP server",
-    "plugin": "apify__apify-mcp-server@333b30886a42",
+    "plugin": "apify__apify-mcp-server@f5960a9481ff",
     "file": ".mcp.json"
    },
    {
     "when": "session start",
     "what": "node dist/stdio.js --tools=actors,docs,runs,storage,tasks,schedules,apify/rag-web-browser",
     "type": "MCP server",
-    "plugin": "apify__apify-mcp-server@333b30886a42",
+    "plugin": "apify__apify-mcp-server@f5960a9481ff",
     "file": ".mcp.json"
    }
   ],
@@ -1132,12 +1132,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 20500,
-  "forks": 542,
-  "open_issues": 275,
-  "contributors": "59",
+  "stars": 21411,
+  "forks": 555,
+  "open_issues": 288,
+  "contributors": "61",
   "created_at": "2025-01-02T15:43:09Z",
-  "pushed_at": "2026-12-12T20:16:56Z",
+  "pushed_at": "2026-12-18T11:25:04Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",
