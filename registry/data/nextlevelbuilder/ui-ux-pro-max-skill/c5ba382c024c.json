@@ -6,11 +6,11 @@
   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
   "ref": null,
   "subdir": null,
-  "commit": "b8120d26abb98dd435d8fdc47f780e44475b357b",
+  "commit": "c5ba382c024c4ed3a2d1afe72a7a3496067263f8",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-17T11:53:51+00:00",
+ "generated_at": "2026-12-19T10:59:01+00:00",
  "plugins": [
   {
    "name": "ui-ux-pro-max",
@@ -350,7 +350,7 @@
  ],
  "stats": {
   "files": 798,
-  "bytes": 23770005,
+  "bytes": 23781277,
   "by_kind": {
    "binary": 62,
    "config": 126,
@@ -917,11 +917,11 @@
    "api.github.com": [
     "cli/src/utils/github.ts"
    ],
-   "api.muapi.ai": [
+   "api.martllm.com": [
     ".claude/skills/design/scripts/logo/generate.py",
     "cli/assets/skills/design/scripts/logo/generate.py"
    ],
-   "api.uberllm.dev": [
+   "api.muapi.ai": [
     ".claude/skills/design/scripts/logo/generate.py",
     "cli/assets/skills/design/scripts/logo/generate.py"
    ],
@@ -1017,12 +1017,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 164794,
-  "forks": 17286,
-  "open_issues": 91,
+  "stars": 165495,
+  "forks": 17338,
+  "open_issues": 95,
   "contributors": "100+",
   "created_at": "2025-11-30T11:36:31Z",
-  "pushed_at": "2026-12-17T04:04:59Z",
+  "pushed_at": "2026-12-19T10:04:32Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

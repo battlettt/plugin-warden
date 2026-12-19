@@ -6,14 +6,14 @@
   "url": "https://github.com/firecrawl/firecrawl-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "4a62bae0fde5f1e0cf462c4cc18fe8974f3ec7a5",
+  "commit": "ea0bad168a7f42a89092c698315457594ab30beb",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-17T11:57:55+00:00",
+ "generated_at": "2026-12-19T11:02:59+00:00",
  "plugins": [
   {
-   "name": "firecrawl__firecrawl-mcp-server@4a62bae0fde5",
+   "name": "firecrawl__firecrawl-mcp-server@ea0bad168a7f",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -27,9 +27,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "firecrawl__firecrawl-mcp-server@4a62bae0fde5",
+   "name": "firecrawl__firecrawl-mcp-server@ea0bad168a7f",
    "path": ".",
-   "plugin": "firecrawl__firecrawl-mcp-server@4a62bae0fde5",
+   "plugin": "firecrawl__firecrawl-mcp-server@ea0bad168a7f",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -57,8 +57,8 @@
     },
     "dependencies": {
      "@modelcontextprotocol/server": "2.5.0",
-     "firecrawl": "4.60.1",
-     "hono": "^4.13.16",
+     "firecrawl": "4.61.0",
+     "hono": "^4.13.27",
      "xsschema": "^0.4.4",
      "zod": "~4.6.7"
     },
@@ -96,12 +96,12 @@
   }
  ],
  "stats": {
-  "files": 161,
-  "bytes": 5375850,
+  "files": 165,
+  "bytes": 5571424,
   "by_kind": {
    "binary": 3,
    "config": 27,
-   "js": 119,
+   "js": 123,
    "markdown": 5,
    "other": 5,
    "shell": 2
@@ -483,6 +483,7 @@
     "src/vault.ts"
    ],
    "api.firecrawl.dev": [
+    "src/following-unread.ts",
     "src/job-runs.ts",
     "src/monitor.ts",
     "src/server.ts",
@@ -513,6 +514,9 @@
   "env_vars": {
    "API_KEY": [
     "scripts/http-surface-diff.mjs"
+   ],
+   "UNREAD_FEED_PATH": [
+    "src/following-unread.ts"
    ],
    "FIRECRAWL_API_KEY": [
     "src/index.ts",
@@ -568,12 +572,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 8080,
-  "forks": 977,
-  "open_issues": 211,
+  "stars": 8098,
+  "forks": 979,
+  "open_issues": 219,
   "contributors": "38",
   "created_at": "2024-12-06T07:50:27Z",
-  "pushed_at": "2026-12-17T04:03:11Z",
+  "pushed_at": "2026-12-19T06:21:28Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

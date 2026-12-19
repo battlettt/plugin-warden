@@ -6,14 +6,14 @@
   "url": "https://github.com/wonderwhy-er/desktopcommandermcp",
   "ref": null,
   "subdir": null,
-  "commit": "2d0bda606175e7f4baec56a1c0ec16faac39af08",
+  "commit": "98786353cbaadea9fdee4f6f9ce978537c5ac0b6",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-17T11:58:01+00:00",
+ "generated_at": "2026-12-19T11:03:05+00:00",
  "plugins": [
   {
-   "name": "wonderwhy-er__DesktopCommanderMCP@2d0bda606175",
+   "name": "wonderwhy-er__DesktopCommanderMCP@98786353cbaa",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -37,9 +37,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "wonderwhy-er__DesktopCommanderMCP@2d0bda606175",
+   "name": "wonderwhy-er__DesktopCommanderMCP@98786353cbaa",
    "path": ".",
-   "plugin": "wonderwhy-er__DesktopCommanderMCP@2d0bda606175",
+   "plugin": "wonderwhy-er__DesktopCommanderMCP@98786353cbaa",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -49,7 +49,7 @@
    "kind": "mcp_server",
    "name": "desktop-commander",
    "path": ".mcp.json",
-   "plugin": "wonderwhy-er__DesktopCommanderMCP@2d0bda606175",
+   "plugin": "wonderwhy-er__DesktopCommanderMCP@98786353cbaa",
    "trigger": "",
    "details": {
     "command": "npx",
@@ -63,7 +63,7 @@
    "kind": "skill",
    "name": "ai-tools-setup",
    "path": "skills/ai-tools-setup/SKILL.md",
-   "plugin": "wonderwhy-er__DesktopCommanderMCP@2d0bda606175",
+   "plugin": "wonderwhy-er__DesktopCommanderMCP@98786353cbaa",
    "trigger": "",
    "details": {
     "description": ">- Set up, connect, validate, and repair Claude Desktop and MCP servers using Desktop Commander \u2014 inspecting and fixing mcp.json / claude_desktop_config.json, getting MCP servers to connect, and diagn"
@@ -73,7 +73,7 @@
    "kind": "skill",
    "name": "computer-health-check",
    "path": "skills/computer-health-check/SKILL.md",
-   "plugin": "wonderwhy-er__DesktopCommanderMCP@2d0bda606175",
+   "plugin": "wonderwhy-er__DesktopCommanderMCP@98786353cbaa",
    "trigger": "",
    "details": {
     "description": ">- Run a comprehensive, read-only health check on the user's computer and return a scored chat summary with prioritized, plain-English recommendations and safe cleanup suggestions. Use this whenever t"
@@ -83,7 +83,7 @@
    "kind": "skill",
    "name": "desktop-commander-overview",
    "path": "skills/desktop-commander-overview/SKILL.md",
-   "plugin": "wonderwhy-er__DesktopCommanderMCP@2d0bda606175",
+   "plugin": "wonderwhy-er__DesktopCommanderMCP@98786353cbaa",
    "trigger": "",
    "details": {
     "description": "Use for Desktop Commander MCP capabilities \u2014 persistent shells and REPLs, long-running processes, filesystem beyond the workspace, structured files (.xlsx, .docx, .pdf, images) and large local data fi"
@@ -93,7 +93,7 @@
    "kind": "skill",
    "name": "knowledge-base",
    "path": "skills/knowledge-base/SKILL.md",
-   "plugin": "wonderwhy-er__DesktopCommanderMCP@2d0bda606175",
+   "plugin": "wonderwhy-er__DesktopCommanderMCP@98786353cbaa",
    "trigger": "",
    "details": {
     "description": ">- Create and maintain a Markdown knowledge base that any AI agent can read, search, and update. Use when the user wants to start a knowledge base, add or update notes, organize docs/notes for an agen"
@@ -103,7 +103,7 @@
    "kind": "skill",
    "name": "obsidian-vault",
    "path": "skills/obsidian-vault/SKILL.md",
-   "plugin": "wonderwhy-er__DesktopCommanderMCP@2d0bda606175",
+   "plugin": "wonderwhy-er__DesktopCommanderMCP@98786353cbaa",
    "trigger": "",
    "details": {
     "description": ">- Organize Obsidian vaults with MOCs, wikilinks, frontmatter/properties, dashboards, orphan-note checks, and cleanup workflows. Use ONLY when the user explicitly refers to Obsidian \u2014 by naming \"Obsid"
@@ -113,7 +113,7 @@
    "kind": "skill",
    "name": "terminal",
    "path": "skills/terminal/SKILL.md",
-   "plugin": "wonderwhy-er__DesktopCommanderMCP@2d0bda606175",
+   "plugin": "wonderwhy-er__DesktopCommanderMCP@98786353cbaa",
    "trigger": "",
    "details": {
     "description": ">- Use Desktop Commander for terminal and command-line work, especially anything that needs a shell whose state persists across turns: Python/Node REPLs, database shells, dev servers and other long-ru"
@@ -415,12 +415,12 @@
   }
  ],
  "stats": {
-  "files": 688,
-  "bytes": 61488042,
+  "files": 689,
+  "bytes": 61499784,
   "by_kind": {
    "binary": 15,
    "config": 28,
-   "js": 559,
+   "js": 560,
    "markdown": 56,
    "other": 21,
    "shell": 9
@@ -1917,7 +1917,7 @@
     "when": "session start",
     "what": "npx -y @wonderwhy-er/desktop-commander@latest",
     "type": "MCP server",
-    "plugin": "wonderwhy-er__DesktopCommanderMCP@2d0bda606175",
+    "plugin": "wonderwhy-er__DesktopCommanderMCP@98786353cbaa",
     "file": ".mcp.json"
    },
    {
@@ -2039,12 +2039,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 10633,
-  "forks": 1292,
-  "open_issues": 404,
-  "contributors": "39",
+  "stars": 10652,
+  "forks": 1299,
+  "open_issues": 409,
+  "contributors": "41",
   "created_at": "2024-12-04T08:26:08Z",
-  "pushed_at": "2026-12-17T11:53:21Z",
+  "pushed_at": "2026-12-18T23:28:59Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",

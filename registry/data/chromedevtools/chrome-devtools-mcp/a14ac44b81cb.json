@@ -6,17 +6,17 @@
   "url": "https://github.com/chromedevtools/chrome-devtools-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "6ed6207026479fd7eac79077205731e3525b2dba",
+  "commit": "a14ac44b81cbfbdd98be13913bcfa86859a15a2c",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-17T11:54:25+00:00",
+ "generated_at": "2026-12-19T10:59:34+00:00",
  "plugins": [
   {
    "name": "chrome-devtools-mcp",
    "path": ".",
    "source": "manifest",
-   "version": "1.16.0",
+   "version": "1.17.0",
    "description": "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer"
   }
  ],
@@ -36,7 +36,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.16.0",
+    "version": "1.17.0",
     "description": "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer"
    }
   },
@@ -51,7 +51,7 @@
     "args": [
      "--prefix",
      "${CLAUDE_PLUGIN_DATA}",
-     "chrome-devtools-mcp@1.16.0"
+     "chrome-devtools-mcp@1.17.0"
     ]
    }
   },
@@ -217,12 +217,12 @@
   }
  ],
  "stats": {
-  "files": 449,
-  "bytes": 11152496,
+  "files": 450,
+  "bytes": 11194024,
   "by_kind": {
    "binary": 2,
    "config": 32,
-   "js": 315,
+   "js": 316,
    "markdown": 33,
    "other": 67
   },
@@ -616,7 +616,7 @@
   "auto_runs": [
    {
     "when": "session start",
-    "what": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.16.0",
+    "what": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.17.0",
     "type": "MCP server",
     "plugin": "chrome-devtools-mcp",
     "file": ".claude-plugin/plugin.json"
@@ -626,7 +626,7 @@
    {
     "name": "chrome-devtools",
     "kind": "MCP server",
-    "launch": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.16.0",
+    "launch": "npx --prefix ${CLAUDE_PLUGIN_DATA} chrome-devtools-mcp@1.17.0",
     "file": ".claude-plugin/plugin.json"
    }
   ],
@@ -690,12 +690,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 63846,
-  "forks": 4612,
+  "stars": 63949,
+  "forks": 4617,
   "open_issues": 0,
   "contributors": "100+",
   "created_at": "2025-09-11T10:39:55Z",
-  "pushed_at": "2026-12-17T11:54:00Z",
+  "pushed_at": "2026-12-18T13:00:55Z",
   "license": "BSD-3-Clause",
   "archived": false,
   "owner_type": "Organization",

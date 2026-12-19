@@ -6,11 +6,11 @@
   "url": "https://github.com/anthropics/claude-plugins-official",
   "ref": null,
   "subdir": null,
-  "commit": "2495147df4e7bba2ecf3365c8ddd2a5e0e3bf7c5",
+  "commit": "c9308d8f85c0dd11919e9c9620743e5246980241",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-16T01:24:15+00:00",
+ "generated_at": "2026-12-19T10:53:41+00:00",
  "plugins": [
   {
    "name": "asana",
@@ -142,7 +142,7 @@
    "name": "claude-for-manufacturing",
    "path": "plugins/claude-for-manufacturing",
    "source": "manifest",
-   "version": "1.0.1",
+   "version": "1.0.3",
    "description": "The manufacturing plugin. Skills for the work a plant actually runs on: joining the exports and systems into one dataset, quoting make-to-order jobs from drawings, writing nonconformances and 8Ds, diagnosing breakdowns, and reporting the morning numbers. Works with Microsoft 365, Oracle NetSuite, Infor M3 and Autodesk Fusion once connected, connects anything else through custom-connector, and runs on scheduled file exports when a system has no connector at all. Install and then ask Claude to help you get onboarded."
   },
   {
@@ -1105,7 +1105,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.0.1",
+    "version": "1.0.3",
     "description": "The manufacturing plugin. Skills for the work a plant actually runs on: joining the exports and systems into one dataset, quoting make-to-order jobs from drawings, writing nonconformances and 8Ds, diagnosing breakdowns, and reporting the morning numbers. Works with Microsoft 365, Oracle NetSuite, Infor M3 and Autodesk Fusion once connected, connects anything else through custom-connector, and runs on scheduled file exports when a system has no connector at all. Install and then ask Claude to help you get onboarded.",
     "author": {
      "name": "Anthropic",
@@ -8211,7 +8211,7 @@
  ],
  "stats": {
   "files": 976,
-  "bytes": 20528542,
+  "bytes": 20536595,
   "by_kind": {
    "binary": 21,
    "config": 102,
@@ -13008,12 +13008,12 @@
   "260 marketplace plugin(s) live in other repositories and were not scanned here: 42crunch-api-security-testing (https://github.com/42Crunch-AI/claude-plugins.git); adobe-for-creativity (https://github.com/adobe/skills.git); agentforce-adlc (https://github.com/forcedotcom/sf-skills.git); ai-plugins (https://github.com/endorlabs/ai-plugins.git); aikido (https://github.com/AikidoSec/aikido-claude-plugin.git); airtable (https://github.com/Airtable/skills.git); airwallex-agentos (https://github.com/airwallex/airwallex-marketplace.git); aiven (https://github.com/aiven/aiven-ai-plugins.git); alloydb (https://github.com/gemini-cli-extensions/alloydb.git); alloydb-omni (https://github.com/gemini-cli-extensions/alloydb-omni.git); altimate-code (https://github.com/AltimateAI/altimate-claude-plugin.git); amazon-location-service (https://github.com/awslabs/agent-plugins.git); amd-skills (https://github.com/amd/skills.git); amplitude (https://github.com/amplitude/mcp-marketplace.git); apollo (https://github.com/apolloio/apollo-mcp-plugin.git)"
  ],
  "metadata": {
-  "stars": 49952,
-  "forks": 5312,
-  "open_issues": 1368,
-  "contributors": "49",
+  "stars": 50211,
+  "forks": 5358,
+  "open_issues": 1383,
+  "contributors": "50",
   "created_at": "2025-11-20T18:36:20Z",
-  "pushed_at": "2026-12-15T19:58:49Z",
+  "pushed_at": "2026-12-18T20:29:09Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

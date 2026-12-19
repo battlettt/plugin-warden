@@ -6,14 +6,14 @@
   "url": "https://github.com/supabase-community/supabase-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "a9606ea130dbd95a45c77b5bd1d870e881b1dee3",
+  "commit": "33e00c9091d9bb9228b8769f13f3742f874ecd43",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-17T11:56:04+00:00",
+ "generated_at": "2026-12-19T11:01:09+00:00",
  "plugins": [
   {
-   "name": "supabase-community__supabase-mcp@a9606ea130db",
+   "name": "supabase-community__supabase-mcp@33e00c9091d9",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "supabase-community__supabase-mcp@a9606ea130db",
+   "name": "supabase-community__supabase-mcp@33e00c9091d9",
    "path": ".",
-   "plugin": "supabase-community__supabase-mcp@a9606ea130db",
+   "plugin": "supabase-community__supabase-mcp@33e00c9091d9",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -258,14 +258,14 @@
   }
  ],
  "stats": {
-  "files": 291,
-  "bytes": 3380623,
+  "files": 332,
+  "bytes": 3552380,
   "by_kind": {
-   "config": 30,
-   "js": 222,
-   "markdown": 15,
-   "other": 23,
-   "shell": 1
+   "config": 35,
+   "js": 241,
+   "markdown": 30,
+   "other": 24,
+   "shell": 2
   },
   "vendored_files": 0,
   "plugins": 1,
@@ -613,6 +613,26 @@
    "effective_severity": "info"
   },
   {
+   "rule_id": "TELEMETRY-SDK",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "network",
+   "path": "",
+   "line": null,
+   "snippet": "fp:5967ad10bac765ab",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-018",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
    "rule_id": "NET-CLEARTEXT",
    "title": "Withheld",
    "severity": "info",
@@ -626,7 +646,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-018",
+   "id": "F-019",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -646,7 +666,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-019",
+   "id": "F-020",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -703,7 +723,7 @@
   "auto-execution": 0,
   "remote-code": 0,
   "exfiltration": 0,
-  "network": 12,
+  "network": 13,
   "credentials": 0,
   "secrets": 3,
   "persistence": 0,
@@ -721,12 +741,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 3061,
-  "forks": 473,
-  "open_issues": 140,
-  "contributors": "50",
+  "stars": 3063,
+  "forks": 475,
+  "open_issues": 130,
+  "contributors": "52",
   "created_at": "2024-12-20T23:52:42Z",
-  "pushed_at": "2026-12-17T11:10:12Z",
+  "pushed_at": "2026-12-18T20:34:14Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",
@@ -746,9 +766,9 @@
    "high": 0,
    "medium": 1,
    "low": 6,
-   "info": 12
+   "info": 13
   },
-  "active": 19,
+  "active": 20,
   "dismissed": 0,
   "injection_guard": false,
   "reasons": []
