@@ -6,14 +6,14 @@
   "url": "https://github.com/yamadashy/repomix",
   "ref": null,
   "subdir": null,
-  "commit": "2a0a302acb5d143f626d49b1626ea1a23883a8c8",
+  "commit": "4cf603cfabe245fe237efc188ff670ed17f26e6e",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-18T11:39:12+00:00",
+ "generated_at": "2026-12-20T11:09:15+00:00",
  "plugins": [
   {
-   "name": "yamadashy__repomix@2a0a302acb5d",
+   "name": "yamadashy__repomix@4cf603cfabe2",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -49,14 +49,14 @@
   "marketplace": 1,
   "mcp_server": 1,
   "package": 6,
-  "skill": 6
+  "skill": 7
  },
  "components": [
   {
    "kind": "manifest",
-   "name": "yamadashy__repomix@2a0a302acb5d",
+   "name": "yamadashy__repomix@4cf603cfabe2",
    "path": ".",
-   "plugin": "yamadashy__repomix@2a0a302acb5d",
+   "plugin": "yamadashy__repomix@4cf603cfabe2",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -66,7 +66,7 @@
    "kind": "skill",
    "name": "repomix-explorer",
    "path": "skills/repomix-explorer/SKILL.md",
-   "plugin": "yamadashy__repomix@2a0a302acb5d",
+   "plugin": "yamadashy__repomix@4cf603cfabe2",
    "trigger": "",
    "details": {
     "description": "| Analyze or explore a codebase (remote or local repository) by packing it with the Repomix CLI, then reading and searching the generated output. Use when the user wants a high-level understanding of "
@@ -76,7 +76,7 @@
    "kind": "bin",
    "name": "repomix.cjs",
    "path": "bin/repomix.cjs",
-   "plugin": "yamadashy__repomix@2a0a302acb5d",
+   "plugin": "yamadashy__repomix@4cf603cfabe2",
    "trigger": "",
    "details": {
     "executable": true,
@@ -232,6 +232,16 @@
   },
   {
    "kind": "skill",
+   "name": "verify-repomix",
+   "path": ".agents/skills/verify-repomix/SKILL.md",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "description": ">- Drive the real repomix CLI and MCP server from this checkout on a disposable sample repo, diff the packed outputs against a baseline built from main, and keep the evidence. Use before declaring a C"
+   }
+  },
+  {
+   "kind": "skill",
    "name": "browser-extension-developer",
    "path": "browser/.claude/skills/browser-extension-developer/SKILL.md",
    "plugin": "",
@@ -287,14 +297,14 @@
     },
     "dependencies": {
      "@clack/prompts": "^0.11.0",
-     "@modelcontextprotocol/server": "^2.4.0",
-     "@repomix/strip-comments": "^2.4.2",
-     "@repomix/tree-sitter-wasms": "^0.1.17",
+     "@modelcontextprotocol/server": "^2.5.0",
+     "@repomix/strip-comments": "^2.5.2",
+     "@repomix/tree-sitter-wasms": "^0.1.18",
      "@secretlint/core": "^14.1.0",
-     "chokidar": "^6.0.0",
+     "chokidar": "^6.0.1",
      "commander": "^15.1.0",
      "git-url-parse": "^16.1.1",
-     "globby": "^16.2.4",
+     "globby": "^17.0.0",
      "gpt-tokenizer": "^4.1.2",
      "iconv-lite": "^0.7.0",
      "is-binary-path": "^3.0.0",
@@ -302,10 +312,10 @@
      "jiti": "^2.7.0",
      "jschardet": "^4.1.0",
      "json5": "^2.2.3",
-     "minimatch": "^11.0.10",
+     "minimatch": "^11.0.13",
      "picocolors": "^1.1.1",
      "picospinner": "^3.1.2",
-     "tar": "^8.1.3",
+     "tar": "^8.1.8",
      "tinyclip": "^1.0.3",
      "tinypool": "^2.2.0",
      "valibot": "^1.6.0",
@@ -313,21 +323,21 @@
      "zod": "^4.6.7"
     },
     "devDependencies": {
-     "@biomejs/biome": "^2.6.10",
+     "@biomejs/biome": "^2.6.11",
      "@secretlint/types": "^14.1.0",
-     "@types/node": "^26.6.11",
+     "@types/node": "^26.6.12",
      "@types/strip-comments": "^2.0.4",
      "@valibot/to-json-schema": "^1.8.1",
      "@vitest/coverage-v8": "^5.1.2",
      "@xmldom/xmldom": "^0.9.9",
      "fast-check": "4.11.0",
-     "git-up": "^8.1.2",
-     "oxlint": "^1.96.0",
-     "rimraf": "^6.1.4",
+     "git-up": "^9.0.0",
+     "oxlint": "^1.97.0",
+     "rimraf": "^6.1.5",
      "secretlint": "^14.1.0",
-     "tsx": "^4.23.15",
+     "tsx": "^4.23.16",
      "typescript": "^7.0.2",
-     "vite": "^8.4.1",
+     "vite": "^8.4.2",
      "vitest": "^5.1.2"
     },
     "bin": "./bin/repomix.cjs"
@@ -363,10 +373,10 @@
     "dependencies": {},
     "devDependencies": {
      "@types/chrome": "^0.3.10",
-     "@types/node": "^26.6.11",
-     "jsdom": "^31.0.1",
+     "@types/node": "^26.6.12",
+     "jsdom": "^31.3.0",
      "sharp": "^0.35.6",
-     "tsx": "^4.23.15",
+     "tsx": "^4.23.16",
      "typescript": "^7.0.2",
      "vitest": "^5.1.2",
      "wxt": "^0.21.5"
@@ -397,7 +407,7 @@
      "repomix": "file:../.."
     },
     "devDependencies": {
-     "@types/node": "^26.6.11",
+     "@types/node": "^26.6.12",
      "typescript": "^7.0.2"
     },
     "bin": null
@@ -435,20 +445,20 @@
      "lint-tsc": "tsc --noEmit"
     },
     "dependencies": {
-     "fflate": "^0.8.3",
+     "fflate": "^0.8.4",
      "isbot": "^5.2.5",
      "lucide-vue-next": "^1.0.0",
      "vue3-ace-editor": "^2.2.4"
     },
     "devDependencies": {
      "@types/gtag.js": "^0.0.20",
-     "@types/node": "^26.6.11",
+     "@types/node": "^26.6.12",
      "rollup-plugin-visualizer": "^7.3.0",
      "typescript": "^7.0.2",
      "vite-plugin-pwa": "^2.0.0",
      "vitepress": "^1.6.4",
      "vitepress-plugin-llms": "^1.15.0",
-     "wrangler": "^4.171.0"
+     "wrangler": "^4.173.1"
     },
     "bin": null
    }
@@ -477,8 +487,8 @@
      "@hono/node-server": "^2.1.11",
      "@upstash/ratelimit": "^2.2.4",
      "@upstash/redis": "^1.41.1",
-     "fflate": "^0.8.3",
-     "hono": "^4.13.23",
+     "fflate": "^0.8.4",
+     "hono": "^5.0.2",
      "isbot": "^5.2.5",
      "repomix": "github:yamadashy/repomix#main",
      "valibot": "^1.6.0",
@@ -486,12 +496,12 @@
     },
     "devDependencies": {
      "@swc/core": "^1.16.30",
-     "@types/node": "^26.6.11",
-     "rimraf": "^6.1.4",
-     "tsx": "^4.23.15",
+     "@types/node": "^26.6.12",
+     "rimraf": "^6.1.5",
+     "tsx": "^4.23.16",
      "typescript": "^7.0.2",
      "vitest": "^5.1.2",
-     "rolldown": "^1.4.0",
+     "rolldown": "^1.5.0",
      "rollup-plugin-swc3": "^0.12.3"
     },
     "bin": null
@@ -528,21 +538,21 @@
   }
  ],
  "stats": {
-  "files": 1389,
-  "bytes": 9521048,
+  "files": 1422,
+  "bytes": 9704965,
   "by_kind": {
    "binary": 23,
    "code": 41,
    "config": 114,
-   "js": 446,
-   "markdown": 562,
-   "other": 194,
+   "js": 458,
+   "markdown": 571,
+   "other": 205,
    "python": 7,
-   "shell": 2
+   "shell": 3
   },
   "vendored_files": 0,
   "plugins": 4,
-  "components": 24
+  "components": 25
  },
  "findings": [
   {
@@ -1335,12 +1345,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 29997,
-  "forks": 1709,
-  "open_issues": 195,
-  "contributors": "87",
+  "stars": 30027,
+  "forks": 1716,
+  "open_issues": 193,
+  "contributors": "89",
   "created_at": "2024-07-13T07:11:32Z",
-  "pushed_at": "2026-12-17T15:02:28Z",
+  "pushed_at": "2026-12-20T11:08:57Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",

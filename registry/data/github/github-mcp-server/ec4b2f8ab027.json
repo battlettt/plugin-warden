@@ -6,14 +6,14 @@
   "url": "https://github.com/github/github-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "f93e28a5369e3519df8a5edbad0cb7e1df10a76b",
+  "commit": "ec4b2f8ab0275805b39c71c85f23b0e27254ffc4",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-18T11:34:52+00:00",
+ "generated_at": "2026-12-20T11:06:29+00:00",
  "plugins": [
   {
-   "name": "github__github-mcp-server@f93e28a5369e",
+   "name": "github__github-mcp-server@ec4b2f8ab027",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "github__github-mcp-server@f93e28a5369e",
+   "name": "github__github-mcp-server@ec4b2f8ab027",
    "path": ".",
-   "plugin": "github__github-mcp-server@f93e28a5369e",
+   "plugin": "github__github-mcp-server@ec4b2f8ab027",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -233,8 +233,8 @@
     },
     "dependencies": {
      "@github/markdown-toolbar-element": "^2.2.3",
-     "@modelcontextprotocol/client": "^2.4.0",
-     "@modelcontextprotocol/ext-apps": "^2.0.4",
+     "@modelcontextprotocol/client": "^2.5.0",
+     "@modelcontextprotocol/ext-apps": "^2.1.0",
      "@primer/octicons-react": "^19.43.1",
      "@primer/primitives": "^11.10.1",
      "@primer/react": "^38.49.0",
@@ -246,11 +246,11 @@
     },
     "devDependencies": {
      "@types/node": "^26.6.12",
-     "@types/react": "^19.3.3",
+     "@types/react": "^19.3.4",
      "@types/react-dom": "^19.3.0",
      "@vitejs/plugin-react": "^6.3.1",
      "typescript": "^7.0.2",
-     "vite": "^8.4.2",
+     "vite": "^8.4.4",
      "vite-plugin-singlefile": "^2.3.4"
     },
     "bin": null
@@ -259,7 +259,7 @@
  ],
  "stats": {
   "files": 768,
-  "bytes": 7868213,
+  "bytes": 7888017,
   "by_kind": {
    "binary": 64,
    "code": 351,
@@ -473,6 +473,26 @@
    "agent_severity": null,
    "rationale": "",
    "effective_severity": "info"
+  },
+  {
+   "rule_id": "SECRET-GENERIC",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "secrets",
+   "path": "",
+   "line": null,
+   "snippet": "fp:05c44a3d2f68d1e5",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-011",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
   }
  ],
  "surface": {
@@ -499,7 +519,7 @@
   "exfiltration": 1,
   "network": 3,
   "credentials": 1,
-  "secrets": 0,
+  "secrets": 1,
   "persistence": 0,
   "config-tampering": 0,
   "destructive": 1,
@@ -515,12 +535,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 35358,
-  "forks": 5576,
-  "open_issues": 536,
+  "stars": 35422,
+  "forks": 5589,
+  "open_issues": 547,
   "contributors": "100+",
   "created_at": "2025-03-04T16:42:04Z",
-  "pushed_at": "2026-12-18T10:47:57Z",
+  "pushed_at": "2026-12-20T10:15:52Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",
@@ -540,9 +560,9 @@
    "high": 1,
    "medium": 2,
    "low": 4,
-   "info": 3
+   "info": 4
   },
-  "active": 10,
+  "active": 11,
   "dismissed": 0,
   "injection_guard": false,
   "reasons": []
@@ -555,7 +575,8 @@
   "ask-git-destructive",
   "sandbox-bash",
   "deny-mcp-server",
-  "review-context-injection"
+  "review-context-injection",
+  "rotate-secret"
  ],
  "settings_snippet": {}
 }
