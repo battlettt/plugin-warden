@@ -6,14 +6,14 @@
   "url": "https://github.com/googleapis/genai-toolbox",
   "ref": null,
   "subdir": null,
-  "commit": "190e8e5ce8d14339cc0ac33bfc1de5fbb73f2f58",
+  "commit": "fe6c6a0038edd3084cc454227c789d72a7df7616",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-19T11:03:54+00:00",
+ "generated_at": "2026-12-21T13:32:01+00:00",
  "plugins": [
   {
-   "name": "googleapis__genai-toolbox@190e8e5ce8d1",
+   "name": "googleapis__genai-toolbox@fe6c6a0038ed",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -29,9 +29,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "googleapis__genai-toolbox@190e8e5ce8d1",
+   "name": "googleapis__genai-toolbox@fe6c6a0038ed",
    "path": ".",
-   "plugin": "googleapis__genai-toolbox@190e8e5ce8d1",
+   "plugin": "googleapis__genai-toolbox@fe6c6a0038ed",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -41,7 +41,7 @@
    "kind": "skill",
    "name": "docsite-link-sweep",
    "path": "skills/maintainer/docsite-link-sweep/SKILL.md",
-   "plugin": "googleapis__genai-toolbox@190e8e5ce8d1",
+   "plugin": "googleapis__genai-toolbox@fe6c6a0038ed",
    "trigger": "",
    "details": {
     "description": ">- Sweep the googleapis/mcp-toolbox docs for broken and non-canonical links, report each finding with its cause, and apply the safe class of internal link fixes. CI does not check links on this repo, "
@@ -51,7 +51,7 @@
    "kind": "skill",
    "name": "fix-failing-tests",
    "path": "skills/maintainer/fix-failing-tests/SKILL.md",
-   "plugin": "googleapis__genai-toolbox@190e8e5ce8d1",
+   "plugin": "googleapis__genai-toolbox@fe6c6a0038ed",
    "trigger": "",
    "details": {
     "description": ">- Diagnose a failing test in the googleapis/mcp-toolbox repo and land a fix by reasoning from the actual error: read the failure, reproduce it, shrink it until the cause is forced into the open, then"
@@ -61,7 +61,7 @@
    "kind": "skill",
    "name": "reproduce-bug",
    "path": "skills/maintainer/reproduce-bug/SKILL.md",
-   "plugin": "googleapis__genai-toolbox@190e8e5ce8d1",
+   "plugin": "googleapis__genai-toolbox@fe6c6a0038ed",
    "trigger": "",
    "details": {
     "description": ">- Reproduce a reported bug in googleapis/mcp-toolbox and decide whether it is real, delivering an evidence-backed verdict: confirmed, already fixed, misconfiguration, client-side, works as intended, "
@@ -71,7 +71,7 @@
    "kind": "skill",
    "name": "review-prs",
    "path": "skills/maintainer/review-prs/SKILL.md",
-   "plugin": "googleapis__genai-toolbox@190e8e5ce8d1",
+   "plugin": "googleapis__genai-toolbox@fe6c6a0038ed",
    "trigger": "",
    "details": {
     "description": ">- Review a GitHub pull request in the googleapis/mcp-toolbox repo against the team's reviewer checklist: PR title/description conventions, linked issue, logic errors and unhandled edge cases, breakin"
@@ -81,7 +81,7 @@
    "kind": "skill",
    "name": "stale-sweep",
    "path": "skills/maintainer/stale-sweep/SKILL.md",
-   "plugin": "googleapis__genai-toolbox@190e8e5ce8d1",
+   "plugin": "googleapis__genai-toolbox@fe6c6a0038ed",
    "trigger": "",
    "details": {
     "description": ">- Sweep the googleapis/mcp-toolbox repo for issues and PRs with no real activity in N days (default 60), sort each by whose silence it is (the author's, ours, or nobody's), and draft the nudge or clo"
@@ -91,7 +91,7 @@
    "kind": "skill",
    "name": "triage-issues",
    "path": "skills/maintainer/triage-issues/SKILL.md",
-   "plugin": "googleapis__genai-toolbox@190e8e5ce8d1",
+   "plugin": "googleapis__genai-toolbox@fe6c6a0038ed",
    "trigger": "",
    "details": {
     "description": ">- Triage GitHub issues in the googleapis/mcp-toolbox repo: propose the correct labels (type / priority / product / status), check for duplicates, verify a bug has enough info to act on, and draft a t"
@@ -431,7 +431,7 @@
  ],
  "stats": {
   "files": 2183,
-  "bytes": 33439126,
+  "bytes": 33533443,
   "by_kind": {
    "binary": 43,
    "code": 1124,
@@ -1274,7 +1274,7 @@
    "category": "secrets",
    "path": "",
    "line": null,
-   "snippet": "fp:7d40efa98904ea38",
+   "snippet": "fp:5cf2e29da157c780",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -1294,7 +1294,7 @@
    "category": "secrets",
    "path": "",
    "line": null,
-   "snippet": "fp:5cf2e29da157c780",
+   "snippet": "fp:d334471511419082",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -1314,7 +1314,7 @@
    "category": "secrets",
    "path": "",
    "line": null,
-   "snippet": "fp:d334471511419082",
+   "snippet": "fp:e3edf900f91c6a77",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -1334,26 +1334,6 @@
    "category": "secrets",
    "path": "",
    "line": null,
-   "snippet": "fp:e3edf900f91c6a77",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "medium",
-   "id": "F-045",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "info"
-  },
-  {
-   "rule_id": "SECRET-GENERIC",
-   "title": "Withheld",
-   "severity": "info",
-   "category": "secrets",
-   "path": "",
-   "line": null,
    "snippet": "fp:eeeb11864cc437c5",
    "message": "",
    "fix": "",
@@ -1361,7 +1341,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-046",
+   "id": "F-045",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -1381,7 +1361,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-047",
+   "id": "F-046",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -1467,7 +1447,7 @@
   "exfiltration": 2,
   "network": 11,
   "credentials": 5,
-  "secrets": 6,
+  "secrets": 5,
   "persistence": 1,
   "config-tampering": 0,
   "destructive": 0,
@@ -1483,12 +1463,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 17302,
-  "forks": 1864,
-  "open_issues": 474,
+  "stars": 17318,
+  "forks": 1868,
+  "open_issues": 480,
   "contributors": "100+",
   "created_at": "2024-06-07T20:52:54Z",
-  "pushed_at": "2026-12-19T02:00:59Z",
+  "pushed_at": "2026-12-21T05:09:54Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",
@@ -1508,9 +1488,9 @@
    "high": 0,
    "medium": 6,
    "low": 14,
-   "info": 27
+   "info": 26
   },
-  "active": 47,
+  "active": 46,
   "dismissed": 0,
   "injection_guard": false,
   "reasons": []

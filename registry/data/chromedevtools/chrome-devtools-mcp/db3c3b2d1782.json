@@ -6,11 +6,11 @@
   "url": "https://github.com/chromedevtools/chrome-devtools-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "6b72b02fd38b39d99d5bfbcb0cd5b977605986d8",
+  "commit": "db3c3b2d1782632410a174621f7a3b146d3ce263",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-18T11:35:14+00:00",
+ "generated_at": "2026-12-21T13:27:16+00:00",
  "plugins": [
   {
    "name": "chrome-devtools-mcp",
@@ -217,12 +217,12 @@
   }
  ],
  "stats": {
-  "files": 450,
-  "bytes": 11187212,
+  "files": 452,
+  "bytes": 11231224,
   "by_kind": {
    "binary": 2,
    "config": 32,
-   "js": 316,
+   "js": 318,
    "markdown": 33,
    "other": 67
   },
@@ -690,12 +690,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 63901,
-  "forks": 4612,
+  "stars": 64032,
+  "forks": 4627,
   "open_issues": 0,
   "contributors": "100+",
   "created_at": "2025-09-11T10:39:55Z",
-  "pushed_at": "2026-12-18T11:19:43Z",
+  "pushed_at": "2026-12-21T12:59:10Z",
   "license": "BSD-3-Clause",
   "archived": false,
   "owner_type": "Organization",

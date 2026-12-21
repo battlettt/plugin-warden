@@ -6,14 +6,14 @@
   "url": "https://github.com/haris-musa/excel-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "a823f9d7b73b34095ab44c2ad1f9e4442671b5db",
+  "commit": "f68a0c2a06a8cd7eb855a9aeff3b9208533a69b9",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-19T11:04:18+00:00",
+ "generated_at": "2026-12-21T13:32:35+00:00",
  "plugins": [
   {
-   "name": "haris-musa__excel-mcp-server@a823f9d7b73b",
+   "name": "haris-musa__excel-mcp-server@f68a0c2a06a8",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -27,9 +27,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "haris-musa__excel-mcp-server@a823f9d7b73b",
+   "name": "haris-musa__excel-mcp-server@f68a0c2a06a8",
    "path": ".",
-   "plugin": "haris-musa__excel-mcp-server@a823f9d7b73b",
+   "plugin": "haris-musa__excel-mcp-server@f68a0c2a06a8",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -47,14 +47,14 @@
   }
  ],
  "stats": {
-  "files": 433,
-  "bytes": 6507044,
+  "files": 439,
+  "bytes": 6554093,
   "by_kind": {
    "binary": 17,
    "config": 13,
    "markdown": 8,
    "other": 24,
-   "python": 371
+   "python": 377
   },
   "vendored_files": 0,
   "plugins": 1,
@@ -360,12 +360,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 4429,
-  "forks": 512,
-  "open_issues": 1,
-  "contributors": "21",
+  "stars": 4431,
+  "forks": 514,
+  "open_issues": 2,
+  "contributors": "23",
   "created_at": "2025-02-12T06:39:48Z",
-  "pushed_at": "2026-12-19T10:12:19Z",
+  "pushed_at": "2026-12-21T13:09:49Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",

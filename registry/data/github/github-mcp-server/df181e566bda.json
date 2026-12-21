@@ -6,14 +6,14 @@
   "url": "https://github.com/github/github-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "e0e4460a44825cbe122cd404af190936e15464f1",
+  "commit": "df181e566bda578db905b26aeac2d43dd87a5061",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-19T10:59:13+00:00",
+ "generated_at": "2026-12-21T13:26:46+00:00",
  "plugins": [
   {
-   "name": "github__github-mcp-server@e0e4460a4482",
+   "name": "github__github-mcp-server@df181e566bda",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "github__github-mcp-server@e0e4460a4482",
+   "name": "github__github-mcp-server@df181e566bda",
    "path": ".",
-   "plugin": "github__github-mcp-server@e0e4460a4482",
+   "plugin": "github__github-mcp-server@df181e566bda",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -233,8 +233,8 @@
     },
     "dependencies": {
      "@github/markdown-toolbar-element": "^2.2.3",
-     "@modelcontextprotocol/client": "^2.4.0",
-     "@modelcontextprotocol/ext-apps": "^2.0.4",
+     "@modelcontextprotocol/client": "^2.5.0",
+     "@modelcontextprotocol/ext-apps": "^2.1.0",
      "@primer/octicons-react": "^19.43.1",
      "@primer/primitives": "^11.10.1",
      "@primer/react": "^38.49.0",
@@ -246,11 +246,11 @@
     },
     "devDependencies": {
      "@types/node": "^26.6.12",
-     "@types/react": "^19.3.3",
+     "@types/react": "^19.3.4",
      "@types/react-dom": "^19.3.0",
      "@vitejs/plugin-react": "^6.3.1",
      "typescript": "^7.0.2",
-     "vite": "^8.4.2",
+     "vite": "^8.4.4",
      "vite-plugin-singlefile": "^2.3.4"
     },
     "bin": null
@@ -258,11 +258,11 @@
   }
  ],
  "stats": {
-  "files": 768,
-  "bytes": 7880997,
+  "files": 769,
+  "bytes": 7896604,
   "by_kind": {
    "binary": 64,
-   "code": 351,
+   "code": 352,
    "config": 29,
    "js": 15,
    "markdown": 72,
@@ -535,12 +535,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 35392,
-  "forks": 5580,
-  "open_issues": 532,
+  "stars": 35448,
+  "forks": 5596,
+  "open_issues": 543,
   "contributors": "100+",
   "created_at": "2025-03-04T16:42:04Z",
-  "pushed_at": "2026-12-19T10:35:58Z",
+  "pushed_at": "2026-12-21T13:10:41Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",
