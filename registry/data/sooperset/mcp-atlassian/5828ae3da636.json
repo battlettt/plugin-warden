@@ -6,14 +6,14 @@
   "url": "https://github.com/sooperset/mcp-atlassian",
   "ref": null,
   "subdir": null,
-  "commit": "fdcec2e0ef46613ab7a4116a59278321592746a1",
+  "commit": "5828ae3da63644a42a8fb619aec197e8842b10e3",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-10T21:15:40+00:00",
+ "generated_at": "2026-12-22T13:11:37+00:00",
  "plugins": [
   {
-   "name": "sooperset__mcp-atlassian@fdcec2e0ef46",
+   "name": "sooperset__mcp-atlassian@5828ae3da636",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -27,9 +27,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "sooperset__mcp-atlassian@fdcec2e0ef46",
+   "name": "sooperset__mcp-atlassian@5828ae3da636",
    "path": ".",
-   "plugin": "sooperset__mcp-atlassian@fdcec2e0ef46",
+   "plugin": "sooperset__mcp-atlassian@5828ae3da636",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -47,13 +47,13 @@
   }
  ],
  "stats": {
-  "files": 443,
-  "bytes": 6976813,
+  "files": 444,
+  "bytes": 6989937,
   "by_kind": {
    "config": 71,
    "markdown": 39,
    "other": 15,
-   "python": 312,
+   "python": 313,
    "shell": 6
   },
   "vendored_files": 0,
@@ -1817,12 +1817,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 6200,
-  "forks": 1477,
-  "open_issues": 256,
+  "stars": 6239,
+  "forks": 1496,
+  "open_issues": 281,
   "contributors": "100+",
   "created_at": "2024-12-03T09:25:20Z",
-  "pushed_at": "2026-12-10T00:27:01Z",
+  "pushed_at": "2026-12-21T14:34:07Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",

@@ -6,14 +6,14 @@
   "url": "https://github.com/firecrawl/firecrawl-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "b46da83d3ad85cdf37cd5e023ba3bf433bd9313e",
+  "commit": "3d1a3b63583bed1370e5881aaa5728f2d6f77002",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-18T11:38:35+00:00",
+ "generated_at": "2026-12-22T13:10:46+00:00",
  "plugins": [
   {
-   "name": "firecrawl__firecrawl-mcp-server@b46da83d3ad8",
+   "name": "firecrawl__firecrawl-mcp-server@3d1a3b63583b",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -27,9 +27,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "firecrawl__firecrawl-mcp-server@b46da83d3ad8",
+   "name": "firecrawl__firecrawl-mcp-server@3d1a3b63583b",
    "path": ".",
-   "plugin": "firecrawl__firecrawl-mcp-server@b46da83d3ad8",
+   "plugin": "firecrawl__firecrawl-mcp-server@3d1a3b63583b",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -96,12 +96,12 @@
   }
  ],
  "stats": {
-  "files": 163,
-  "bytes": 5500569,
+  "files": 167,
+  "bytes": 5504017,
   "by_kind": {
    "binary": 3,
    "config": 27,
-   "js": 121,
+   "js": 125,
    "markdown": 5,
    "other": 5,
    "shell": 2
@@ -483,6 +483,7 @@
     "src/vault.ts"
    ],
    "api.firecrawl.dev": [
+    "src/following-unread.ts",
     "src/job-runs.ts",
     "src/monitor.ts",
     "src/server.ts",
@@ -513,6 +514,9 @@
   "env_vars": {
    "API_KEY": [
     "scripts/http-surface-diff.mjs"
+   ],
+   "UNREAD_FEED_PATH": [
+    "src/following-unread.ts"
    ],
    "FIRECRAWL_API_KEY": [
     "src/index.ts",
@@ -568,12 +572,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 8090,
-  "forks": 977,
-  "open_issues": 214,
+  "stars": 8125,
+  "forks": 981,
+  "open_issues": 220,
   "contributors": "38",
   "created_at": "2024-12-06T07:50:27Z",
-  "pushed_at": "2026-12-18T04:51:57Z",
+  "pushed_at": "2026-12-22T06:32:25Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

@@ -6,17 +6,17 @@
   "url": "https://github.com/wshobson/agents",
   "ref": null,
   "subdir": null,
-  "commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+  "commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-12T20:55:15+00:00",
+ "generated_at": "2026-12-22T12:51:23+00:00",
  "plugins": [
   {
    "name": "accessibility-compliance",
    "path": "plugins/accessibility-compliance",
    "source": "manifest",
-   "version": "1.2.5",
+   "version": "1.2.6",
    "description": "WCAG accessibility auditing, compliance validation, UI testing for screen readers, keyboard navigation, and inclusive design"
   },
   {
@@ -30,7 +30,7 @@
    "name": "agent-teams",
    "path": "plugins/agent-teams",
    "source": "manifest",
-   "version": "1.0.4",
+   "version": "1.0.5",
    "description": "Orchestrate multi-agent teams for parallel code review, hypothesis-driven debugging, and coordinated feature development using Claude Code's Agent Teams"
   },
   {
@@ -79,7 +79,7 @@
    "name": "backend-development",
    "path": "plugins/backend-development",
    "source": "manifest",
-   "version": "1.3.4",
+   "version": "1.3.7",
    "description": "Backend API design, GraphQL architecture, workflow orchestration with Temporal, and test-driven backend development"
   },
   {
@@ -128,7 +128,7 @@
    "name": "cicd-automation",
    "path": "plugins/cicd-automation",
    "source": "manifest",
-   "version": "1.2.4",
+   "version": "1.2.5",
    "description": "CI/CD pipeline configuration, GitHub Actions/GitLab CI workflow setup, and automated deployment pipeline orchestration"
   },
   {
@@ -198,7 +198,7 @@
    "name": "data-engineering",
    "path": "plugins/data-engineering",
    "source": "manifest",
-   "version": "1.3.3",
+   "version": "1.3.4",
    "description": "ETL pipeline construction, data warehouse design, batch processing workflows, and data-driven feature development"
   },
   {
@@ -394,7 +394,7 @@
    "name": "javascript-typescript",
    "path": "plugins/javascript-typescript",
    "source": "manifest",
-   "version": "1.2.4",
+   "version": "1.2.5",
    "description": "JavaScript and TypeScript development with ES6+, Node.js, React, and modern web frameworks"
   },
   {
@@ -485,7 +485,7 @@
    "name": "plugin-eval",
    "path": "plugins/plugin-eval",
    "source": "manifest",
-   "version": "0.1.6",
+   "version": "0.1.7",
    "description": "Static lint for Claude Code plugins and skills, with experimental LLM scoring for skills"
   },
   {
@@ -675,7 +675,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.2.5",
+    "version": "1.2.6",
     "description": "WCAG accessibility auditing, compliance validation, UI testing for screen readers, keyboard navigation, and inclusive design",
     "author": {
      "name": "Seth Hobson",
@@ -781,7 +781,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.0.4",
+    "version": "1.0.5",
     "description": "Orchestrate multi-agent teams for parallel code review, hypothesis-driven debugging, and coordinated feature development using Claude Code's Agent Teams",
     "author": {
      "name": "Seth Hobson",
@@ -1240,7 +1240,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.3.4",
+    "version": "1.3.7",
     "description": "Backend API design, GraphQL architecture, workflow orchestration with Temporal, and test-driven backend development",
     "author": {
      "name": "Seth Hobson",
@@ -1722,7 +1722,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.2.4",
+    "version": "1.2.5",
     "description": "CI/CD pipeline configuration, GitHub Actions/GitLab CI workflow setup, and automated deployment pipeline orchestration",
     "author": {
      "name": "Seth Hobson",
@@ -2551,7 +2551,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.3.3",
+    "version": "1.3.4",
     "description": "ETL pipeline construction, data warehouse design, batch processing workflows, and data-driven feature development",
     "author": {
      "name": "Seth Hobson",
@@ -4345,7 +4345,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.2.4",
+    "version": "1.2.5",
     "description": "JavaScript and TypeScript development with ES6+, Node.js, React, and modern web frameworks",
     "author": {
      "name": "Seth Hobson",
@@ -5436,7 +5436,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.1.6",
+    "version": "0.1.7",
     "description": "Static lint for Claude Code plugins and skills, with experimental LLM scoring for skills"
    }
   },
@@ -7480,7 +7480,7 @@
       "name": "backend-development",
       "source": "./plugins/backend-development",
       "description": "Backend API design, GraphQL architecture, workflow orchestration with Temporal, and test-driven backend development",
-      "version": "1.3.4",
+      "version": "1.3.7",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -7661,7 +7661,7 @@
      {
       "name": "data-engineering",
       "description": "ETL pipeline construction, data warehouse design, batch processing workflows, and data-driven feature development",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -7778,7 +7778,7 @@
      {
       "name": "cicd-automation",
       "description": "CI/CD pipeline configuration, GitHub Actions/GitLab CI workflow setup, and automated deployment pipeline orchestration",
-      "version": "1.2.4",
+      "version": "1.2.5",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -8234,7 +8234,7 @@
       "name": "accessibility-compliance",
       "source": "./plugins/accessibility-compliance",
       "description": "WCAG accessibility auditing, compliance validation, UI testing for screen readers, keyboard navigation, and inclusive design",
-      "version": "1.2.5",
+      "version": "1.2.6",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -8260,7 +8260,7 @@
       "name": "javascript-typescript",
       "source": "./plugins/javascript-typescript",
       "description": "JavaScript and TypeScript development with ES6+, Node.js, React, and modern web frameworks",
-      "version": "1.2.4",
+      "version": "1.2.5",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -8441,7 +8441,7 @@
      {
       "name": "agent-teams",
       "description": "Orchestrate multi-agent teams for parallel code review, hypothesis-driven debugging, and coordinated feature development using Claude Code's Agent Teams",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -8480,7 +8480,7 @@
       "name": "plugin-eval",
       "source": "./plugins/plugin-eval",
       "description": "Static lint for Claude Code plugins and skills, with experimental LLM scoring for skills",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "author": {
        "name": "Seth Hobson"
       },
@@ -8715,15 +8715,15 @@
   }
  ],
  "stats": {
-  "files": 1245,
-  "bytes": 8517143,
+  "files": 1248,
+  "bytes": 8573007,
   "by_kind": {
    "code": 2,
    "config": 284,
    "js": 2,
    "markdown": 802,
    "other": 23,
-   "python": 122,
+   "python": 125,
    "shell": 10
   },
   "vendored_files": 0,
@@ -9569,12 +9569,12 @@
   "2 marketplace plugin(s) live in other repositories and were not scanned here: pensyve (https://github.com/major7apps/pensyve.git); deja-vu (https://github.com/vshulcz/deja-vu.git)"
  ],
  "metadata": {
-  "stars": 43506,
-  "forks": 4602,
-  "open_issues": 8,
+  "stars": 44022,
+  "forks": 4652,
+  "open_issues": 17,
   "contributors": "100+",
   "created_at": "2025-07-24T23:28:14Z",
-  "pushed_at": "2026-12-12T15:42:04Z",
+  "pushed_at": "2026-12-21T20:42:08Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",
