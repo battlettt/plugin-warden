@@ -6,17 +6,17 @@
   "url": "https://github.com/wshobson/agents",
   "ref": null,
   "subdir": null,
-  "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-14T22:59:41+00:00",
+ "generated_at": "2026-12-23T12:30:44+00:00",
  "plugins": [
   {
    "name": "accessibility-compliance",
    "path": "plugins/accessibility-compliance",
    "source": "manifest",
-   "version": "1.2.5",
+   "version": "1.2.6",
    "description": "WCAG accessibility auditing, compliance validation, UI testing for screen readers, keyboard navigation, and inclusive design"
   },
   {
@@ -79,7 +79,7 @@
    "name": "backend-development",
    "path": "plugins/backend-development",
    "source": "manifest",
-   "version": "1.3.4",
+   "version": "1.3.8",
    "description": "Backend API design, GraphQL architecture, workflow orchestration with Temporal, and test-driven backend development"
   },
   {
@@ -104,13 +104,6 @@
    "description": "Smart contract development with Solidity, DeFi protocol implementation, NFT platforms, and Web3 application architecture"
   },
   {
-   "name": "brand-landingpage",
-   "path": "plugins/brand-landingpage",
-   "source": "manifest",
-   "version": "1.0.1",
-   "description": "Guides developers from brand discovery through iterative design to deployment-ready HTML via Stitch."
-  },
-  {
    "name": "business-analytics",
    "path": "plugins/business-analytics",
    "source": "manifest",
@@ -128,7 +121,7 @@
    "name": "cicd-automation",
    "path": "plugins/cicd-automation",
    "source": "manifest",
-   "version": "1.2.4",
+   "version": "1.2.5",
    "description": "CI/CD pipeline configuration, GitHub Actions/GitLab CI workflow setup, and automated deployment pipeline orchestration"
   },
   {
@@ -198,7 +191,7 @@
    "name": "data-engineering",
    "path": "plugins/data-engineering",
    "source": "manifest",
-   "version": "1.3.3",
+   "version": "1.3.4",
    "description": "ETL pipeline construction, data warehouse design, batch processing workflows, and data-driven feature development"
   },
   {
@@ -422,7 +415,7 @@
    "name": "llm-application-dev",
    "path": "plugins/llm-application-dev",
    "source": "manifest",
-   "version": "2.0.9",
+   "version": "2.0.11",
    "description": "LLM application development with LangGraph, RAG systems, vector search, and AI agent architectures for Claude 4.6 and GPT-5.4"
   },
   {
@@ -485,7 +478,7 @@
    "name": "plugin-eval",
    "path": "plugins/plugin-eval",
    "source": "manifest",
-   "version": "0.1.6",
+   "version": "0.1.8",
    "description": "Static lint for Claude Code plugins and skills, with experimental LLM scoring for skills"
   },
   {
@@ -499,7 +492,7 @@
    "name": "protect-mcp",
    "path": "plugins/protect-mcp",
    "source": "manifest",
-   "version": "0.2.1",
+   "version": "0.2.3",
    "description": "Cedar policy enforcement + Ed25519 signed receipts for every Claude Code tool call. First cryptographic governance plugin \u2014 receipts independently verifiable offline."
   },
   {
@@ -527,7 +520,7 @@
    "name": "review-agent-governance",
    "path": "plugins/review-agent-governance",
    "source": "manifest",
-   "version": "0.2.1",
+   "version": "0.3.2",
    "description": "Require a human approval signal before an AI agent can post PR reviews, comments, merges, or writes to CI config. Cedar-gated, receipt-signed, designed for the Hermes-style failure mode where a review bot posts without oversight."
   },
   {
@@ -541,7 +534,7 @@
    "name": "security-scanning",
    "path": "plugins/security-scanning",
    "source": "manifest",
-   "version": "1.3.3",
+   "version": "1.3.4",
    "description": "SAST analysis, dependency vulnerability scanning, OWASP Top 10 compliance, container security scanning, and automated security hardening"
   },
   {
@@ -583,7 +576,7 @@
    "name": "signed-audit-trails",
    "path": "plugins/signed-audit-trails",
    "source": "manifest",
-   "version": "0.2.0",
+   "version": "0.2.1",
    "description": "Teaching skill: signed audit trails for Claude Code tool calls. Cookbook-style walkthrough of Cedar-gated tool calls with Ed25519 receipts, offline verification, and CI/CD integration. Pairs with the protect-mcp plugin."
   },
   {
@@ -632,7 +625,7 @@
    "name": "team-collaboration",
    "path": "plugins/team-collaboration",
    "source": "manifest",
-   "version": "1.2.2",
+   "version": "1.2.3",
    "description": "Team workflows, issue management, standup automation, and developer experience optimization"
   },
   {
@@ -660,11 +653,11 @@
  "component_counts": {
   "agent": 199,
   "command": 103,
-  "hook": 4,
-  "manifest": 92,
+  "hook": 5,
+  "manifest": 91,
   "marketplace": 1,
   "package": 3,
-  "skill": 186
+  "skill": 185
  },
  "components": [
   {
@@ -675,7 +668,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.2.5",
+    "version": "1.2.6",
     "description": "WCAG accessibility auditing, compliance validation, UI testing for screen readers, keyboard navigation, and inclusive design",
     "author": {
      "name": "Seth Hobson",
@@ -1240,7 +1233,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.3.4",
+    "version": "1.3.8",
     "description": "Backend API design, GraphQL architecture, workflow orchestration with Temporal, and test-driven backend development",
     "author": {
      "name": "Seth Hobson",
@@ -1570,33 +1563,6 @@
   },
   {
    "kind": "manifest",
-   "name": "brand-landingpage",
-   "path": "plugins/brand-landingpage/.claude-plugin/plugin.json",
-   "plugin": "brand-landingpage",
-   "trigger": "",
-   "details": {
-    "source": "manifest",
-    "version": "1.0.1",
-    "description": "Guides developers from brand discovery through iterative design to deployment-ready HTML via Stitch.",
-    "author": {
-     "name": "Travis D. Elliott",
-     "url": "https://github.com/travis-d-elliott"
-    },
-    "license": "MIT"
-   }
-  },
-  {
-   "kind": "skill",
-   "name": "brand-landingpage",
-   "path": "plugins/brand-landingpage/skills/brand-landingpage/SKILL.md",
-   "plugin": "brand-landingpage",
-   "trigger": "",
-   "details": {
-    "description": "> Brand-first landing page designer \u2014 runs a brand-identity interview (colors, typography, shape language), then generates and iterates on a polished landing page via Stitch with deployment-ready HTML"
-   }
-  },
-  {
-   "kind": "manifest",
    "name": "business-analytics",
    "path": "plugins/business-analytics/.claude-plugin/plugin.json",
    "plugin": "business-analytics",
@@ -1722,7 +1688,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.2.4",
+    "version": "1.2.5",
     "description": "CI/CD pipeline configuration, GitHub Actions/GitLab CI workflow setup, and automated deployment pipeline orchestration",
     "author": {
      "name": "Seth Hobson",
@@ -2551,7 +2517,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.3.3",
+    "version": "1.3.4",
     "description": "ETL pipeline construction, data warehouse design, batch processing workflows, and data-driven feature development",
     "author": {
      "name": "Seth Hobson",
@@ -4580,7 +4546,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "2.0.9",
+    "version": "2.0.11",
     "description": "LLM application development with LangGraph, RAG systems, vector search, and AI agent architectures for Claude 4.6 and GPT-5.4",
     "author": {
      "name": "Seth Hobson",
@@ -5436,7 +5402,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.1.6",
+    "version": "0.1.8",
     "description": "Static lint for Claude Code plugins and skills, with experimental LLM scoring for skills"
    }
   },
@@ -5589,7 +5555,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.2.1",
+    "version": "0.2.3",
     "description": "Cedar policy enforcement + Ed25519 signed receipts for every Claude Code tool call. First cryptographic governance plugin \u2014 receipts independently verifiable offline.",
     "author": {
      "name": "Tom Farley",
@@ -6051,7 +6017,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.2.1",
+    "version": "0.3.2",
     "description": "Require a human approval signal before an AI agent can post PR reviews, comments, merges, or writes to CI config. Cedar-gated, receipt-signed, designed for the Hermes-style failure mode where a review bot posts without oversight.",
     "author": {
      "name": "Tom Farley",
@@ -6085,13 +6051,25 @@
    }
   },
   {
+   "kind": "hook",
+   "name": "UserPromptExpansion[0.0]",
+   "path": "plugins/review-agent-governance/hooks/hooks.json",
+   "plugin": "review-agent-governance",
+   "trigger": "UserPromptExpansion",
+   "details": {
+    "matcher": ".*",
+    "type": "command",
+    "command": "\"${CLAUDE_PLUGIN_ROOT}\"/hooks/approve.sh"
+   }
+  },
+  {
    "kind": "command",
    "name": "approve-review",
    "path": "plugins/review-agent-governance/commands/approve-review.md",
    "plugin": "review-agent-governance",
    "trigger": "",
    "details": {
-    "description": "\"Open a review-action approval window by creating the ./.review-approved flag file. Takes an optional reason string that is recorded in the flag file and an unsigned approval log.\""
+    "description": "\"Open or close a review-action approval window. The plugin's UserPromptExpansion hook writes the approval outside the project when the user types this command. Takes an optional reason, or close.\""
    }
   },
   {
@@ -6171,7 +6149,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.3.3",
+    "version": "1.3.4",
     "description": "SAST analysis, dependency vulnerability scanning, OWASP Top 10 compliance, container security scanning, and automated security hardening",
     "author": {
      "name": "Seth Hobson",
@@ -6634,7 +6612,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "Teaching skill: signed audit trails for Claude Code tool calls. Cookbook-style walkthrough of Cedar-gated tool calls with Ed25519 receipts, offline verification, and CI/CD integration. Pairs with the protect-mcp plugin.",
     "author": {
      "name": "Tom Farley",
@@ -7065,7 +7043,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.2.2",
+    "version": "1.2.3",
     "description": "Team workflows, issue management, standup automation, and developer experience optimization",
     "author": {
      "name": "Seth Hobson",
@@ -7480,7 +7458,7 @@
       "name": "backend-development",
       "source": "./plugins/backend-development",
       "description": "Backend API design, GraphQL architecture, workflow orchestration with Temporal, and test-driven backend development",
-      "version": "1.3.4",
+      "version": "1.3.8",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -7584,7 +7562,7 @@
       "name": "team-collaboration",
       "source": "./plugins/team-collaboration",
       "description": "Team workflows, issue management, standup automation, and developer experience optimization",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -7596,7 +7574,7 @@
      {
       "name": "llm-application-dev",
       "description": "LLM application development with LangGraph, RAG systems, vector search, and AI agent architectures for Claude 4.6 and GPT-5.4",
-      "version": "2.0.9",
+      "version": "2.0.11",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -7661,7 +7639,7 @@
      {
       "name": "data-engineering",
       "description": "ETL pipeline construction, data warehouse design, batch processing workflows, and data-driven feature development",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -7778,7 +7756,7 @@
      {
       "name": "cicd-automation",
       "description": "CI/CD pipeline configuration, GitHub Actions/GitLab CI workflow setup, and automated deployment pipeline orchestration",
-      "version": "1.2.4",
+      "version": "1.2.5",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -7895,7 +7873,7 @@
      {
       "name": "security-scanning",
       "description": "SAST analysis, dependency vulnerability scanning, OWASP Top 10 compliance, container security scanning, and automated security hardening",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -8234,7 +8212,7 @@
       "name": "accessibility-compliance",
       "source": "./plugins/accessibility-compliance",
       "description": "WCAG accessibility auditing, compliance validation, UI testing for screen readers, keyboard navigation, and inclusive design",
-      "version": "1.2.5",
+      "version": "1.2.6",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -8465,22 +8443,10 @@
       "category": "languages"
      },
      {
-      "name": "brand-landingpage",
-      "source": "./plugins/brand-landingpage",
-      "description": "Guides developers from brand discovery through iterative design to deployment-ready HTML via Stitch.",
-      "version": "1.0.1",
-      "author": {
-       "name": "Travis D. Elliott",
-       "url": "https://github.com/travis-d-elliott"
-      },
-      "license": "MIT",
-      "category": "creative"
-     },
-     {
       "name": "plugin-eval",
       "source": "./plugins/plugin-eval",
       "description": "Static lint for Claude Code plugins and skills, with experimental LLM scoring for skills",
-      "version": "0.1.6",
+      "version": "0.1.8",
       "author": {
        "name": "Seth Hobson"
       },
@@ -8547,7 +8513,7 @@
       "name": "protect-mcp",
       "source": "./plugins/protect-mcp",
       "description": "Cedar policy enforcement + Ed25519 signed receipts for every Claude Code tool call. First cryptographic governance plugin \u2014 decisions are policy-gated before they run and every decision produces a tamper-evident receipt verifiable offline.",
-      "version": "0.2.1",
+      "version": "0.2.3",
       "author": {
        "name": "Tom Farley",
        "email": "tommy@scopeblind.com",
@@ -8570,7 +8536,7 @@
       "name": "signed-audit-trails",
       "source": "./plugins/signed-audit-trails",
       "description": "Teaching skill: cookbook-style walkthrough for signed audit trails on every Claude Code tool call. Cedar policy, Ed25519 receipts, offline verification, CI/CD integration, SLSA composition. Pairs with the protect-mcp runtime plugin.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "author": {
        "name": "Tom Farley",
        "email": "tommy@scopeblind.com",
@@ -8594,7 +8560,7 @@
       "name": "review-agent-governance",
       "source": "./plugins/review-agent-governance",
       "description": "Require a human approval signal before an AI agent can post PR reviews, comments, merges, or writes to CI configuration. Joins protect-mcp and signed-audit-trails in the governance category; composes with protect-mcp for runtime enforcement.",
-      "version": "0.2.1",
+      "version": "0.3.2",
       "author": {
        "name": "Tom Farley",
        "email": "tommy@scopeblind.com",
@@ -8715,20 +8681,20 @@
   }
  ],
  "stats": {
-  "files": 1245,
-  "bytes": 8517862,
+  "files": 1246,
+  "bytes": 8592925,
   "by_kind": {
    "code": 2,
-   "config": 284,
-   "js": 2,
-   "markdown": 802,
+   "config": 281,
+   "js": 4,
+   "markdown": 797,
    "other": 23,
-   "python": 122,
-   "shell": 10
+   "python": 127,
+   "shell": 12
   },
   "vendored_files": 0,
-  "plugins": 92,
-  "components": 588
+  "plugins": 91,
+  "components": 587
  },
  "findings": [
   {
@@ -9238,7 +9204,7 @@
    "category": "prompt-injection",
    "path": "",
    "line": null,
-   "snippet": "fp:96ef953b9f63a53d",
+   "snippet": "fp:052f0eb236723c3f",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -9258,7 +9224,7 @@
    "category": "prompt-injection",
    "path": "",
    "line": null,
-   "snippet": "fp:052f0eb236723c3f",
+   "snippet": "fp:ca834c08de8be6aa",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -9278,7 +9244,7 @@
    "category": "prompt-injection",
    "path": "",
    "line": null,
-   "snippet": "fp:ca834c08de8be6aa",
+   "snippet": "fp:3da126b16947f878",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -9298,26 +9264,6 @@
    "category": "prompt-injection",
    "path": "",
    "line": null,
-   "snippet": "fp:3da126b16947f878",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "medium",
-   "id": "F-029",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "low"
-  },
-  {
-   "rule_id": "PROMPT-PRIORITY",
-   "title": "Withheld",
-   "severity": "low",
-   "category": "prompt-injection",
-   "path": "",
-   "line": null,
    "snippet": "fp:8b5cb3454f14fa4a",
    "message": "",
    "fix": "",
@@ -9325,7 +9271,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-030",
+   "id": "F-029",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -9345,7 +9291,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-031",
+   "id": "F-030",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -9365,7 +9311,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-032",
+   "id": "F-031",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -9385,7 +9331,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-033",
+   "id": "F-032",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -9405,27 +9351,27 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-034",
+   "id": "F-033",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
    "effective_severity": "info"
   },
   {
-   "rule_id": "PROMPT-PRIORITY",
+   "rule_id": "RCE-UNPINNED-RUNNER",
    "title": "Withheld",
    "severity": "info",
-   "category": "prompt-injection",
+   "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:f698aa754ed652fb",
+   "snippet": "fp:207d55d8472f29ee",
    "message": "",
    "fix": "",
    "precautions": [],
    "context": [],
    "source": "static",
-   "confidence": "medium",
-   "id": "F-035",
+   "confidence": "high",
+   "id": "F-034",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -9439,6 +9385,26 @@
    "path": "",
    "line": null,
    "snippet": "fp:8d4198589c85659b",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-035",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "RCE-UNPINNED-RUNNER",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "supply-chain",
+   "path": "",
+   "line": null,
+   "snippet": "fp:c838d9ac6a4ccbab",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -9521,6 +9487,13 @@
     "type": "command hook",
     "plugin": "review-agent-governance",
     "file": "plugins/review-agent-governance/hooks/hooks.json"
+   },
+   {
+    "when": "UserPromptExpansion (.*)",
+    "what": "\"${CLAUDE_PLUGIN_ROOT}\"/hooks/approve.sh",
+    "type": "command hook",
+    "plugin": "review-agent-governance",
+    "file": "plugins/review-agent-governance/hooks/hooks.json"
    }
   ],
   "processes": [],
@@ -9532,6 +9505,12 @@
   "sensitive_paths": {
    "cookies": [
     "plugins/backend-development/skills/api-design-principles/assets/rest-api-template.py"
+   ],
+   ".npmrc": [
+    "plugins/protect-mcp/hooks/evaluate.sh",
+    "plugins/protect-mcp/hooks/sign.sh",
+    "plugins/review-agent-governance/hooks/evaluate.sh",
+    "plugins/review-agent-governance/hooks/sign.sh"
    ]
   },
   "env_vars": {
@@ -9558,9 +9537,9 @@
   "privilege": 0,
   "obfuscation": 0,
   "surveillance": 0,
-  "prompt-injection": 8,
+  "prompt-injection": 6,
   "permissions": 14,
-  "supply-chain": 4,
+  "supply-chain": 6,
   "integrity": 0,
   "impersonation": 0,
   "vulnerable-dependency": 0
@@ -9569,12 +9548,12 @@
   "2 marketplace plugin(s) live in other repositories and were not scanned here: pensyve (https://github.com/major7apps/pensyve.git); deja-vu (https://github.com/vshulcz/deja-vu.git)"
  ],
  "metadata": {
-  "stars": 43581,
-  "forks": 4615,
-  "open_issues": 9,
+  "stars": 44053,
+  "forks": 4656,
+  "open_issues": 14,
   "contributors": "100+",
   "created_at": "2025-07-24T23:28:14Z",
-  "pushed_at": "2026-12-14T17:34:46Z",
+  "pushed_at": "2026-12-22T22:28:21Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",
@@ -9593,8 +9572,8 @@
    "critical": 0,
    "high": 0,
    "medium": 15,
-   "low": 17,
-   "info": 6
+   "low": 16,
+   "info": 7
   },
   "active": 38,
   "dismissed": 0,

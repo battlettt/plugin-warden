@@ -6,14 +6,14 @@
   "url": "https://github.com/tavily-ai/tavily-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "70d4d47f9b96539ca143c940bd3562578923d56f",
+  "commit": "96c25be5ff34aaaa80eab1fdb3e16128b818389c",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-11-15T02:07:24+00:00",
+ "generated_at": "2026-12-23T12:46:31+00:00",
  "plugins": [
   {
-   "name": "tavily-ai__tavily-mcp@70d4d47f9b96",
+   "name": "tavily-ai__tavily-mcp@96c25be5ff34",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -27,9 +27,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "tavily-ai__tavily-mcp@70d4d47f9b96",
+   "name": "tavily-ai__tavily-mcp@96c25be5ff34",
    "path": ".",
-   "plugin": "tavily-ai__tavily-mcp@70d4d47f9b96",
+   "plugin": "tavily-ai__tavily-mcp@96c25be5ff34",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -69,12 +69,12 @@
   }
  ],
  "stats": {
-  "files": 15,
-  "bytes": 4715789,
+  "files": 17,
+  "bytes": 4719869,
   "by_kind": {
    "binary": 4,
    "config": 4,
-   "js": 3,
+   "js": 5,
    "markdown": 1,
    "other": 3
   },
@@ -139,6 +139,7 @@
   "destructive": 0,
   "privilege": 0,
   "obfuscation": 0,
+  "surveillance": 0,
   "prompt-injection": 0,
   "permissions": 0,
   "supply-chain": 1,
@@ -148,12 +149,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 2488,
-  "forks": 309,
+  "stars": 2545,
+  "forks": 313,
   "open_issues": 64,
-  "contributors": "18",
+  "contributors": "19",
   "created_at": "2025-01-27T16:56:37Z",
-  "pushed_at": "2026-11-13T21:36:24Z",
+  "pushed_at": "2026-12-22T18:22:23Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",
@@ -163,7 +164,7 @@
  },
  "scanners": {},
  "agent": null,
- "tool_version": "0.2.0",
+ "tool_version": "0.3.0",
  "verdict": {
   "level": "low",
   "label": "Low risk",

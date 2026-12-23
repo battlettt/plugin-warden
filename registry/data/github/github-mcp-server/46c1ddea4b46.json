@@ -6,14 +6,14 @@
   "url": "https://github.com/github/github-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "df181e566bda578db905b26aeac2d43dd87a5061",
+  "commit": "46c1ddea4b467d2f0c2e49a35b2c69c20db0c35f",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-21T13:26:46+00:00",
+ "generated_at": "2026-12-23T12:40:51+00:00",
  "plugins": [
   {
-   "name": "github__github-mcp-server@df181e566bda",
+   "name": "github__github-mcp-server@46c1ddea4b46",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "github__github-mcp-server@df181e566bda",
+   "name": "github__github-mcp-server@46c1ddea4b46",
    "path": ".",
-   "plugin": "github__github-mcp-server@df181e566bda",
+   "plugin": "github__github-mcp-server@46c1ddea4b46",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -258,13 +258,13 @@
   }
  ],
  "stats": {
-  "files": 769,
-  "bytes": 7896604,
+  "files": 778,
+  "bytes": 8046409,
   "by_kind": {
    "binary": 64,
-   "code": 352,
+   "code": 359,
    "config": 29,
-   "js": 15,
+   "js": 17,
    "markdown": 72,
    "other": 224,
    "shell": 13
@@ -535,12 +535,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 35448,
-  "forks": 5596,
-  "open_issues": 543,
+  "stars": 35498,
+  "forks": 5615,
+  "open_issues": 548,
   "contributors": "100+",
   "created_at": "2025-03-04T16:42:04Z",
-  "pushed_at": "2026-12-21T13:10:41Z",
+  "pushed_at": "2026-12-23T12:36:11Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

@@ -6,11 +6,11 @@
   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
   "ref": null,
   "subdir": null,
-  "commit": "52f80ca2a9afda6bd8496ef2dfc51185c6f89034",
+  "commit": "8b5fb8cac306bca82d2842e99231f3ff561955ef",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-21T13:26:29+00:00",
+ "generated_at": "2026-12-23T12:40:34+00:00",
  "plugins": [
   {
    "name": "ui-ux-pro-max",
@@ -349,15 +349,15 @@
   }
  ],
  "stats": {
-  "files": 807,
-  "bytes": 23841238,
+  "files": 813,
+  "bytes": 23881828,
   "by_kind": {
    "binary": 62,
    "config": 126,
    "js": 82,
    "markdown": 157,
    "other": 196,
-   "python": 180,
+   "python": 186,
    "shell": 4
   },
   "vendored_files": 0,
@@ -935,8 +935,16 @@
     "cli/src/utils/github.ts",
     "scripts/refresh-google-fonts.py"
    ],
+   "inference-api.worldrouter.ai": [
+    ".claude/skills/design/scripts/logo/generate.py",
+    "cli/assets/skills/design/scripts/logo/generate.py"
+   ],
    "www.googleapis.com": [
     "scripts/refresh-google-fonts.py"
+   ],
+   "www.worldrouter.ai": [
+    ".claude/skills/design/scripts/logo/generate.py",
+    "cli/assets/skills/design/scripts/logo/generate.py"
    ]
   },
   "sensitive_paths": {},
@@ -979,6 +987,10 @@
     ".claude/skills/design/scripts/logo/generate.py",
     "cli/assets/skills/design/scripts/logo/generate.py"
    ],
+   "WORLDROUTER_API_KEY": [
+    ".claude/skills/design/scripts/logo/generate.py",
+    "cli/assets/skills/design/scripts/logo/generate.py"
+   ],
    "UI_PRO_MAX_GITHUB_TOKEN": [
     "cli/src/utils/github.ts"
    ],
@@ -1017,12 +1029,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 166308,
-  "forks": 17427,
-  "open_issues": 100,
+  "stars": 167967,
+  "forks": 17561,
+  "open_issues": 107,
   "contributors": "100+",
   "created_at": "2025-11-30T11:36:31Z",
-  "pushed_at": "2026-12-21T13:05:35Z",
+  "pushed_at": "2026-12-23T07:04:50Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

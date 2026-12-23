@@ -6,11 +6,11 @@
   "url": "https://github.com/everyinc/compound-engineering-plugin",
   "ref": null,
   "subdir": null,
-  "commit": "0f34f50bb6353d0f880ab84d94e88ef4691e6536",
+  "commit": "6b0f65da2ca0b3ac99fc6667757710e6cc80c7ac",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-21T13:18:58+00:00",
+ "generated_at": "2026-12-23T12:30:58+00:00",
  "plugins": [
   {
    "name": "compound-engineering",
@@ -1663,7 +1663,7 @@
  ],
  "stats": {
   "files": 2338,
-  "bytes": 21842248,
+  "bytes": 21887379,
   "by_kind": {
    "binary": 3,
    "code": 6,
@@ -3925,6 +3925,10 @@
     "skills/ce-pov/scripts/cross-model-pov.sh",
     "skills/ce-setup/scripts/check-health",
     "skills/ce-work/scripts/cross-model-work.sh"
+   ],
+   "cookies": [
+    "skills/ce-brainstorm/scripts/light-webserver.js",
+    "skills/ce-prototype/scripts/light-webserver.js"
    ]
   },
   "env_vars": {
@@ -4028,12 +4032,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 26535,
-  "forks": 2038,
-  "open_issues": 101,
+  "stars": 26542,
+  "forks": 2033,
+  "open_issues": 110,
   "contributors": "100+",
   "created_at": "2025-10-09T19:43:46Z",
-  "pushed_at": "2026-12-21T09:24:38Z",
+  "pushed_at": "2026-12-23T11:53:51Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",

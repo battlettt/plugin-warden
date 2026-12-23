@@ -6,14 +6,14 @@
   "url": "https://github.com/heroku/heroku-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "16014ec2e1866c112e3fd7c3728e350ca2a6dfb7",
+  "commit": "f088187467c84cab1e43ccfc24c6d340ab99dac8",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-14T23:11:28+00:00",
+ "generated_at": "2026-12-23T12:47:02+00:00",
  "plugins": [
   {
-   "name": "heroku__heroku-mcp-server@16014ec2e186",
+   "name": "heroku__heroku-mcp-server@f088187467c8",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "heroku__heroku-mcp-server@16014ec2e186",
+   "name": "heroku__heroku-mcp-server@f088187467c8",
    "path": ".",
-   "plugin": "heroku__heroku-mcp-server@16014ec2e186",
+   "plugin": "heroku__heroku-mcp-server@f088187467c8",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -40,7 +40,7 @@
    "kind": "bin",
    "name": "heroku-mcp-server.mjs",
    "path": "bin/heroku-mcp-server.mjs",
-   "plugin": "heroku__heroku-mcp-server@16014ec2e186",
+   "plugin": "heroku__heroku-mcp-server@f088187467c8",
    "trigger": "",
    "details": {
     "executable": true,
@@ -73,7 +73,7 @@
     },
     "dependencies": {
      "@heroku-cli/schema": "^2.0.1",
-     "@heroku/js-blanket": "^1.5.0",
+     "@heroku/js-blanket": "^1.7.0",
      "@modelcontextprotocol/sdk": "^1.26.0",
      "cheerio": "^1.2.0",
      "jsonschema": "^1.5.0",
@@ -113,7 +113,7 @@
  ],
  "stats": {
   "files": 101,
-  "bytes": 987721,
+  "bytes": 994018,
   "by_kind": {
    "binary": 1,
    "config": 22,
@@ -301,10 +301,10 @@
  "metadata": {
   "stars": 83,
   "forks": 31,
-  "open_issues": 7,
+  "open_issues": 9,
   "contributors": "16",
   "created_at": "2025-03-26T14:15:28Z",
-  "pushed_at": "2026-12-14T22:42:14Z",
+  "pushed_at": "2026-12-23T05:49:47Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

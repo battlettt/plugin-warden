@@ -6,14 +6,14 @@
   "url": "https://github.com/awslabs/mcp",
   "ref": null,
   "subdir": null,
-  "commit": "f953cf538a2eb06395401180a128130253da57c7",
+  "commit": "732e1def916c7e871847ec3462daa6c1ae0b248c",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-19T10:59:41+00:00",
+ "generated_at": "2026-12-23T12:41:57+00:00",
  "plugins": [
   {
-   "name": "awslabs__mcp@f953cf538a2e",
+   "name": "awslabs__mcp@732e1def916c",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "awslabs__mcp@f953cf538a2e",
+   "name": "awslabs__mcp@732e1def916c",
    "path": ".",
-   "plugin": "awslabs__mcp@f953cf538a2e",
+   "plugin": "awslabs__mcp@732e1def916c",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -789,7 +789,7 @@
  ],
  "stats": {
   "files": 3952,
-  "bytes": 77540863,
+  "bytes": 77543699,
   "by_kind": {
    "binary": 13,
    "config": 219,
@@ -4052,12 +4052,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 10040,
-  "forks": 1960,
-  "open_issues": 358,
+  "stars": 10062,
+  "forks": 1977,
+  "open_issues": 374,
   "contributors": "100+",
   "created_at": "2025-03-21T00:39:00Z",
-  "pushed_at": "2026-12-18T21:02:18Z",
+  "pushed_at": "2026-12-22T19:53:54Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

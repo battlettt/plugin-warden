@@ -6,11 +6,11 @@
   "url": "https://github.com/chromedevtools/chrome-devtools-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "db3c3b2d1782632410a174621f7a3b146d3ce263",
+  "commit": "e02190dcd9e1bf202afc73afde1e0fb7b2f6935c",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-21T13:27:16+00:00",
+ "generated_at": "2026-12-23T12:41:23+00:00",
  "plugins": [
   {
    "name": "chrome-devtools-mcp",
@@ -217,12 +217,12 @@
   }
  ],
  "stats": {
-  "files": 452,
-  "bytes": 11231224,
+  "files": 454,
+  "bytes": 11285822,
   "by_kind": {
    "binary": 2,
    "config": 32,
-   "js": 318,
+   "js": 320,
    "markdown": 33,
    "other": 67
   },
@@ -592,6 +592,26 @@
    "effective_severity": "info"
   },
   {
+   "rule_id": "SECRET-GENERIC",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "secrets",
+   "path": "",
+   "line": null,
+   "snippet": "fp:4d070a8490205f24",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-019",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
    "rule_id": "RCE-UNPINNED-RUNNER",
    "title": "Withheld",
    "severity": "info",
@@ -605,7 +625,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-019",
+   "id": "F-020",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -674,7 +694,7 @@
   "exfiltration": 1,
   "network": 4,
   "credentials": 2,
-  "secrets": 2,
+  "secrets": 3,
   "persistence": 5,
   "config-tampering": 0,
   "destructive": 0,
@@ -690,12 +710,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 64032,
-  "forks": 4627,
+  "stars": 64140,
+  "forks": 4577,
   "open_issues": 0,
   "contributors": "100+",
   "created_at": "2025-09-11T10:39:55Z",
-  "pushed_at": "2026-12-21T12:59:10Z",
+  "pushed_at": "2026-12-23T11:10:25Z",
   "license": "BSD-3-Clause",
   "archived": false,
   "owner_type": "Organization",
@@ -715,9 +735,9 @@
    "high": 2,
    "medium": 3,
    "low": 4,
-   "info": 10
+   "info": 11
   },
-  "active": 19,
+  "active": 20,
   "dismissed": 0,
   "injection_guard": true,
   "reasons": []

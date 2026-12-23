@@ -6,14 +6,14 @@
   "url": "https://github.com/mongodb-js/mongodb-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "560c40651001ce422c88f95b05c6d6d02a87d50d",
+  "commit": "f63f185749941b8fa363f69f761ee512345f210a",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-18T11:38:00+00:00",
+ "generated_at": "2026-12-23T12:45:58+00:00",
  "plugins": [
   {
-   "name": "mongodb-js__mongodb-mcp-server@560c40651001",
+   "name": "mongodb-js__mongodb-mcp-server@f63f18574994",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "mongodb-js__mongodb-mcp-server@560c40651001",
+   "name": "mongodb-js__mongodb-mcp-server@f63f18574994",
    "path": ".",
-   "plugin": "mongodb-js__mongodb-mcp-server@560c40651001",
+   "plugin": "mongodb-js__mongodb-mcp-server@f63f18574994",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -40,7 +40,7 @@
    "kind": "skill",
    "name": "mongodb-mcp-v3-migration",
    "path": "skills/mongodb-mcp-v3-migration/SKILL.md",
-   "plugin": "mongodb-js__mongodb-mcp-server@560c40651001",
+   "plugin": "mongodb-js__mongodb-mcp-server@f63f18574994",
    "trigger": "",
    "details": {
     "description": "> Migrates external consumer code from the mongodb-mcp-server v1/v2 single-package API to the v3 scoped-package structure. In v3, mongodb-mcp-server is a binary-only package (npx / MCPB); library embe"
@@ -1004,7 +1004,7 @@
  ],
  "stats": {
   "files": 854,
-  "bytes": 9648188,
+  "bytes": 9660407,
   "by_kind": {
    "binary": 1,
    "config": 135,
@@ -2249,12 +2249,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 1173,
-  "forks": 302,
-  "open_issues": 27,
+  "stars": 1176,
+  "forks": 300,
+  "open_issues": 43,
   "contributors": "59",
   "created_at": "2025-04-04T14:10:44Z",
-  "pushed_at": "2026-12-18T10:51:49Z",
+  "pushed_at": "2026-12-23T09:51:03Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",
