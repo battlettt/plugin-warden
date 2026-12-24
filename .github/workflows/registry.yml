@@ -14,6 +14,8 @@ on:
       - "src/plugin_warden/site.py"
       - "src/plugin_warden/rules.py"
       - "src/plugin_warden/registry.py"
+      - "src/plugin_warden/xray.py"
+      - "src/plugin_warden/assets/**"
 
 permissions:
   contents: write

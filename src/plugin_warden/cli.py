@@ -19,7 +19,7 @@ from rich.markup import escape
 from rich.panel import Panel
 from rich.table import Table
 
-from . import __version__, cli_org, hardening, hook, mcp_server, render, rules
+from . import __version__, cli_org, hardening, hook, mcp_server, render, rules, xray
 from .acquire import TargetError
 from .policy import PolicyError
 from .report import Report
@@ -65,6 +65,9 @@ def write_outputs(report: Report, out_dir: Path, formats: list[str]) -> dict[str
     if "html" in formats:
         written["html"] = out_dir / "report.html"
         written["html"].write_text(render.to_html(report))
+    if "xray" in formats:
+        written["xray"] = out_dir / "xray.html"
+        written["xray"].write_text(xray.to_standalone_html(report), encoding="utf-8")
     return written
 
 
@@ -108,7 +111,7 @@ def print_summary(report: Report, limit: int = 12) -> None:
 
 def _formats(value: str) -> list[str]:
     out = [p.strip() for p in value.split(",") if p.strip()]
-    bad = [p for p in out if p not in {"json", "md", "html"}]
+    bad = [p for p in out if p not in {"json", "md", "html", "xray"}]
     if bad:
         raise argparse.ArgumentTypeError(f"unknown format(s): {', '.join(bad)}")
     return out
@@ -232,6 +235,42 @@ def cmd_render(args: argparse.Namespace) -> int:
     out = Path(args.out) if args.out else Path(args.report if Path(args.report).is_dir() else Path(args.report).parent)
     for kind, path in write_outputs(report, out, args.format).items():
         console.print(f"[dim]{kind}:[/] {path}")
+    return 0
+
+
+def cmd_xray(args: argparse.Namespace) -> int:
+    """Write a self-contained offline 3D X-Ray Bay HTML file from a report.json, folder, or repo."""
+    target = args.target
+    p = Path(target)
+    report: Report
+    default_out: Path
+    if p.is_file() and p.suffix.lower() == ".json":
+        report = _load(target)
+        default_out = p.parent / "xray.html"
+    elif p.is_dir() and (p / "report.json").is_file():
+        report = _load(str(p / "report.json"))
+        default_out = p / "xray.html"
+    else:
+        err.print(f"[bold]Plugin Warden {__version__}[/] scanning {target} for X-Ray Bay")
+        try:
+            report = static_scan(target, metadata=not args.no_metadata, external=_external(args), marketplace=args.marketplace)
+        except TargetError as exc:
+            err.print(f"[red]Can't scan that target:[/] {exc}")
+            return 2
+        except RuntimeError as exc:
+            err.print(f"[red]Fetch failed:[/] {exc}")
+            return 2
+        default_out = Path("warden-reports") / _slug(f"{report.target['display']}-{(report.target.get('commit') or 'local')[:12]}") / "xray.html"
+
+    out_path = Path(args.out) if args.out else default_out
+    if out_path.is_dir():
+        out_path = out_path / "xray.html"
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(xray.to_standalone_html(report), encoding="utf-8")
+    v = report.verdict
+    console.print(f"[green]X-Ray Bay written:[/] {out_path} ({report.target['display']} · {v['label']} {v['score']}/100 · {len(report.surface.auto_runs)} auto-runs)")
+    if args.open:
+        webbrowser.open(out_path.resolve().as_uri())
     return 0
 
 
@@ -407,11 +446,21 @@ def build_parser() -> argparse.ArgumentParser:
     harden.add_argument("report")
     harden.set_defaults(func=cmd_harden)
 
-    rend = sub.add_parser("render", help="re-render markdown and HTML from a report.json")
+    rend = sub.add_parser("render", help="re-render markdown, HTML and X-Ray from a report.json")
     rend.add_argument("report")
     rend.add_argument("--out")
     rend.add_argument("--format", type=_formats, default=["md", "html"])
     rend.set_defaults(func=cmd_render)
+
+    xr = sub.add_parser("xray", help="write an offline 3D X-Ray Bay HTML file from a scan report or repository")
+    xr.add_argument("target", help="report.json, report folder, local plugin folder, or owner/repo[@ref]")
+    xr.add_argument("--out", help="output HTML file path (default xray.html beside the report)")
+    xr.add_argument("--no-external", action="store_true", help="skip gitleaks, osv-scanner and semgrep when scanning")
+    xr.add_argument("--scanners", help="comma list of external scanners to run")
+    xr.add_argument("--no-metadata", action="store_true", help="skip GitHub repository signals when scanning")
+    xr.add_argument("--marketplace", help="marketplace name for settings snippets")
+    xr.add_argument("--open", action="store_true", help="open the X-Ray HTML file when done")
+    xr.set_defaults(func=cmd_xray)
 
     rl = sub.add_parser("rules", help="list every check")
     rl.set_defaults(func=cmd_rules)

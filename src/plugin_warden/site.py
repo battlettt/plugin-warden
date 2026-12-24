@@ -16,7 +16,7 @@ from datetime import UTC, date, datetime
 from pathlib import Path
 from typing import Any
 
-from . import __version__, registry, rules
+from . import __version__, registry, rules, xray
 from .registry import Disclosure, Entry
 from .verdict import STAMPS
 
@@ -440,7 +440,8 @@ try{var pq=new URLSearchParams(location.search).get('q');if(pq)q.value=pq}catch(
 
 
 # ----------------------------------------------------------------------- layout
-def _page(cfg: SiteConfig, *, title: str, description: str, body: str, depth: int, active: str = "", path: str = "", script: str = "") -> str:
+def _page(cfg: SiteConfig, *, title: str, description: str, body: str, depth: int, active: str = "", path: str = "",
+          script: str = "", extra_css: str = "", extra_tags: str = "", plate_html: str = "") -> str:
     root = "../" * depth or "./"
     links = [("registry/", "Registry", "registry"), ("docs/", "Docs", "docs")]
     if cfg.extra.get("has_services"):
@@ -454,16 +455,17 @@ def _page(cfg: SiteConfig, *, title: str, description: str, body: str, depth: in
         f"<link rel='canonical' href='{e(canonical)}'><meta property='og:title' content='{e(title)}'>"
         f"<meta property='og:description' content='{e(description)}'><meta property='og:type' content='website'><meta property='og:url' content='{e(canonical)}'>"
         "<meta name='color-scheme' content='light dark'><meta name='referrer' content='no-referrer'>"
-        f"<style>{CSS}</style></head><body><a class='skip' href='#main'>Skip to content</a>"
+        f"<style>{CSS}{extra_css}</style></head><body><a class='skip' href='#main'>Skip to content</a>"
         f"<header class='bay'><div class='wrap'><a class='brand' href='{root}'><i aria-hidden='true'>W</i>{e(cfg.name)}</a>{nav}"
         f"<a class='l' href='{e(cfg.repo_url)}'>GitHub</a><button class='tt' type='button' aria-label='Switch colour theme'>theme</button></div></header>"
         "<div class='hz' aria-hidden='true'></div>"
         f"<main id='main'>{body}</main>"
+        f"{plate_html}"
         f"<footer><div class='wrap'><div><p><b>{e(cfg.name)}</b> {e(__version__)}. MIT licensed.</p>"
         "<p>This site makes no third-party requests: no analytics, no web fonts, no trackers.</p></div>"
         f"<div><p><a href='{root}docs/#disclosure'>Disclosure policy</a> · <a href='{root}docs/#method'>How the registry works</a></p>"
         f"<p><a href='{root}api/v1/index.json'>JSON API</a> · <a href='{e(cfg.security_url)}'>Report a problem with a listing</a></p></div></div></footer>"
-        f"<script>{THEME_JS}{SITE_JS}{script}</script></body></html>"
+        f"{extra_tags}<script>{THEME_JS}{SITE_JS}{script}</script></body></html>"
     )
 
 
@@ -659,46 +661,28 @@ def _xray_card(sample: dict[str, Any]) -> str:
             + f"<a href='{e(_entry_href(sample))}'>Open the full docket</a></div></aside>")
 
 
-def _landing(cfg: SiteConfig, views: list[dict[str, Any]]) -> str:
+def _landing(cfg: SiteConfig, views: list[dict[str, Any]], *, data_dir: Path | None = None) -> str:
     t = _totals(views)
-    # The x-ray shows a real entry: the one with the most automatic entry points.
-    sample = max(views, key=lambda v: (len(v["auto_runs"]), v.get("stars") or 0), default=None)
-    xray = _xray_card(sample) if sample and sample["auto_runs"] else ""
+    bay_payload = xray.build_site_payload(views, data_dir=data_dir)
+    bay = xray.render_bay_section(bay_payload, standalone=False)
     top = sorted(views, key=lambda v: -(v.get("stars") or 0))[:8]
     idx = json.dumps(sorted(v["source"] for v in views)).replace("<", "\\u003c")
-    hero = (
-        "<section class='hero'><div class='wrap'><div><div class='kicker'>Supply-chain security for AI coding agents</div>"
-        "<h1>Know what a plugin will run before your team installs it.</h1>"
-        "<p class='lede'>Claude Code plugins and MCP servers run with your full user access, outside the permission system. "
-        "Plugin Warden reads the code first and shows what runs and when.</p>"
-        "<form class='check' id='chk' action='registry/' method='get' role='search'><label for='repo'>Check a repository</label>"
+    lookup_band = (
+        "<section class='band w' style='padding:44px 0'><div class='wrap'>"
+        "<div class='head'><div><h2>Check a repository or run the CLI locally.</h2>"
+        "<p class='lede' style='margin-top:8px'>Generate the same offline 3D X-Ray Bay for any plugin on your machine with <code>warden xray owner/repo</code>.</p></div>"
+        "<a class='btn' href='docs/#start'>CLI quick start</a></div>"
+        "<form class='check' id='chk' action='registry/' method='get' role='search'><label for='repo'>Look up a tracked repository docket</label>"
         "<div class='row'><input id='repo' name='q' type='text' placeholder='owner/repo' autocomplete='off' autocapitalize='none' spellcheck='false' aria-describedby='chkout'>"
         "<button class='btn p' type='submit'>Check</button></div><div class='out' id='chkout' aria-live='polite'></div></form>"
         f"<script type='application/json' id='idx'>{idx}</script>"
-        f"<p class='alt'>Or <a href='docs/#start'>install the CLI</a> and scan anything yourself.</p></div>{xray}</div></section>"
-    )
-    stats = (
-        "<section style='padding-bottom:72px'><div class='wrap'><div class='flaps'>"
-        "<div class='fh'><span>Registry totals</span><a href='registry/'>Full board</a></div><div class='fg'>"
-        f"<div class='fc'>{_flap(t['repos'], 0)}<span>public plugin and MCP server repos tracked</span></div>"
-        f"<div class='fc'>{_flap(t['auto_runs'], 3)}<span>components that run on their own, across {t['with_auto']} of them</span></div>"
-        f"<div class='fc'>{_flap(t['processes'], 6)}<span>background processes started at session start</span></div>"
-        f"<div class='fc'>{_flap(_checks(), 9)}<span>built-in checks on every scan</span></div></div></div></div></section>"
-    )
-    why = (
-        "<section class='band w'><div class='wrap'><h2>The install prompt does not show you this.</h2><ol class='hidden'>"
-        "<li><h3>Hooks run outside the sandbox</h3><p>A hook fires on session start or on every tool call. It is a shell command with your access. "
-        "Permission rules and the Bash sandbox govern Claude's own tools, not hooks.</p></li>"
-        "<li><h3>Servers start in the background</h3><p>MCP and LSP servers launch as processes when a session starts. Many are fetched fresh from a package registry "
-        "each time, with no version pin.</p></li>"
-        "<li><h3>Approved today, different tomorrow</h3><p>A plugin that was clean when you reviewed it updates itself. Nobody on the team re-reads it. "
-        "That is how a trusted dependency turns into an incident.</p></li></ol></div></section>"
+        "</div></section>"
     )
     steps = [
         ("scan", "Scan", "Read it before you run it",
          f"Maps every hook, server, monitor and PATH executable, traces each to the files it runs, and applies {_checks()} checks. "
-         "An optional read-only Claude agent confirms or dismisses each match with a cited reason.",
-         "warden scan owner/repo", "Real output from the project README: the demo plugin, reviewed with Opus 5.5", _WALK_SCAN),
+         "An optional read-only Claude agent confirms or dismisses each match with a cited reason. Run warden xray to export this 3D viewer offline.",
+         "warden scan owner/repo && warden xray owner/repo", "Real output from the project README: the demo plugin, reviewed with Opus 5.5", _WALK_SCAN),
         ("gate", "Gate", "Enforce a policy in CI",
          "One TOML file says which plugins are approved, at which commit, by whom. A pull request that enables anything else fails, "
          "with the reason on the line that enabled it.",
@@ -715,23 +699,23 @@ def _landing(cfg: SiteConfig, views: list[dict[str, Any]]) -> str:
     panels = "".join(
         f"<div class='panel' role='tabpanel' id='p-{k}' aria-labelledby='t-{k}'><div><h3>{title}</h3><p>{text}</p><pre><code>{e(cmd)}</code></pre></div>"
         f"<div><p class='cap'>{cap}</p><pre class='tape' tabindex='0'><code>{e(sample)}</code></pre></div></div>" for k, _label, title, text, cmd, cap, sample in steps)
-    jobs = (f"<section class='band'><div class='wrap'><h2>Four jobs, one tool.</h2><div class='tabs' role='tablist' aria-label='What Plugin Warden does'>{tabs}</div>{panels}</div></section>")
+    jobs = f"<section class='band'><div class='wrap'><h2>Four jobs, one tool.</h2><div class='tabs' role='tablist' aria-label='What Plugin Warden does'>{tabs}</div>{panels}</div></section>"
     reg = (
         "<section class='band w'><div class='wrap'><div class='head'>"
         f"<h2>{t['repos']} repositories, scanned in the open.</h2><a class='btn' href='registry/'>See all {t['repos']}</a></div>"
         "<p class='lede'>What each one runs on your machine, which processes it starts and which hosts its code names. "
-        f"{t['reviewed']} {'has' if t['reviewed'] == 1 else 'have'} a completed agent review and a verdict. The rest show facts only, with no verdict, until they are reviewed.</p>"
+        f"{t['reviewed']} {'has' if t['reviewed'] == 1 else 'have'} a completed agent review at HEAD. The rest show facts only, with no verdict, until reviewed.</p>"
         "<div class='board' style='margin-top:26px'><div class='bh'><span>Arrivals</span><span>Most-starred 8</span></div>"
         f"<div class='tw'><table class='stack'>{REG_HEAD}<tbody>{_reg_rows(top, '')}</tbody></table></div></div></div></section>"
     )
     more = "<a class='btn' href='services/'>Other services</a>" if cfg.extra.get("has_services") else "<a class='btn' href='docs/#teams'>Set it up in ten minutes</a>"
     teams = (
         "<section class='band'><div class='wrap'><h2>Free to run yourself. Paid when you want it reviewed for you.</h2>"
-        "<p class='lede' style='margin-top:14px'>The CLI, the policy gate, the nightly watch and the evidence packs are open source and run in your own CI. "
+        "<p class='lede' style='margin-top:14px'>The CLI, the 3D X-Ray exporter, the policy gate, the nightly watch and the evidence packs are open source and run in your own CI. "
         "The paid plans are a pilot. They add an agent review plus a human second read on every plugin your team approves.</p>"
         f"<div class='cta'><a class='btn p' href='pricing/'>See plans</a>{more}</div></div></section>"
     )
-    return hero + stats + why + jobs + reg + teams
+    return bay + lookup_band + jobs + reg + teams
 
 
 def _registry_page(cfg: SiteConfig, views: list[dict[str, Any]]) -> str:
@@ -793,6 +777,7 @@ def _entry_page(cfg: SiteConfig, v: dict[str, Any]) -> str:
         f"<span>{'Agent-reviewed' if v['state'] == 'reviewed' else 'Static scan only'}</span></div>"
         f"<div class='dk-body'><div><h1>{e(src)}</h1>"
         + (f"<p class='lede'>{e(str(v['description'])[:240])}</p>" if v.get("description") else "")
+        + f"<p style='margin:14px 0 0'><a class='btn p' href='{root}?repo={e(src)}'>Inspect in 3D X-Ray Bay</a></p>"
         + f"</div><div class='dk-stamp'>{_stamp(v)}</div></div>"
         "<dl class='fields'>" + "".join(f"<div><dt>{k}</dt><dd>{val}</dd></div>" for k, val in fields) + "</dl></section>")
 
@@ -1148,7 +1133,7 @@ def _index_row(v: dict[str, Any], cfg: SiteConfig) -> dict[str, Any]:
 
 
 def build(entries: list[Entry], disclosures: dict[str, Disclosure], out: Path, cfg: SiteConfig | None = None, today: date | None = None,
-          services: dict[str, Any] | None = None) -> dict[str, Any]:
+          services: dict[str, Any] | None = None, data_dir: Path | None = None) -> dict[str, Any]:
     cfg = cfg or SiteConfig()
     cfg.extra["has_services"] = bool(services)
     today = today or datetime.now(UTC).date()
@@ -1162,13 +1147,30 @@ def build(entries: list[Entry], disclosures: dict[str, Disclosure], out: Path, c
     def write(rel: str, text: str) -> None:
         path = out / rel
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(text)
+        path.write_text(text, encoding="utf-8")
+
+    # Copy vendored client assets locally (zero CDN / third-party requests)
+    assets_out = out / "assets"
+    assets_out.mkdir(parents=True, exist_ok=True)
+    for asset_name in ("slowly.js", "three.module.min.js", "xray.js", "xray-boot.js"):
+        shutil.copyfile(xray.ASSETS_DIR / asset_name, assets_out / asset_name)
 
     t = _totals(views)
-    write("index.html", _page(cfg, title=f"{cfg.name}: know what a plugin runs before you install it",
-                              description=f"Supply-chain security for Claude Code plugins and MCP servers. {t['repos']} public repositories scanned in the open, "
-                                          "a policy gate for CI, update monitoring and audit evidence.",
-                              body=_landing(cfg, views), depth=0, path=""))
+    proof = f"{t['repos']} public repos, {_checks()} built-in checks"
+    plate = (
+        "<div class='xr-plate-wrap'>"
+        f"<slowly-plate project='Plugin Warden' mark='Exhibit A' proof='{e(proof)}' "
+        f"source='{e(cfg.repo_url)}' rev='2026-12-24'></slowly-plate>"
+        "</div>"
+    )
+    xray_tags = (
+        "<script defer src='assets/slowly.js'></script>"
+        "<script type='module' src='assets/xray-boot.js'></script>"
+    )
+    write("index.html", _page(cfg, title=f"{cfg.name}: X-Ray Bay for Claude Code plugins and MCP servers",
+                              description=f"Inspect Claude Code plugins and MCP servers in 3D dual-energy X-ray before installing. {t['repos']} public repositories scanned in the open.",
+                              body=_landing(cfg, views, data_dir=data_dir), depth=0, path="",
+                              extra_css="\n" + xray.asset_text("xray.css"), extra_tags=xray_tags, plate_html=plate))
     write("registry/index.html", _page(cfg, title=f"Registry: {t['repos']} plugin and MCP server repositories | {cfg.name}",
                                        description="What each public Claude Code plugin and MCP server repository runs on your machine, which processes it starts and which hosts it names.",
                                        body=_registry_page(cfg, views), depth=1, active="registry", path="registry/"))
