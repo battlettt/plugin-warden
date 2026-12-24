@@ -6,14 +6,14 @@
   "url": "https://github.com/mongodb-js/mongodb-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "28dccf50a8accf03b88e0947693c5231ce96e120",
+  "commit": "b30919cf83d83c085bef5e99be89222e759ffecf",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-19T11:02:20+00:00",
+ "generated_at": "2026-12-24T12:55:54+00:00",
  "plugins": [
   {
-   "name": "mongodb-js__mongodb-mcp-server@28dccf50a8ac",
+   "name": "mongodb-js__mongodb-mcp-server@b30919cf83d8",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "mongodb-js__mongodb-mcp-server@28dccf50a8ac",
+   "name": "mongodb-js__mongodb-mcp-server@b30919cf83d8",
    "path": ".",
-   "plugin": "mongodb-js__mongodb-mcp-server@28dccf50a8ac",
+   "plugin": "mongodb-js__mongodb-mcp-server@b30919cf83d8",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -40,7 +40,7 @@
    "kind": "skill",
    "name": "mongodb-mcp-v3-migration",
    "path": "skills/mongodb-mcp-v3-migration/SKILL.md",
-   "plugin": "mongodb-js__mongodb-mcp-server@28dccf50a8ac",
+   "plugin": "mongodb-js__mongodb-mcp-server@b30919cf83d8",
    "trigger": "",
    "details": {
     "description": "> Migrates external consumer code from the mongodb-mcp-server v1/v2 single-package API to the v3 scoped-package structure. In v3, mongodb-mcp-server is a binary-only package (npx / MCPB); library embe"
@@ -150,8 +150,8 @@
      "typescript": "^5.9.2",
      "vitest": "^5.1.2",
      "uuid": "^14.0.0",
-     "@modelcontextprotocol/client": "^2.4.0",
-     "@modelcontextprotocol/server": "^2.4.0",
+     "@modelcontextprotocol/client": "^2.6.0",
+     "@modelcontextprotocol/server": "^2.6.0",
      "mongodb": "^7.10.0",
      "@mongodb-js/mcp-integration-tests": "workspace:*",
      "@mongodb-js/mcp-tools-mongodb": "workspace:*",
@@ -246,9 +246,10 @@
      "@mongodb-js/mcp-atlas-api-client": "workspace:*",
      "@mongodb-js/mcp-core": "workspace:*",
      "@mongodb-js/mcp-tools-mongodb": "workspace:*",
-     "@modelcontextprotocol/client": "^2.4.0",
+     "@modelcontextprotocol/client": "^2.6.0",
      "@mongodb-js/mcp-atlas-telemetry": "workspace:*",
      "@mongodb-js/mcp-types": "workspace:*",
+     "@opentelemetry/api": "^1.9.1",
      "@types/node": "^25.6.0",
      "@vitest/browser": "^5.1.2",
      "@vitest/browser-playwright": "^5.1.2",
@@ -281,8 +282,8 @@
      "check": "tsc --noEmit --project tsconfig.json"
     },
     "dependencies": {
-     "@modelcontextprotocol/core": "^2.3.1",
-     "@modelcontextprotocol/server": "^2.4.0",
+     "@modelcontextprotocol/core": "^2.6.0",
+     "@modelcontextprotocol/server": "^2.6.0",
      "@mongodb-js/mcp-fetch": "workspace:*",
      "@mongodb-js/mcp-core": "workspace:*",
      "@mongodb-js/mcp-http-runners": "workspace:*",
@@ -326,9 +327,9 @@
     },
     "dependencies": {
      "@mcp-ui/server": "^6.1.0",
-     "@modelcontextprotocol/server": "^2.4.0",
+     "@modelcontextprotocol/server": "^2.6.0",
      "@mongodb-js/mcp-types": "workspace:*",
-     "@mongodb-js/mongodb-redact": "^1.4.19",
+     "@mongodb-js/mongodb-redact": "^1.4.27",
      "bson": "^7.2.0",
      "zod": "^4.4.2"
     },
@@ -354,7 +355,7 @@
     },
     "dependencies": {},
     "devDependencies": {
-     "@modelcontextprotocol/client": "^2.4.0",
+     "@modelcontextprotocol/client": "^2.6.0",
      "@mongodb-js/mcp-cli": "workspace:*",
      "@mongodb-js/harness-tester": "workspace:*",
      "@mongodb-js/mcp-test-utils": "workspace:*",
@@ -391,7 +392,7 @@
     "dependencies": {
      "@ai-sdk/mcp": "^2.0.54",
      "@ai-sdk/openai": "^4.0.71",
-     "@modelcontextprotocol/server": "^2.4.0",
+     "@modelcontextprotocol/server": "^2.6.0",
      "@mongodb-js/mcp-cli": "workspace:*",
      "@mongodb-js/mcp-core": "workspace:*",
      "ai": "^7.0.107",
@@ -474,8 +475,8 @@
      "check": "tsc --noEmit --project tsconfig.json"
     },
     "dependencies": {
-     "@modelcontextprotocol/node": "^2.1.1",
-     "@modelcontextprotocol/server": "^2.4.0",
+     "@modelcontextprotocol/node": "^2.1.3",
+     "@modelcontextprotocol/server": "^2.6.0",
      "@mongodb-js/mcp-core": "workspace:*",
      "express": "^5.3.0"
     },
@@ -528,8 +529,8 @@
      "@mongodb-js/mcp-cli": "workspace:*",
      "@mongodb-js/mcp-ui": "workspace:*",
      "@ai-sdk/mcp": "^2.0.54",
-     "@modelcontextprotocol/client": "^2.4.0",
-     "@modelcontextprotocol/server": "^2.4.0",
+     "@modelcontextprotocol/client": "^2.6.0",
+     "@modelcontextprotocol/server": "^2.6.0",
      "@mongosh/service-provider-node-driver": "^5.6.12",
      "mongodb": "^7.10.0",
      "@mongodb-js/mongodb-schema": "^12.8.16",
@@ -562,7 +563,7 @@
     },
     "devDependencies": {
      "@mongodb-js/mcp-types": "workspace:*",
-     "@modelcontextprotocol/core": "^2.3.1",
+     "@modelcontextprotocol/core": "^2.6.0",
      "@types/node": "^25.6.0",
      "typescript": "^5.9.2",
      "vitest": "^5.1.2"
@@ -612,10 +613,10 @@
      "build:update-package-version": "node scripts/updatePackageVersion.ts"
     },
     "dependencies": {
-     "@modelcontextprotocol/client": "^2.4.0",
-     "@modelcontextprotocol/server": "^2.4.0",
+     "@modelcontextprotocol/client": "^2.6.0",
+     "@modelcontextprotocol/server": "^2.6.0",
      "@mongodb-js/devtools-proxy-support": "^0.7.19",
-     "@mongodb-js/mongodb-redact": "^1.4.19",
+     "@mongodb-js/mongodb-redact": "^1.4.27",
      "mongodb-log-writer": "^2.5.13"
     },
     "devDependencies": {
@@ -644,7 +645,7 @@
      "build:cjs": "tsc --project tsconfig.cjs.json",
      "build": "concurrently \"pnpm run build:esm\" \"pnpm run build:cjs\" && pnpm run build:universal-package",
      "build:universal-package": "tsx scripts/createUniversalPackage.ts",
-     "inspect": "pnpm run build && pnpm dlx @modelcontextprotocol/inspector@2.14.0 -- node dist/esm/index.js",
+     "inspect": "pnpm run build && pnpm dlx @modelcontextprotocol/inspector@2.20.0 -- node dist/esm/index.js",
      "check:api-report": "concurrently \"api-extractor run --config api-extractor.json\" \"api-extractor run --config api-extractor/api-extractor-web.json\" \"api-extractor run --config api-extractor/api-extractor-tools.json\"",
      "check:api": "pnpm run check:api-report || (printf \"\\nPublic API check failed. If you intended to change the public API, run:\\n\\n  pnpm run update:api\\n\" && exit 1)",
      "update:api": "concurrently \"api-extractor run --local --config api-extractor.json\" \"api-extractor run --local --config api-extractor/api-extractor-web.json\" \"api-extractor run --local --config api-extractor/api-extractor-tools.json\"",
@@ -653,7 +654,7 @@
      "check": "tsc --noEmit --project tsconfig.json"
     },
     "dependencies": {
-     "@modelcontextprotocol/node": "^2.1.1",
+     "@modelcontextprotocol/node": "^2.1.3",
      "@mongodb-js/mcp-atlas-api-client": "workspace:*",
      "@mongodb-js/mcp-atlas-telemetry": "workspace:*",
      "@mongodb-js/mcp-cli": "workspace:*",
@@ -794,7 +795,7 @@
      "@mongodb-js/mongodb-runner": "^8.6.1",
      "mongodb": "^7.10.0",
      "testcontainers": "^12.2.0",
-     "mongodb-connection-string-url": "^7.0.2",
+     "mongodb-connection-string-url": "^7.0.3",
      "vitest": "^5.1.2"
     },
     "devDependencies": {
@@ -853,7 +854,7 @@
      "@mongodb-js/mcp-metrics": "workspace:*",
      "@mongodb-js/mcp-tools-mongodb": "workspace:*",
      "@mongodb-js/mcp-types": "workspace:*",
-     "mongodb-connection-string-url": "^7.0.2",
+     "mongodb-connection-string-url": "^7.0.3",
      "zod": "^4.4.2"
     },
     "devDependencies": {
@@ -864,7 +865,7 @@
      "@mongodb-js/mcp-test-utils": "workspace:*",
      "@mongodb-js/mcp-ui": "workspace:*",
      "@mongodb-js/mcp-cli": "workspace:*",
-     "@modelcontextprotocol/server": "^2.4.0"
+     "@modelcontextprotocol/server": "^2.6.0"
     },
     "bin": null
    }
@@ -921,7 +922,7 @@
      "bson": "^7.2.0",
      "@mongodb-js/hadron-document": "^8.12.3",
      "mongodb": "^7.10.0",
-     "mongodb-connection-string-url": "^7.0.2",
+     "mongodb-connection-string-url": "^7.0.3",
      "@mongodb-js/mongodb-schema": "^12.8.16",
      "node-machine-id": "1.1.12",
      "zod": "^4.4.2"
@@ -949,8 +950,8 @@
      "check": "tsc --noEmit --project tsconfig.json"
     },
     "dependencies": {
-     "@modelcontextprotocol/server": "^2.4.0",
-     "@mongodb-js/mongodb-redact": "^1.4.19"
+     "@modelcontextprotocol/server": "^2.6.0",
+     "@mongodb-js/mongodb-redact": "^1.4.27"
     },
     "devDependencies": {
      "@types/node": "^25.6.0",
@@ -1003,12 +1004,12 @@
   }
  ],
  "stats": {
-  "files": 854,
-  "bytes": 9660108,
+  "files": 855,
+  "bytes": 9679624,
   "by_kind": {
    "binary": 1,
    "config": 135,
-   "js": 669,
+   "js": 670,
    "markdown": 23,
    "other": 20,
    "shell": 6
@@ -2249,12 +2250,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 1173,
-  "forks": 302,
-  "open_issues": 32,
+  "stars": 1176,
+  "forks": 300,
+  "open_issues": 40,
   "contributors": "59",
   "created_at": "2025-04-04T14:10:44Z",
-  "pushed_at": "2026-12-18T23:46:21Z",
+  "pushed_at": "2026-12-24T11:55:57Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",

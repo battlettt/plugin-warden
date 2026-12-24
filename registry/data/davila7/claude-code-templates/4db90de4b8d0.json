@@ -6,14 +6,14 @@
   "url": "https://github.com/davila7/claude-code-templates",
   "ref": null,
   "subdir": null,
-  "commit": "ab51299514b05a9f85972951b98f197d4eecfbb8",
+  "commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-22T12:58:54+00:00",
+ "generated_at": "2026-12-24T12:46:59+00:00",
  "plugins": [
   {
-   "name": "davila7__claude-code-templates@ab51299514b0",
+   "name": "davila7__claude-code-templates@4db90de4b8d0",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -410,9 +410,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "davila7__claude-code-templates@ab51299514b0",
+   "name": "davila7__claude-code-templates@4db90de4b8d0",
    "path": ".",
-   "plugin": "davila7__claude-code-templates@ab51299514b0",
+   "plugin": "davila7__claude-code-templates@4db90de4b8d0",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -422,7 +422,7 @@
    "kind": "mcp_server",
    "name": "linear",
    "path": ".mcp.json",
-   "plugin": "davila7__claude-code-templates@ab51299514b0",
+   "plugin": "davila7__claude-code-templates@4db90de4b8d0",
    "trigger": "",
    "details": {
     "command": "npx",
@@ -437,7 +437,7 @@
    "kind": "mcp_server",
    "name": "neon",
    "path": ".mcp.json",
-   "plugin": "davila7__claude-code-templates@ab51299514b0",
+   "plugin": "davila7__claude-code-templates@4db90de4b8d0",
    "trigger": "",
    "details": {
     "type": "http",
@@ -12397,11 +12397,12 @@
     "ecosystem": "npm",
     "scripts": {
      "build": "echo 'Build complete'",
-     "test": "npm run check:version-sync && npm run test:version-sync && npm run test:external-skill && npm run test:plugin-install && npm run test:cli-install-fixes && npm run test:try",
+     "test": "npm run check:version-sync && npm run test:version-sync && npm run test:external-skill && npm run test:plugin-install && npm run test:cli-install-fixes && npm run test:try && npm run test:ade",
      "test:external-skill": "node --test cli-tool/tests/unit/external-skill.node-test.js",
      "test:plugin-install": "node --test cli-tool/tests/unit/plugin-install.node-test.js",
      "test:cli-install-fixes": "node --test cli-tool/tests/unit/cli-install-fixes.node-test.js",
      "test:try": "node --test cli-tool/tests/unit/managed-agents-try.node-test.js",
+     "test:ade": "node --test cli-tool/tests/unit/ade-install.node-test.js",
      "test:install-paths": "node --test cli-tool/tests/unit/skill-install.node-test.js",
      "check:version-sync": "node scripts/sync-package-versions.js --check",
      "test:version-sync": "node --test scripts/sync-package-versions.test.js",
@@ -13059,16 +13060,16 @@
   }
  ],
  "stats": {
-  "files": 10726,
-  "bytes": 172769181,
+  "files": 10777,
+  "bytes": 173270887,
   "by_kind": {
    "binary": 170,
-   "code": 19,
-   "config": 3061,
-   "js": 595,
-   "markdown": 4264,
-   "other": 1602,
-   "python": 923,
+   "code": 29,
+   "config": 3083,
+   "js": 598,
+   "markdown": 4275,
+   "other": 1604,
+   "python": 926,
    "shell": 92
   },
   "vendored_files": 0,
@@ -16663,7 +16664,7 @@
    "category": "impersonation",
    "path": "",
    "line": null,
-   "snippet": "fp:0ae3d418ed99f968",
+   "snippet": "fp:4d09d2bcda4f4d6f",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -20043,14 +20044,14 @@
     "when": "session start",
     "what": "npx -y mcp-remote https://mcp.linear.app/mcp",
     "type": "MCP server",
-    "plugin": "davila7__claude-code-templates@ab51299514b0",
+    "plugin": "davila7__claude-code-templates@4db90de4b8d0",
     "file": ".mcp.json"
    },
    {
     "when": "session start",
     "what": "https://mcp.neon.tech/mcp",
     "type": "MCP server",
-    "plugin": "davila7__claude-code-templates@ab51299514b0",
+    "plugin": "davila7__claude-code-templates@4db90de4b8d0",
     "file": ".mcp.json"
    }
   ],
@@ -20165,6 +20166,9 @@
     "cloudflare-workers/docs-monitor/index.js",
     "cloudflare-workers/pulse/index.js"
    ],
+   "api.todoist.com": [
+    "cli-tool/components/ade/rex/command-center/init.lua"
+   ],
    "api.typesafe.ai": [
     "cli-tool/components/mods/security/jev-auto-mode/hooks/judge.ts",
     "cli-tool/components/mods/security/jev-vercel-sandbox/hooks/judge.ts",
@@ -20172,6 +20176,9 @@
    ],
    "api.vercel.com": [
     "cli-tool/components/mods/security/jev-vercel-sandbox/hooks/vercel.ts"
+   ],
+   "app.todoist.com": [
+    "cli-tool/components/ade/rex/command-center/init.lua"
    ],
    "assignment-api.uspto.gov": [
     "cli-tool/components/skills/scientific/uspto-database/scripts/trademark_client.py"
@@ -20368,12 +20375,12 @@
     "scripts/generate_claude_jobs.py"
    ],
    "www.aitmpl.com": [
+    "cli-tool/components/ade/rex/aitmpl-catalog/init.lua",
     "cli-tool/components/mods/productivity/aitmpl/hooks/register.tsx",
     "cli-tool/components/mods/ui/gallery/hooks/register.tsx",
     "cli-tool/src/catalog-browser.js",
     "cli-tool/src/index.js",
-    "cli-tool/src/tracking-service.js",
-    "cloudflare-workers/crons/index.js"
+    "cli-tool/src/tracking-service.js"
    ],
    "www.anthropic.com": [
     "scripts/generate_claude_jobs.py"
@@ -20491,6 +20498,9 @@
     "cli-tool/components/sandbox/cloudflare/monitor.ts",
     "cli-tool/components/sandbox/docker/docker-launcher.js",
     "cli-tool/components/sandbox/docker/execute.js"
+   ],
+   "TODOIST_API_TOKEN": [
+    "cli-tool/components/ade/rex/command-center/init.lua"
    ],
    "FILE_PATH": [
     "cli-tool/components/hooks/automation/plan-mode-game/plan-detect.sh"
@@ -20691,12 +20701,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 35169,
-  "forks": 4451,
-  "open_issues": 882,
+  "stars": 35202,
+  "forks": 4457,
+  "open_issues": 916,
   "contributors": "100+",
   "created_at": "2025-07-04T01:26:26Z",
-  "pushed_at": "2026-12-22T03:50:59Z",
+  "pushed_at": "2026-12-24T06:45:19Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",

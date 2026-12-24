@@ -6,14 +6,14 @@
   "url": "https://github.com/stripe/agent-toolkit",
   "ref": null,
   "subdir": null,
-  "commit": "8d96446740143586ef7f4d88e65873669764ab8b",
+  "commit": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-19T11:01:04+00:00",
+ "generated_at": "2026-12-24T12:53:33+00:00",
  "plugins": [
   {
-   "name": "stripe__agent-toolkit@8d9644674014",
+   "name": "stripe__agent-toolkit@e6d591ccdc74",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -23,7 +23,7 @@
    "name": "stripe",
    "path": "providers/claude/plugin",
    "source": "manifest",
-   "version": "0.17.4",
+   "version": "0.17.7",
    "description": "Accept payments and manage your business with Stripe. Build and debug integrations with help from the Docs. Set up hosting, domains, and databases. Incorporate your company with Stripe Atlas."
   }
  ],
@@ -38,9 +38,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "stripe__agent-toolkit@8d9644674014",
+   "name": "stripe__agent-toolkit@e6d591ccdc74",
    "path": ".",
-   "plugin": "stripe__agent-toolkit@8d9644674014",
+   "plugin": "stripe__agent-toolkit@e6d591ccdc74",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -50,7 +50,7 @@
    "kind": "skill",
    "name": "connect-recommend",
    "path": "skills/connect-recommend/SKILL.md",
-   "plugin": "stripe__agent-toolkit@8d9644674014",
+   "plugin": "stripe__agent-toolkit@e6d591ccdc74",
    "trigger": "",
    "details": {
     "description": ">- Use this skill when the user asks about Stripe Connect configuration, charge patterns, Dashboard access, or how to get started with Connect, is building a marketplace, platform, multi-vendor store,"
@@ -60,7 +60,7 @@
    "kind": "skill",
    "name": "connect-required-verification-information",
    "path": "skills/connect-required-verification-information/SKILL.md",
-   "plugin": "stripe__agent-toolkit@8d9644674014",
+   "plugin": "stripe__agent-toolkit@e6d591ccdc74",
    "trigger": "",
    "details": {
     "description": ">- Use this skill when the user asks what information a Stripe Connect connected account must provide for verification, onboarding, KYC, or account requirements; when they need to compare requirements"
@@ -70,7 +70,7 @@
    "kind": "skill",
    "name": "metronome",
    "path": "skills/metronome/SKILL.md",
-   "plugin": "stripe__agent-toolkit@8d9644674014",
+   "plugin": "stripe__agent-toolkit@e6d591ccdc74",
    "trigger": "",
    "details": {
     "description": ">- Guides Metronome usage-based billing integration decisions \u2014 event ingestion (single and batch, idempotency, billable metrics), contract design (rate cards, overrides, dimensional pricing, products"
@@ -80,7 +80,7 @@
    "kind": "skill",
    "name": "stripe-apps",
    "path": "skills/stripe-apps/SKILL.md",
-   "plugin": "stripe__agent-toolkit@8d9644674014",
+   "plugin": "stripe__agent-toolkit@e6d591ccdc74",
    "trigger": "",
    "details": {
     "description": ">- Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides. Use for custom Stripe Dashboard UI, stripe-app.yaml, @stripe/ui-extension-sdk, @stripe/ext"
@@ -90,7 +90,7 @@
    "kind": "skill",
    "name": "stripe-best-practices",
    "path": "skills/stripe-best-practices/SKILL.md",
-   "plugin": "stripe__agent-toolkit@8d9644674014",
+   "plugin": "stripe__agent-toolkit@e6d591ccdc74",
    "trigger": "",
    "details": {
     "description": ">- Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API selection (Checkout Sessions versus PaymentIntents), C"
@@ -100,7 +100,7 @@
    "kind": "skill",
    "name": "stripe-bfcm-dashboard",
    "path": "skills/stripe-bfcm-dashboard/SKILL.md",
-   "plugin": "stripe__agent-toolkit@8d9644674014",
+   "plugin": "stripe__agent-toolkit@e6d591ccdc74",
    "trigger": "",
    "details": {
     "description": ">- Builds a Black Friday and Cyber Monday (BFCM) season dashboard of payments, customers, and recurring revenue from the connected Stripe MCP account, as a hosted dashboard or artifact where the agent"
@@ -110,7 +110,7 @@
    "kind": "skill",
    "name": "stripe-directory",
    "path": "skills/stripe-directory/SKILL.md",
-   "plugin": "stripe__agent-toolkit@8d9644674014",
+   "plugin": "stripe__agent-toolkit@e6d591ccdc74",
    "trigger": "",
    "details": {
     "description": ">- Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them \u2014 to pay, donate, subscribe, book, provision, or integra",
@@ -121,7 +121,7 @@
    "kind": "skill",
    "name": "stripe-docs",
    "path": "skills/stripe-docs/SKILL.md",
-   "plugin": "stripe__agent-toolkit@8d9644674014",
+   "plugin": "stripe__agent-toolkit@e6d591ccdc74",
    "trigger": "",
    "details": {
     "description": ">- Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over curl or WebFetch for any docs.stripe.com content. Use to fetch gated documentati",
@@ -132,7 +132,7 @@
    "kind": "skill",
    "name": "stripe-implementation-planner",
    "path": "skills/stripe-implementation-planner/SKILL.md",
-   "plugin": "stripe__agent-toolkit@8d9644674014",
+   "plugin": "stripe__agent-toolkit@e6d591ccdc74",
    "trigger": "",
    "details": {
     "description": ">- Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup. Use when the user needs personalized recommendations based on t",
@@ -143,7 +143,7 @@
    "kind": "skill",
    "name": "stripe-pay",
    "path": "skills/stripe-pay/SKILL.md",
-   "plugin": "stripe__agent-toolkit@8d9644674014",
+   "plugin": "stripe__agent-toolkit@e6d591ccdc74",
    "trigger": "",
    "details": {
     "description": ">- Helps users send funds to another Stripe business, transfer money to a Stripe Profile handle or network ID, or ask whether an agent can pay a Stripe business. Use Stripe Directory to find or verify",
@@ -154,11 +154,11 @@
    "kind": "skill",
    "name": "stripe-projects",
    "path": "skills/stripe-projects/SKILL.md",
-   "plugin": "stripe__agent-toolkit@8d9644674014",
+   "plugin": "stripe__agent-toolkit@e6d591ccdc74",
    "trigger": "",
    "details": {
     "description": "> Use when the user wants to provision infrastructure or third-party services through Stripe MCP or the Stripe CLI. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"",
-    "allowed-tools": "- Bash(stripe projects *) - Bash(stripe --version) - Bash(which stripe) - Skill - Read - WebFetch - mcp__stripe__stripe_api_read - mcp__stripe__stripe_api_write - mcp__stripe__stripe_api_details - mcp__stripe__stripe_search - mcp__stripe__search_stripe_documentation"
+    "allowed-tools": "- Bash(stripe projects *) - Bash(stripe --version) - Bash(which stripe) - Skill - Read - WebFetch - mcp__stripe__stripe_api_read - mcp__stripe__stripe_api_details - mcp__stripe__stripe_search - mcp__stripe__search_stripe_documentation"
    }
   },
   {
@@ -169,7 +169,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.17.4",
+    "version": "0.17.7",
     "description": "Accept payments and manage your business with Stripe. Build and debug integrations with help from the Docs. Set up hosting, domains, and databases. Incorporate your company with Stripe Atlas.",
     "author": {
      "name": "Stripe",
@@ -445,7 +445,7 @@
    "trigger": "",
    "details": {
     "description": "> Use when the user wants to provision infrastructure or third-party services through Stripe MCP or the Stripe CLI. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"",
-    "allowed-tools": "- Bash(stripe projects *) - Bash(stripe --version) - Bash(which stripe) - Skill - Read - WebFetch - mcp__stripe__stripe_api_read - mcp__stripe__stripe_api_write - mcp__stripe__stripe_api_details - mcp__stripe__stripe_search - mcp__stripe__search_stripe_documentation"
+    "allowed-tools": "- Bash(stripe projects *) - Bash(stripe --version) - Bash(which stripe) - Skill - Read - WebFetch - mcp__stripe__stripe_api_read - mcp__stripe__stripe_api_details - mcp__stripe__stripe_search - mcp__stripe__search_stripe_documentation"
    }
   },
   {
@@ -560,7 +560,7 @@
    "trigger": "",
    "details": {
     "description": "> Use when the user wants to provision infrastructure or third-party services through Stripe MCP or the Stripe CLI. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"",
-    "allowed-tools": "- Bash(stripe projects *) - Bash(stripe --version) - Bash(which stripe) - Skill - Read - WebFetch - mcp__stripe__stripe_api_read - mcp__stripe__stripe_api_write - mcp__stripe__stripe_api_details - mcp__stripe__stripe_search - mcp__stripe__search_stripe_documentation"
+    "allowed-tools": "- Bash(stripe projects *) - Bash(stripe --version) - Bash(which stripe) - Skill - Read - WebFetch - mcp__stripe__stripe_api_read - mcp__stripe__stripe_api_details - mcp__stripe__stripe_search - mcp__stripe__search_stripe_documentation"
    }
   },
   {
@@ -675,7 +675,7 @@
    "trigger": "",
    "details": {
     "description": "> Use when the user wants to provision infrastructure or third-party services through Stripe MCP or the Stripe CLI. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"",
-    "allowed-tools": "- Bash(stripe projects *) - Bash(stripe --version) - Bash(which stripe) - Skill - Read - WebFetch - mcp__stripe__stripe_api_read - mcp__stripe__stripe_api_write - mcp__stripe__stripe_api_details - mcp__stripe__stripe_search - mcp__stripe__search_stripe_documentation"
+    "allowed-tools": "- Bash(stripe projects *) - Bash(stripe --version) - Bash(which stripe) - Skill - Read - WebFetch - mcp__stripe__stripe_api_read - mcp__stripe__stripe_api_details - mcp__stripe__stripe_search - mcp__stripe__search_stripe_documentation"
    }
   },
   {
@@ -790,7 +790,7 @@
    "trigger": "",
    "details": {
     "description": "> Use when the user wants to provision infrastructure or third-party services through Stripe MCP or the Stripe CLI. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"",
-    "allowed-tools": "- Bash(stripe projects *) - Bash(stripe --version) - Bash(which stripe) - Skill - Read - WebFetch - mcp__stripe__stripe_api_read - mcp__stripe__stripe_api_write - mcp__stripe__stripe_api_details - mcp__stripe__stripe_search - mcp__stripe__search_stripe_documentation"
+    "allowed-tools": "- Bash(stripe projects *) - Bash(stripe --version) - Bash(which stripe) - Skill - Read - WebFetch - mcp__stripe__stripe_api_read - mcp__stripe__stripe_api_details - mcp__stripe__stripe_search - mcp__stripe__search_stripe_documentation"
    }
   },
   {
@@ -905,7 +905,7 @@
    "trigger": "",
    "details": {
     "description": "> Use when the user wants to provision infrastructure or third-party services through Stripe MCP or the Stripe CLI. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"",
-    "allowed-tools": "- Bash(stripe projects *) - Bash(stripe --version) - Bash(which stripe) - Skill - Read - WebFetch - mcp__stripe__stripe_api_read - mcp__stripe__stripe_api_write - mcp__stripe__stripe_api_details - mcp__stripe__stripe_search - mcp__stripe__search_stripe_documentation"
+    "allowed-tools": "- Bash(stripe projects *) - Bash(stripe --version) - Bash(which stripe) - Skill - Read - WebFetch - mcp__stripe__stripe_api_read - mcp__stripe__stripe_api_details - mcp__stripe__stripe_search - mcp__stripe__search_stripe_documentation"
    }
   },
   {
@@ -1020,7 +1020,7 @@
    "trigger": "",
    "details": {
     "description": "> Use when the user wants to provision infrastructure or third-party services through Stripe MCP or the Stripe CLI. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"",
-    "allowed-tools": "- Bash(stripe projects *) - Bash(stripe --version) - Bash(which stripe) - Skill - Read - WebFetch - mcp__stripe__stripe_api_read - mcp__stripe__stripe_api_write - mcp__stripe__stripe_api_details - mcp__stripe__stripe_search - mcp__stripe__search_stripe_documentation"
+    "allowed-tools": "- Bash(stripe projects *) - Bash(stripe --version) - Bash(which stripe) - Skill - Read - WebFetch - mcp__stripe__stripe_api_read - mcp__stripe__stripe_api_details - mcp__stripe__stripe_search - mcp__stripe__search_stripe_documentation"
    }
   },
   {
@@ -1035,7 +1035,7 @@
       "name": "stripe",
       "source": "./providers/claude/plugin/",
       "description": "Stripe",
-      "version": "0.17.4",
+      "version": "0.17.7",
       "author": {
        "name": "Stripe"
       }
@@ -1050,7 +1050,7 @@
  ],
  "stats": {
   "files": 370,
-  "bytes": 3633429,
+  "bytes": 3633305,
   "by_kind": {
    "binary": 3,
    "config": 29,
@@ -1824,12 +1824,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 2144,
-  "forks": 410,
-  "open_issues": 44,
+  "stars": 2162,
+  "forks": 412,
+  "open_issues": 45,
   "contributors": "42",
   "created_at": "2024-11-11T17:13:41Z",
-  "pushed_at": "2026-12-19T00:27:03Z",
+  "pushed_at": "2026-12-23T19:10:29Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",
