@@ -39,6 +39,8 @@ def test_case_from_report_maps_real_malicious_and_benign_scans(malicious_report:
     assert bad["verdict"]["score"] == 100
     assert bad["counts"]["auto_runs"] >= 2
     assert any(it["band"] == "hazard" and it["dangerous"] for it in bad["items"])
+    shapes = {it.get("shape") for it in bad["items"] if it["kind"] == "finding"}
+    assert {"key", "bundle", "funnel", "anchor", "megaphone", "padlock"} <= shapes
     assert any(it["kind"] == "hook" and it["band"] == "orange" for it in bad["items"])
     assert any(it["kind"] == "mcp" and it["band"] == "green" for it in bad["items"])
     assert any(it["kind"] == "host" and it["band"] == "blue" for it in bad["items"])

@@ -112,6 +112,33 @@ def _expected_call_for_verdict(level: str | None, *, has_surface: bool, matches_
     )
 
 
+def _shape_for_finding(category: str, rule_id: str) -> tuple[str, str]:
+    """Map a finding's rule family to a distinct physical X-ray silhouette and label."""
+    c = str(category or "").lower()
+    r = str(rule_id or "").upper()
+    if c in {"credentials", "secrets"} or r.startswith(("CRED-", "SECRET-", "ENV-DUMP", "CONFIG-PLAINTEXT")):
+        return ("key", "Key (credentials)")
+    if c == "remote-code" or r.startswith(("RCE-", "NET-REVERSE-SHELL")):
+        return ("bundle", "Payload bundle (remote code)")
+    if c == "exfiltration" or r.startswith("EXFIL-"):
+        return ("funnel", "Funnel (exfiltration)")
+    if c == "persistence" or r.startswith("PERSIST-"):
+        return ("anchor", "Anchor (persistence)")
+    if c == "prompt-injection" or r.startswith(("PROMPT-", "HOOK-CONTEXT-", "HIDDEN-UNICODE")):
+        return ("megaphone", "Megaphone (prompt steering)")
+    if c == "obfuscation" or r.startswith(("OBF-", "MINIFIED-", "COMPILED-", "ARCHIVE-")):
+        return ("puzzle", "Nested box (obfuscation)")
+    if c in {"permissions", "config-tampering"} or r.startswith(("HOOK-AUTO-APPROVE", "HOOK-REWRITES-", "TAMPER-", "BROAD-TOOL", "AGENT-PERMISSION")):
+        return ("padlock", "Open padlock (permission bypass)")
+    if c == "surveillance" or r.startswith("SPY-"):
+        return ("spool", "Tape spool (surveillance)")
+    if c in {"supply-chain", "vulnerable-dependency"} or r.startswith(("MCP-UNPINNED", "DEP-", "NPM-", "PY-CUSTOM", "MARKETPLACE-")):
+        return ("chain", "Broken chain (supply chain)")
+    if c == "impersonation" or r.startswith(("NAME-", "MARKETPLACE-IMPERSONATION")):
+        return ("badge", "False badge (impersonation)")
+    return ("barrel", "Hazard drum (system risk)")
+
+
 def _pack_items(
     *,
     auto_runs: list[dict[str, Any]],
@@ -157,8 +184,11 @@ def _pack_items(
             reach = "credentials"
         elif cat in {"persistence", "privilege", "destructive"}:
             reach = "system"
+        shape, shape_label = _shape_for_finding(cat, str(f.get("rule_id", "")))
         add({
             "kind": "finding",
+            "shape": shape,
+            "shape_label": shape_label,
             "band": "hazard" if sev in {"critical", "high"} else ("orange" if cat == "prompt-injection" else "blue"),
             "severity": sev,
             "phase": phase,
@@ -879,14 +909,15 @@ def render_bay_section(payload: dict[str, Any], *, standalone: bool = False) -> 
     shift_controls = (
         "<div class='xr-stamp-bar' id='xr-stamp-bar'>"
         "<div class='xr-stamp-prompt'>"
-        "<span class='xr-shift-step' id='xr-shift-step'>Case 1 of "
-        f"{len(payload.get('shift_ids') or [])}</span>"
-        "<strong id='xr-stamp-q'>Inspect the scan, then stamp this case:</strong>"
+        "<span class='xr-shift-step' id='xr-shift-step'>Shift 1 of "
+        f"{len(payload.get('shift_ids') or [])} · Score 0/0</span>"
+        "<strong id='xr-stamp-q'>Inspect the X-ray shapes, then stamp this case:</strong>"
         "</div>"
-        "<div class='xr-stamp-btns' role='group' aria-label='Officer screening call'>"
+        "<div class='xr-stamp-btns' id='xr-stamp-btns' role='group' aria-label='Officer screening call'>"
         "<button type='button' class='xr-stamp-btn s-pass' data-call='pass'>Pass<small>Cleared (1)</small></button>"
         "<button type='button' class='xr-stamp-btn s-hold' data-call='hold'>Hold<small>Review (2)</small></button>"
         "<button type='button' class='xr-stamp-btn s-open' data-call='open'>Open<small>Refuse (3)</small></button>"
+        "<button type='button' class='xr-next-inline' id='xr-next-inline' hidden>Next case &rarr;</button>"
         "</div>"
         "</div>"
         if not standalone
@@ -932,15 +963,18 @@ def render_bay_section(payload: dict[str, Any], *, standalone: bool = False) -> 
         f"<button type='button' class='xr-fbtn' data-filter='rev' aria-pressed='false' title='Reverse polarity lightbox mode'>REV</button>"
         f"</div>"
         f"</div>"
+        f"<div class='xr-stage-box'>"
         f"<div class='xr-canvas-host' id='xr-canvas-host' tabindex='0' role='application' "
         f"aria-label='Interactive 3D X-ray scan of {_e(first['source'])}. Drag or use arrow keys to rotate, plus and minus to zoom, click any component to inspect.'>"
         f"<noscript><div class='xr-fallback'><p>JavaScript is off. Text manifest for {_e(first['source'])}:</p><ul>{fallback_rows}</ul></div></noscript>"
         f"</div>"
+        f"<div class='xr-overlay' id='xr-overlay' hidden aria-live='polite'></div>"
+        f"</div>"
         f"<div class='xr-legend-strip' aria-label='X-ray material key'>"
         f"<span><i class='sw sw-orange' aria-hidden='true'></i>Hooks &amp; prompts</span>"
-        f"<span><i class='sw sw-green' aria-hidden='true'></i>MCP / LSP / processes</span>"
-        f"<span><i class='sw sw-blue' aria-hidden='true'></i>Network &amp; credentials</span>"
-        f"<span><i class='sw sw-hazard' aria-hidden='true'></i>High / critical finding</span>"
+        f"<span><i class='sw sw-green' aria-hidden='true'></i>MCP / LSP servers</span>"
+        f"<span><i class='sw sw-blue' aria-hidden='true'></i>Hosts &amp; credentials</span>"
+        f"<span><i class='sw sw-hazard' aria-hidden='true'></i>Dense anomaly (key, bundle, funnel, padlock)</span>"
         f"</div>"
         f"</div>"
         # Mechanical console strip: Slice, Explode, Camera Reset, Destructive action
@@ -959,8 +993,6 @@ def render_bay_section(payload: dict[str, Any], *, standalone: bool = False) -> 
         f"</div>"
         f"</div>"
         f"{shift_controls}"
-        # Incident / Verdict feedback bay
-        f"<div class='xr-feedback' id='xr-feedback' aria-live='polite'></div>"
         f"</div>"
         # Right: Integrated Console Readout (Selected Item Inspector + Packed Manifest)
         f"<aside class='xr-dossier' aria-label='Inspection console readout'>"
