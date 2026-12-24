@@ -6,8 +6,23 @@ Plugin Warden clones the repo safely, maps everything Claude Code would load fro
 
 ```
 warden scan obra/superpowers
+warden xray warden-reports/obra-superpowers-<commit>/
 warden chat warden-reports/obra-superpowers-<commit>/
 ```
+
+## The X-Ray Bay and `warden xray`
+
+The public registry site opens directly into **The X-Ray Bay**, an interactive 3D dual-energy baggage scanner built from real scan data (`registry/data/`, 63 public repositories) and Plugin Warden's own test fixtures. Every hook, MCP server, LSP server, monitor, skill, network host and finding is packed inside a translucent flight case by session phase (`Session start`, `Each prompt`, `Around tool calls`, `Stop / passive`) and material band (orange for hooks and prompts, green for background servers, blue for network and credential reach, crimson-white cores for high and critical findings). Visitors can orbit, cut through the case with a live cross-section slice plane, pull compartments apart, work a six-case screening shift (`Pass`, `Hold`, `Open`), load any tracked repository onto the belt, or trigger `Install unscreened` to see what runs outside Claude Code's sandbox.
+
+The same 3D viewer ships inside the CLI as a standalone offline exporter:
+
+```bash
+warden xray owner/repo --out xray.html
+warden xray warden-reports/<report-folder>/report.json --open
+warden scan ./my-plugin --no-agent --format json,html,xray
+```
+
+`warden xray` writes one self-contained HTML file with vendored Three.js (r170) and zero network requests, so any scan report can be inspected offline. Full architecture and limits: [docs/instrument.md](docs/instrument.md).
 
 For in-session protection inside Claude Code, install the drop-in `PreToolUse` hook or attach the zero-dependency stdio MCP server:
 
