@@ -6,18 +6,18 @@
   "url": "https://github.com/21st-dev/magic-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "4c9de1cef4d47d37a5a5a02880c93e4a8c3b0847",
+  "commit": "1d2f4f380841dc1fa5a1d4661665f0aa3be56117",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-08T17:08:27+00:00",
+ "generated_at": "2026-12-25T12:35:50+00:00",
  "plugins": [
   {
    "name": "21st",
    "path": ".",
    "source": "manifest",
-   "version": "1.1.0",
-   "description": "Find, build, explore and review UI with nine 21st.dev skills plus the 21st MCP server: component search, code retrieval, and hosted 21st AI when enabled."
+   "version": "1.2.1",
+   "description": "Give your agent taste. Find real UI components, themes and landing page sections with their code, pick from previews, check UI code against one set of design rules, and draw screens on canvases."
   }
  ],
  "component_counts": {
@@ -25,7 +25,7 @@
   "marketplace": 1,
   "mcp_server": 1,
   "package": 1,
-  "skill": 9
+  "skill": 4
  },
  "components": [
   {
@@ -36,8 +36,8 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.1.0",
-    "description": "Find, build, explore and review UI with nine 21st.dev skills plus the 21st MCP server: component search, code retrieval, and hosted 21st AI when enabled.",
+    "version": "1.2.1",
+    "description": "Give your agent taste. Find real UI components, themes and landing page sections with their code, pick from previews, check UI code against one set of design rules, and draw screens on canvases.",
     "author": {
      "name": "21st.dev",
      "email": "sergey@21st.dev",
@@ -60,22 +60,12 @@
   },
   {
    "kind": "skill",
-   "name": "21st-ai",
-   "path": "skills/21st-ai/SKILL.md",
+   "name": "21st",
+   "path": "skills/21st/SKILL.md",
    "plugin": "21st",
    "trigger": "",
    "details": {
-    "description": ">- Generate and iterate on UI with 21st AI from the terminal via the `21st` CLI (`@21st-dev/cli`): sketch a UI from a prompt, preview the variants in the browser, edit any variant in place with a natu"
-   }
-  },
-  {
-   "kind": "skill",
-   "name": "21st-cli-use",
-   "path": "skills/21st-cli-use/SKILL.md",
-   "plugin": "21st",
-   "trigger": "",
-   "details": {
-    "description": ">- Find one component, theme or template on 21st.dev and fetch its code or install it, through the 21st MCP tools (`search`, `get_component`, `get_theme`) or the `21st` CLI (`@21st-dev/cli`). Use when"
+    "description": ">- Use for anything with 21st: find real UI with its code, show options to pick from, draw screens and flows on a canvas the user can open and comment on, check UI code, keep a project's Taste, and se"
    }
   },
   {
@@ -96,46 +86,6 @@
    "trigger": "",
    "details": {
     "description": ">- Publish your own work to 21st.dev and manage it from the terminal with the `21st` CLI (`@21st-dev/cli`): publish a React component to a team library, publish a CSS theme or a template listing, edit"
-   }
-  },
-  {
-   "kind": "skill",
-   "name": "21st-ui-build",
-   "path": "skills/21st-ui-build/SKILL.md",
-   "plugin": "21st",
-   "trigger": "",
-   "details": {
-    "description": "Build or substantially change production UI using the current project's design context, existing components, and grounded 21st inspiration. Use when implementing a page, section, component, responsive"
-   }
-  },
-  {
-   "kind": "skill",
-   "name": "21st-ui-explore",
-   "path": "skills/21st-ui-explore/SKILL.md",
-   "plugin": "21st",
-   "trigger": "",
-   "details": {
-    "description": "Explore and compare multiple meaningfully different UI directions grounded in the current project's design system and 21st inspiration. Use when the user wants options, variants, concepts, a redesign "
-   }
-  },
-  {
-   "kind": "skill",
-   "name": "21st-ui-reference",
-   "path": "skills/21st-ui-reference/SKILL.md",
-   "plugin": "21st",
-   "trigger": "",
-   "details": {
-    "description": "Research how real interfaces solve a UI problem on 21st before designing or changing any screen, section or component, then build from what the references agree on and cite them. Use at the start of U"
-   }
-  },
-  {
-   "kind": "skill",
-   "name": "21st-ui-review",
-   "path": "skills/21st-ui-review/SKILL.md",
-   "plugin": "21st",
-   "trigger": "",
-   "details": {
-    "description": "Review existing UI against the project's design context, accessibility expectations, responsive behavior, interaction quality, and high-confidence production rules. Use for UI audits, design QA, front"
    }
   },
   {
@@ -183,7 +133,7 @@
      {
       "name": "21st",
       "source": "./",
-      "description": "Find, build, explore and review UI with nine 21st.dev skills plus the 21st MCP server: component search, code retrieval, and hosted 21st AI when enabled.",
+      "description": "Give your agent taste. Find real UI components, themes and landing page sections with their code, pick from previews, check UI code against one set of design rules, and draw screens on canvases.",
       "category": "design",
       "homepage": "https://21st.dev/mcp",
       "keywords": [
@@ -204,18 +154,18 @@
   }
  ],
  "stats": {
-  "files": 34,
-  "bytes": 119557,
+  "files": 28,
+  "bytes": 104161,
   "by_kind": {
    "binary": 1,
-   "config": 18,
+   "config": 17,
    "js": 1,
-   "markdown": 11,
+   "markdown": 6,
    "other": 3
   },
   "vendored_files": 0,
   "plugins": 1,
-  "components": 13
+  "components": 8
  },
  "findings": [
   {
@@ -300,16 +250,16 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 6910,
-  "forks": 586,
-  "open_issues": 10,
+  "stars": 7241,
+  "forks": 632,
+  "open_issues": 14,
   "contributors": "6",
   "created_at": "2025-02-19T13:17:50Z",
-  "pushed_at": "2026-12-07T23:15:16Z",
+  "pushed_at": "2026-12-25T02:39:26Z",
   "license": "ISC",
   "archived": false,
   "owner_type": "Organization",
-  "description": "It's like v0, but in your Cursor / Claude Code / Windsurf: search 10,000+ React/Tailwind components, generate new UI with AI, and publish your own \u2014 right from your editor. Magic MCP is now the 21st MCP; this package keeps old configs working. Setup: 21st.dev/mcp",
+  "description": "Give your agent taste. The 21st MCP server for your editor, formerly Magic MCP: find real UI with its code, show options, check the UI your agent wrote",
   "signals": [],
   "error": null
  },

@@ -6,14 +6,14 @@
   "url": "https://github.com/yamadashy/repomix",
   "ref": null,
   "subdir": null,
-  "commit": "4cf603cfabe245fe237efc188ff670ed17f26e6e",
+  "commit": "546f9c500fc824bb44191d576ee278e51895ab7a",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-20T11:09:15+00:00",
+ "generated_at": "2026-12-25T12:35:36+00:00",
  "plugins": [
   {
-   "name": "yamadashy__repomix@4cf603cfabe2",
+   "name": "yamadashy__repomix@546f9c500fc8",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -54,9 +54,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "yamadashy__repomix@4cf603cfabe2",
+   "name": "yamadashy__repomix@546f9c500fc8",
    "path": ".",
-   "plugin": "yamadashy__repomix@4cf603cfabe2",
+   "plugin": "yamadashy__repomix@546f9c500fc8",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -66,7 +66,7 @@
    "kind": "skill",
    "name": "repomix-explorer",
    "path": "skills/repomix-explorer/SKILL.md",
-   "plugin": "yamadashy__repomix@4cf603cfabe2",
+   "plugin": "yamadashy__repomix@546f9c500fc8",
    "trigger": "",
    "details": {
     "description": "| Analyze or explore a codebase (remote or local repository) by packing it with the Repomix CLI, then reading and searching the generated output. Use when the user wants a high-level understanding of "
@@ -76,7 +76,7 @@
    "kind": "bin",
    "name": "repomix.cjs",
    "path": "bin/repomix.cjs",
-   "plugin": "yamadashy__repomix@4cf603cfabe2",
+   "plugin": "yamadashy__repomix@546f9c500fc8",
    "trigger": "",
    "details": {
     "executable": true,
@@ -298,12 +298,12 @@
     "dependencies": {
      "@clack/prompts": "^0.11.0",
      "@modelcontextprotocol/server": "^2.5.0",
-     "@repomix/strip-comments": "^2.5.2",
-     "@repomix/tree-sitter-wasms": "^0.1.18",
+     "@repomix/strip-comments": "^2.5.8",
+     "@repomix/tree-sitter-wasms": "^0.1.19",
      "@secretlint/core": "^14.1.0",
      "chokidar": "^6.0.1",
      "commander": "^15.1.0",
-     "git-url-parse": "^16.1.1",
+     "git-url-parse": "^17.0.0",
      "globby": "^17.0.0",
      "gpt-tokenizer": "^4.1.2",
      "iconv-lite": "^0.7.0",
@@ -538,17 +538,17 @@
   }
  ],
  "stats": {
-  "files": 1422,
-  "bytes": 9704965,
+  "files": 1536,
+  "bytes": 9767955,
   "by_kind": {
    "binary": 23,
-   "code": 41,
-   "config": 114,
-   "js": 458,
+   "code": 59,
+   "config": 117,
+   "js": 473,
    "markdown": 571,
-   "other": 205,
-   "python": 7,
-   "shell": 3
+   "other": 279,
+   "python": 9,
+   "shell": 5
   },
   "vendored_files": 0,
   "plugins": 4,
@@ -1345,12 +1345,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 30027,
-  "forks": 1716,
-  "open_issues": 193,
+  "stars": 30126,
+  "forks": 1729,
+  "open_issues": 192,
   "contributors": "89",
   "created_at": "2024-07-13T07:11:32Z",
-  "pushed_at": "2026-12-20T11:08:57Z",
+  "pushed_at": "2026-12-24T15:29:39Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",

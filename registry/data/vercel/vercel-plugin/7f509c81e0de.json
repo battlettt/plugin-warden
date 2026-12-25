@@ -6,11 +6,11 @@
   "url": "https://github.com/vercel/vercel-plugin",
   "ref": null,
   "subdir": null,
-  "commit": "42bd25624984d83ad52a6d8d085dc2dd41a06d03",
+  "commit": "7f509c81e0de4819345313a8e216f57ad2e447a1",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-18T11:34:34+00:00",
+ "generated_at": "2026-12-25T12:33:15+00:00",
  "plugins": [
   {
    "name": "vercel",
@@ -853,7 +853,7 @@
  ],
  "stats": {
   "files": 555,
-  "bytes": 3715727,
+  "bytes": 3721708,
   "by_kind": {
    "binary": 1,
    "config": 33,
@@ -2021,12 +2021,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 375,
-  "forks": 93,
-  "open_issues": 84,
+  "stars": 378,
+  "forks": 97,
+  "open_issues": 91,
   "contributors": "58",
   "created_at": "2026-03-04T16:46:22Z",
-  "pushed_at": "2026-12-18T09:23:54Z",
+  "pushed_at": "2026-12-24T20:51:08Z",
   "license": "NOASSERTION",
   "archived": false,
   "owner_type": "Organization",
