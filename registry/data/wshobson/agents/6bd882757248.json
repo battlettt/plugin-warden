@@ -6,11 +6,11 @@
   "url": "https://github.com/wshobson/agents",
   "ref": null,
   "subdir": null,
-  "commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
+  "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-24T12:39:20+00:00",
+ "generated_at": "2026-12-26T11:48:52+00:00",
  "plugins": [
   {
    "name": "accessibility-compliance",
@@ -23,7 +23,7 @@
    "name": "agent-orchestration",
    "path": "plugins/agent-orchestration",
    "source": "manifest",
-   "version": "1.2.3",
+   "version": "1.2.4",
    "description": "Multi-agent system optimization, agent improvement workflows, and context management"
   },
   {
@@ -128,7 +128,7 @@
    "name": "cloud-infrastructure",
    "path": "plugins/cloud-infrastructure",
    "source": "manifest",
-   "version": "1.3.3",
+   "version": "1.3.4",
    "description": "Cloud architecture design for AWS/Azure/GCP/OCI, Kubernetes cluster configuration, Terraform infrastructure-as-code, hybrid cloud networking, and multi-cloud cost optimization"
   },
   {
@@ -408,15 +408,15 @@
    "name": "kubernetes-operations",
    "path": "plugins/kubernetes-operations",
    "source": "manifest",
-   "version": "1.2.5",
+   "version": "1.2.6",
    "description": "Kubernetes manifest generation, networking configuration, security policies, observability setup, GitOps workflows, and auto-scaling"
   },
   {
    "name": "llm-application-dev",
    "path": "plugins/llm-application-dev",
    "source": "manifest",
-   "version": "2.0.14",
-   "description": "LLM application development with LangGraph, RAG systems, vector search, and AI agent architectures for Claude 4.6 and GPT-5.4"
+   "version": "2.0.15",
+   "description": "LLM application development with LangGraph, RAG systems, vector search, and AI agent architectures for Claude and GPT models"
   },
   {
    "name": "llm-finetuning",
@@ -450,7 +450,7 @@
    "name": "observability-monitoring",
    "path": "plugins/observability-monitoring",
    "source": "manifest",
-   "version": "1.2.6",
+   "version": "1.2.8",
    "description": "Metrics collection, logging infrastructure, distributed tracing, SLO implementation, and monitoring dashboards"
   },
   {
@@ -464,21 +464,21 @@
    "name": "payment-processing",
    "path": "plugins/payment-processing",
    "source": "manifest",
-   "version": "1.2.5",
+   "version": "1.2.6",
    "description": "Payment gateway integration with Stripe, PayPal, checkout flow implementation, subscription billing, and PCI compliance"
   },
   {
    "name": "performance-testing-review",
    "path": "plugins/performance-testing-review",
    "source": "manifest",
-   "version": "1.2.3",
+   "version": "1.2.4",
    "description": "Performance analysis, test coverage review, and AI-powered code quality assessment"
   },
   {
    "name": "plugin-eval",
    "path": "plugins/plugin-eval",
    "source": "manifest",
-   "version": "0.1.10",
+   "version": "0.1.12",
    "description": "Static lint for Claude Code plugins and skills, with experimental LLM scoring for skills"
   },
   {
@@ -492,14 +492,14 @@
    "name": "protect-mcp",
    "path": "plugins/protect-mcp",
    "source": "manifest",
-   "version": "0.2.3",
+   "version": "0.2.6",
    "description": "Cedar policy enforcement + Ed25519 signed receipts for every Claude Code tool call. First cryptographic governance plugin \u2014 receipts independently verifiable offline."
   },
   {
    "name": "python-development",
    "path": "plugins/python-development",
    "source": "manifest",
-   "version": "1.2.5",
+   "version": "1.2.6",
    "description": "Modern Python development with Python 3.12+, Django, FastAPI, async patterns, and production best practices"
   },
   {
@@ -520,7 +520,7 @@
    "name": "review-agent-governance",
    "path": "plugins/review-agent-governance",
    "source": "manifest",
-   "version": "0.3.2",
+   "version": "0.4.1",
    "description": "Require a human approval signal before an AI agent can post PR reviews, comments, merges, or writes to CI config. Cedar-gated, receipt-signed, designed for the Hermes-style failure mode where a review bot posts without oversight."
   },
   {
@@ -562,7 +562,7 @@
    "name": "shell-scripting",
    "path": "plugins/shell-scripting",
    "source": "manifest",
-   "version": "1.2.5",
+   "version": "1.2.6",
    "description": "Production-grade Bash scripting with defensive programming, POSIX compliance, and comprehensive testing"
   },
   {
@@ -576,7 +576,7 @@
    "name": "signed-audit-trails",
    "path": "plugins/signed-audit-trails",
    "source": "manifest",
-   "version": "0.2.1",
+   "version": "0.2.2",
    "description": "Teaching skill: signed audit trails for Claude Code tool calls. Cookbook-style walkthrough of Cedar-gated tool calls with Ed25519 receipts, offline verification, and CI/CD integration. Pairs with the protect-mcp plugin."
   },
   {
@@ -597,7 +597,7 @@
    "name": "startup-business-analyst",
    "path": "plugins/startup-business-analyst",
    "source": "manifest",
-   "version": "1.0.8",
+   "version": "1.0.9",
    "description": "Comprehensive startup business analysis with market sizing (TAM/SAM/SOM), financial modeling, team planning, and strategic research"
   },
   {
@@ -611,7 +611,7 @@
    "name": "systems-programming",
    "path": "plugins/systems-programming",
    "source": "manifest",
-   "version": "1.2.4",
+   "version": "1.2.5",
    "description": "Systems programming with Rust, Go, C, and C++ for performance-critical and low-level development"
   },
   {
@@ -632,7 +632,7 @@
    "name": "ui-design",
    "path": "plugins/ui-design",
    "source": "manifest",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "description": "Comprehensive UI/UX design plugin for mobile (iOS, Android, React Native) and web applications with design systems, accessibility, and modern patterns"
   },
   {
@@ -726,7 +726,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.2.3",
+    "version": "1.2.4",
     "description": "Multi-agent system optimization, agent improvement workflows, and context management",
     "author": {
      "name": "Seth Hobson",
@@ -1810,7 +1810,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.3.3",
+    "version": "1.3.4",
     "description": "Cloud architecture design for AWS/Azure/GCP/OCI, Kubernetes cluster configuration, Terraform infrastructure-as-code, hybrid cloud networking, and multi-cloud cost optimization",
     "author": {
      "name": "Seth Hobson",
@@ -4478,7 +4478,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.2.5",
+    "version": "1.2.6",
     "description": "Kubernetes manifest generation, networking configuration, security policies, observability setup, GitOps workflows, and auto-scaling",
     "author": {
      "name": "Seth Hobson",
@@ -4535,7 +4535,7 @@
    "plugin": "kubernetes-operations",
    "trigger": "",
    "details": {
-    "description": "Implement Kubernetes security policies including NetworkPolicy, PodSecurityPolicy, and RBAC for production-grade security. Use when securing Kubernetes clusters, implementing network isolation, or enf"
+    "description": "Implement Kubernetes security policies including NetworkPolicy, Pod Security Standards, and RBAC for production-grade security. Use when securing Kubernetes clusters, implementing network isolation, o"
    }
   },
   {
@@ -4546,8 +4546,8 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "2.0.14",
-    "description": "LLM application development with LangGraph, RAG systems, vector search, and AI agent architectures for Claude 4.6 and GPT-5.4",
+    "version": "2.0.15",
+    "description": "LLM application development with LangGraph, RAG systems, vector search, and AI agent architectures for Claude and GPT models",
     "author": {
      "name": "Seth Hobson",
      "email": "seth@major7apps.com"
@@ -5077,7 +5077,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.2.6",
+    "version": "1.2.8",
     "description": "Metrics collection, logging infrastructure, distributed tracing, SLO implementation, and monitoring dashboards",
     "author": {
      "name": "Seth Hobson",
@@ -5275,7 +5275,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.2.5",
+    "version": "1.2.6",
     "description": "Payment gateway integration with Stripe, PayPal, checkout flow implementation, subscription billing, and PCI compliance",
     "author": {
      "name": "Seth Hobson",
@@ -5343,7 +5343,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.2.3",
+    "version": "1.2.4",
     "description": "Performance analysis, test coverage review, and AI-powered code quality assessment",
     "author": {
      "name": "Seth Hobson",
@@ -5402,7 +5402,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.1.10",
+    "version": "0.1.12",
     "description": "Static lint for Claude Code plugins and skills, with experimental LLM scoring for skills"
    }
   },
@@ -5555,7 +5555,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.2.3",
+    "version": "0.2.6",
     "description": "Cedar policy enforcement + Ed25519 signed receipts for every Claude Code tool call. First cryptographic governance plugin \u2014 receipts independently verifiable offline.",
     "author": {
      "name": "Tom Farley",
@@ -5648,7 +5648,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.2.5",
+    "version": "1.2.6",
     "description": "Modern Python development with Python 3.12+, Django, FastAPI, async patterns, and production best practices",
     "author": {
      "name": "Seth Hobson",
@@ -6027,7 +6027,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.3.2",
+    "version": "0.4.1",
     "description": "Require a human approval signal before an AI agent can post PR reviews, comments, merges, or writes to CI config. Cedar-gated, receipt-signed, designed for the Hermes-style failure mode where a review bot posts without oversight.",
     "author": {
      "name": "Tom Farley",
@@ -6439,7 +6439,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.2.5",
+    "version": "1.2.6",
     "description": "Production-grade Bash scripting with defensive programming, POSIX compliance, and comprehensive testing",
     "author": {
      "name": "Ryan Snodgrass",
@@ -6622,7 +6622,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "description": "Teaching skill: signed audit trails for Claude Code tool calls. Cookbook-style walkthrough of Cedar-gated tool calls with Ed25519 receipts, offline verification, and CI/CD integration. Pairs with the protect-mcp plugin.",
     "author": {
      "name": "Tom Farley",
@@ -6735,7 +6735,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.0.8",
+    "version": "1.0.9",
     "description": "Comprehensive startup business analysis with market sizing (TAM/SAM/SOM), financial modeling, team planning, and strategic research",
     "author": {
      "name": "Seth Hobson",
@@ -6873,7 +6873,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.2.4",
+    "version": "1.2.5",
     "description": "Systems programming with Rust, Go, C, and C++ for performance-critical and low-level development",
     "author": {
      "name": "Seth Hobson",
@@ -7101,7 +7101,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "description": "Comprehensive UI/UX design plugin for mobile (iOS, Android, React Native) and web applications with design systems, accessibility, and modern patterns",
     "author": {
      "name": "Seth Hobson",
@@ -7583,8 +7583,8 @@
      },
      {
       "name": "llm-application-dev",
-      "description": "LLM application development with LangGraph, RAG systems, vector search, and AI agent architectures for Claude 4.6 and GPT-5.4",
-      "version": "2.0.14",
+      "description": "LLM application development with LangGraph, RAG systems, vector search, and AI agent architectures for Claude and GPT models",
+      "version": "2.0.15",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -7611,7 +7611,7 @@
       "name": "agent-orchestration",
       "source": "./plugins/agent-orchestration",
       "description": "Multi-agent system optimization, agent improvement workflows, and context management",
-      "version": "1.2.3",
+      "version": "1.2.4",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -7701,7 +7701,7 @@
      {
       "name": "observability-monitoring",
       "description": "Metrics collection, logging infrastructure, distributed tracing, SLO implementation, and monitoring dashboards",
-      "version": "1.2.6",
+      "version": "1.2.8",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -7740,7 +7740,7 @@
      {
       "name": "kubernetes-operations",
       "description": "Kubernetes manifest generation, networking configuration, security policies, observability setup, GitOps workflows, and auto-scaling",
-      "version": "1.2.5",
+      "version": "1.2.6",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -7753,7 +7753,7 @@
      {
       "name": "cloud-infrastructure",
       "description": "Cloud architecture design for AWS/Azure/GCP/OCI, Kubernetes cluster configuration, Terraform infrastructure-as-code, hybrid cloud networking, and multi-cloud cost optimization",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -7819,7 +7819,7 @@
       "name": "performance-testing-review",
       "source": "./plugins/performance-testing-review",
       "description": "Performance analysis, test coverage review, and AI-powered code quality assessment",
-      "version": "1.2.3",
+      "version": "1.2.4",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -8078,7 +8078,7 @@
      {
       "name": "startup-business-analyst",
       "description": "Comprehensive startup business analysis with market sizing (TAM/SAM/SOM), financial modeling, team planning, and strategic research for early-stage companies",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -8196,7 +8196,7 @@
       "name": "payment-processing",
       "source": "./plugins/payment-processing",
       "description": "Payment gateway integration with Stripe, PayPal, checkout flow implementation, subscription billing, and PCI compliance",
-      "version": "1.2.5",
+      "version": "1.2.6",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -8235,7 +8235,7 @@
       "name": "python-development",
       "source": "./plugins/python-development",
       "description": "Modern Python development with Python 3.12+, Django, FastAPI, async patterns, and production best practices",
-      "version": "1.2.5",
+      "version": "1.2.6",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -8261,7 +8261,7 @@
       "name": "systems-programming",
       "source": "./plugins/systems-programming",
       "description": "Systems programming with Rust, Go, C, and C++ for performance-critical and low-level development",
-      "version": "1.2.4",
+      "version": "1.2.5",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -8339,7 +8339,7 @@
       "name": "shell-scripting",
       "source": "./plugins/shell-scripting",
       "description": "Production-grade Bash scripting with defensive programming, POSIX compliance, and comprehensive testing",
-      "version": "1.2.5",
+      "version": "1.2.6",
       "author": {
        "name": "Ryan Snodgrass",
        "url": "https://github.com/rsnodgrass"
@@ -8416,7 +8416,7 @@
      {
       "name": "ui-design",
       "description": "Comprehensive UI/UX design plugin for mobile (iOS, Android, React Native) and web applications with design systems, accessibility, and modern patterns",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "author": {
        "name": "Seth Hobson",
        "email": "seth@major7apps.com"
@@ -8456,7 +8456,7 @@
       "name": "plugin-eval",
       "source": "./plugins/plugin-eval",
       "description": "Static lint for Claude Code plugins and skills, with experimental LLM scoring for skills",
-      "version": "0.1.10",
+      "version": "0.1.12",
       "author": {
        "name": "Seth Hobson"
       },
@@ -8524,7 +8524,7 @@
       "name": "protect-mcp",
       "source": "./plugins/protect-mcp",
       "description": "Cedar policy enforcement + Ed25519 signed receipts for every Claude Code tool call. First cryptographic governance plugin \u2014 decisions are policy-gated before they run and every decision produces a tamper-evident receipt verifiable offline.",
-      "version": "0.2.3",
+      "version": "0.2.6",
       "author": {
        "name": "Tom Farley",
        "email": "tommy@scopeblind.com",
@@ -8547,7 +8547,7 @@
       "name": "signed-audit-trails",
       "source": "./plugins/signed-audit-trails",
       "description": "Teaching skill: cookbook-style walkthrough for signed audit trails on every Claude Code tool call. Cedar policy, Ed25519 receipts, offline verification, CI/CD integration, SLSA composition. Pairs with the protect-mcp runtime plugin.",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "author": {
        "name": "Tom Farley",
        "email": "tommy@scopeblind.com",
@@ -8571,7 +8571,7 @@
       "name": "review-agent-governance",
       "source": "./plugins/review-agent-governance",
       "description": "Require a human approval signal before an AI agent can post PR reviews, comments, merges, or writes to CI configuration. Joins protect-mcp and signed-audit-trails in the governance category; composes with protect-mcp for runtime enforcement.",
-      "version": "0.3.2",
+      "version": "0.4.1",
       "author": {
        "name": "Tom Farley",
        "email": "tommy@scopeblind.com",
@@ -8692,15 +8692,15 @@
   }
  ],
  "stats": {
-  "files": 1253,
-  "bytes": 8712271,
+  "files": 1254,
+  "bytes": 8760130,
   "by_kind": {
    "code": 2,
    "config": 280,
    "js": 4,
    "markdown": 799,
    "other": 23,
-   "python": 133,
+   "python": 134,
    "shell": 12
   },
   "vendored_files": 0,
@@ -9455,7 +9455,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:207d55d8472f29ee",
+   "snippet": "fp:772e336dbdfd16da",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -9495,7 +9495,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:c838d9ac6a4ccbab",
+   "snippet": "fp:a167075140215a6a",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -9535,7 +9535,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:c070424ff251ecbc",
+   "snippet": "fp:039db47d953d376c",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -9543,6 +9543,26 @@
    "source": "static",
    "confidence": "high",
    "id": "F-042",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "RCE-UNPINNED-RUNNER",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "supply-chain",
+   "path": "",
+   "line": null,
+   "snippet": "fp:c070424ff251ecbc",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-043",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -9599,12 +9619,6 @@
   "sensitive_paths": {
    "cookies": [
     "plugins/backend-development/skills/api-design-principles/assets/rest-api-template.py"
-   ],
-   ".npmrc": [
-    "plugins/protect-mcp/hooks/evaluate.sh",
-    "plugins/protect-mcp/hooks/sign.sh",
-    "plugins/review-agent-governance/hooks/evaluate.sh",
-    "plugins/review-agent-governance/hooks/sign.sh"
    ]
   },
   "env_vars": {
@@ -9633,7 +9647,7 @@
   "surveillance": 0,
   "prompt-injection": 10,
   "permissions": 11,
-  "supply-chain": 5,
+  "supply-chain": 6,
   "integrity": 0,
   "impersonation": 0,
   "vulnerable-dependency": 0
@@ -9642,16 +9656,16 @@
   "2 marketplace plugin(s) live in other repositories and were not scanned here: pensyve (https://github.com/major7apps/pensyve.git); deja-vu (https://github.com/vshulcz/deja-vu.git)"
  ],
  "metadata": {
-  "stars": 44082,
-  "forks": 4657,
-  "open_issues": 11,
+  "stars": 44125,
+  "forks": 4667,
+  "open_issues": 10,
   "contributors": "100+",
   "created_at": "2025-07-24T23:28:14Z",
-  "pushed_at": "2026-12-24T02:51:31Z",
+  "pushed_at": "2026-12-25T16:04:40Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",
-  "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+  "description": "Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
   "signals": [],
   "error": null
  },
@@ -9667,9 +9681,9 @@
    "high": 0,
    "medium": 14,
    "low": 20,
-   "info": 8
+   "info": 9
   },
-  "active": 42,
+  "active": 43,
   "dismissed": 0,
   "injection_guard": true,
   "reasons": []

@@ -361,6 +361,16 @@
    "auto_runs": 0,
    "files": 819,
    "tool_version": "0.3.0"
+  },
+  {
+   "commit": "05005b894a4aea3a95158811623df70d3e7ce00d",
+   "scanned_at": "2026-12-26T11:54:33+00:00",
+   "level": "review",
+   "score": 88,
+   "reviewed": false,
+   "auto_runs": 0,
+   "files": 823,
+   "tool_version": "0.3.0"
   }
  ]
 }

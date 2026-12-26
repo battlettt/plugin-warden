@@ -6,14 +6,14 @@
   "url": "https://github.com/microsoft/playwright-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "e6d269a903f871649bea0a8e00bd85a3fe1b724e",
+  "commit": "1c98b42f8df6dfc2bcc58932e1232087b3a2f995",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-22T13:07:29+00:00",
+ "generated_at": "2026-12-26T11:55:02+00:00",
  "plugins": [
   {
-   "name": "microsoft__playwright-mcp@e6d269a903f8",
+   "name": "microsoft__playwright-mcp@1c98b42f8df6",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -27,9 +27,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "microsoft__playwright-mcp@e6d269a903f8",
+   "name": "microsoft__playwright-mcp@1c98b42f8df6",
    "path": ".",
-   "plugin": "microsoft__playwright-mcp@e6d269a903f8",
+   "plugin": "microsoft__playwright-mcp@1c98b42f8df6",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -176,12 +176,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 41334,
-  "forks": 3654,
-  "open_issues": 0,
+  "stars": 41484,
+  "forks": 3671,
+  "open_issues": 2,
   "contributors": "74",
   "created_at": "2025-03-21T17:48:36Z",
-  "pushed_at": "2026-12-21T23:24:25Z",
+  "pushed_at": "2026-12-26T00:58:04Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",
