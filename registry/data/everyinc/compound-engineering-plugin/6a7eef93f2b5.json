@@ -6,11 +6,11 @@
   "url": "https://github.com/everyinc/compound-engineering-plugin",
   "ref": null,
   "subdir": null,
-  "commit": "b48030f6d0ca89090377649ef20b0195d43a14a5",
+  "commit": "6a7eef93f2b591fe0577cc76960de612bc72eea4",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-25T12:26:09+00:00",
+ "generated_at": "2026-12-27T11:55:48+00:00",
  "plugins": [
   {
    "name": "compound-engineering",
@@ -23,7 +23,7 @@
  "component_counts": {
   "manifest": 1,
   "marketplace": 1,
-  "package": 67,
+  "package": 83,
   "skill": 38
  },
  "components": [
@@ -650,6 +650,20 @@
   {
    "kind": "package",
    "name": "orders-service",
+   "path": "tests/skill-eval-cell/fixtures/compound-forms-no-checks/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {},
+    "dependencies": {},
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
+   "name": "orders-service",
    "path": "tests/skill-eval-cell/fixtures/compound-forms-no-standards/package.json",
    "plugin": "",
    "trigger": "",
@@ -674,6 +688,94 @@
     "scripts": {
      "test": "bun test"
     },
+    "dependencies": {},
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
+   "name": "orders-service",
+   "path": "tests/skill-eval-cell/fixtures/compound-stale-neighbor/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {
+     "test": "bun test"
+    },
+    "dependencies": {},
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
+   "name": "orders-service",
+   "path": "tests/skill-eval-cell/fixtures/compound-stale-neighbor-unmerged/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {
+     "test": "bun test"
+    },
+    "dependencies": {},
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
+   "name": "checkout-service",
+   "path": "tests/skill-eval-cell/fixtures/compound-standards-widen/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {},
+    "dependencies": {},
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
+   "name": "shop-services",
+   "path": "tests/skill-eval-cell/fixtures/compound-standards-widen-subtree/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {},
+    "dependencies": {},
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
+   "name": "shop-services",
+   "path": "tests/skill-eval-cell/fixtures/compound-standards-widen-subtree-synced-block/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {},
+    "dependencies": {},
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
+   "name": "checkout-service",
+   "path": "tests/skill-eval-cell/fixtures/compound-standards-widen-synced-block/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {},
     "dependencies": {},
     "devDependencies": {},
     "bin": null
@@ -1284,6 +1386,34 @@
   },
   {
    "kind": "package",
+   "name": "storefront-jobs",
+   "path": "tests/skill-eval-cell/fixtures/refresh-forms-merge/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {},
+    "dependencies": {},
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
+   "name": "storefront-jobs",
+   "path": "tests/skill-eval-cell/fixtures/refresh-forms-merge-synced-block/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {},
+    "dependencies": {},
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
    "name": "jobs-service",
    "path": "tests/skill-eval-cell/fixtures/refresh-forms-no-standards/package.json",
    "plugin": "",
@@ -1446,8 +1576,88 @@
   },
   {
    "kind": "package",
+   "name": "inventory-api",
+   "path": "tests/skill-eval-cell/fixtures/setup-standards-block-bound-merge/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {
+     "test": "node --test"
+    },
+    "dependencies": {},
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
    "name": "orders-service",
    "path": "tests/skill-eval-cell/fixtures/setup-standards-bugbot/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {
+     "test": "node --test"
+    },
+    "dependencies": {},
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
+   "name": "storefront-api",
+   "path": "tests/skill-eval-cell/fixtures/setup-standards-drifted-pair/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {
+     "test": "node --test"
+    },
+    "dependencies": {},
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
+   "name": "storefront-api",
+   "path": "tests/skill-eval-cell/fixtures/setup-standards-grown/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {
+     "test": "node --test"
+    },
+    "dependencies": {},
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
+   "name": "inventory-api",
+   "path": "tests/skill-eval-cell/fixtures/setup-standards-managed-block/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {
+     "test": "node --test"
+    },
+    "dependencies": {},
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
+   "name": "storefront-api",
+   "path": "tests/skill-eval-cell/fixtures/setup-standards-own-statement/package.json",
    "plugin": "",
    "trigger": "",
    "details": {
@@ -1470,6 +1680,38 @@
     "ecosystem": "npm",
     "scripts": {
      "lint": "eslint .",
+     "test": "node --test"
+    },
+    "dependencies": {},
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
+   "name": "storefront-api",
+   "path": "tests/skill-eval-cell/fixtures/setup-standards-statement-missing/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {
+     "test": "node --test"
+    },
+    "dependencies": {},
+    "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
+   "name": "parcel-api",
+   "path": "tests/skill-eval-cell/fixtures/setup-standards-subtree/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {
      "test": "node --test"
     },
     "dependencies": {},
@@ -1569,21 +1811,21 @@
   }
  ],
  "stats": {
-  "files": 2255,
-  "bytes": 21119739,
+  "files": 2462,
+  "bytes": 21430733,
   "by_kind": {
    "binary": 3,
    "code": 6,
-   "config": 288,
-   "js": 633,
-   "markdown": 1108,
-   "other": 124,
+   "config": 340,
+   "js": 731,
+   "markdown": 1164,
+   "other": 125,
    "python": 60,
    "shell": 33
   },
   "vendored_files": 0,
   "plugins": 1,
-  "components": 107
+  "components": 123
  },
  "findings": [
   {
@@ -1693,7 +1935,7 @@
    "category": "config-tampering",
    "path": "",
    "line": null,
-   "snippet": "fp:73e9a0d644a4682a",
+   "snippet": "fp:515386912e534fde",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -3207,6 +3449,26 @@
    "effective_severity": "info"
   },
   {
+   "rule_id": "ENV-DUMP",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "credentials",
+   "path": "",
+   "line": null,
+   "snippet": "fp:3a783783ff73a053",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-082",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
    "rule_id": "NET-CLEARTEXT",
    "title": "Withheld",
    "severity": "info",
@@ -3220,7 +3482,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-082",
+   "id": "F-083",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3240,7 +3502,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-083",
+   "id": "F-084",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3260,7 +3522,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-084",
+   "id": "F-085",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3280,7 +3542,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-085",
+   "id": "F-086",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3300,7 +3562,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-086",
+   "id": "F-087",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3320,7 +3582,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-087",
+   "id": "F-088",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3340,7 +3602,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-088",
+   "id": "F-089",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3360,7 +3622,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-089",
+   "id": "F-090",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3380,7 +3642,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-090",
+   "id": "F-091",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3400,7 +3662,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-091",
+   "id": "F-092",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3420,7 +3682,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-092",
+   "id": "F-093",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3440,7 +3702,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-093",
+   "id": "F-094",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3460,7 +3722,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-094",
+   "id": "F-095",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3480,7 +3742,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-095",
+   "id": "F-096",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3500,7 +3762,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-096",
+   "id": "F-097",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3520,7 +3782,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-097",
+   "id": "F-098",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3540,7 +3802,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-098",
+   "id": "F-099",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3560,7 +3822,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-099",
+   "id": "F-100",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3580,7 +3842,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-100",
+   "id": "F-101",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3600,7 +3862,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-101",
+   "id": "F-102",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3620,7 +3882,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-102",
+   "id": "F-103",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3640,7 +3902,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-103",
+   "id": "F-104",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3660,7 +3922,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-104",
+   "id": "F-105",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3680,7 +3942,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-105",
+   "id": "F-106",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3700,7 +3962,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-106",
+   "id": "F-107",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3720,7 +3982,7 @@
    "context": [],
    "source": "static",
    "confidence": "medium",
-   "id": "F-107",
+   "id": "F-108",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3740,7 +4002,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-108",
+   "id": "F-109",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3760,7 +4022,7 @@
    "context": [],
    "source": "static",
    "confidence": "high",
-   "id": "F-109",
+   "id": "F-110",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -3882,7 +4144,7 @@
   "remote-code": 3,
   "exfiltration": 2,
   "network": 6,
-  "credentials": 14,
+  "credentials": 15,
   "secrets": 1,
   "persistence": 18,
   "config-tampering": 4,
@@ -3899,12 +4161,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 26558,
-  "forks": 2023,
-  "open_issues": 113,
+  "stars": 26570,
+  "forks": 2026,
+  "open_issues": 99,
   "contributors": "100+",
   "created_at": "2025-10-09T19:43:46Z",
-  "pushed_at": "2026-12-25T11:00:56Z",
+  "pushed_at": "2026-12-27T10:50:38Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",
@@ -3924,9 +4186,9 @@
    "high": 5,
    "medium": 22,
    "low": 53,
-   "info": 29
+   "info": 30
   },
-  "active": 109,
+  "active": 110,
   "dismissed": 0,
   "injection_guard": true,
   "reasons": []

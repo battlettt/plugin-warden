@@ -6,14 +6,14 @@
   "url": "https://github.com/davila7/claude-code-templates",
   "ref": null,
   "subdir": null,
-  "commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "commit": "c6aefc6bf6b91f0d0719ec07fddc8f9443566109",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-25T12:30:40+00:00",
+ "generated_at": "2026-12-27T11:59:40+00:00",
  "plugins": [
   {
-   "name": "davila7__claude-code-templates@1c7e268428be",
+   "name": "davila7__claude-code-templates@c6aefc6bf6b9",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -405,14 +405,14 @@
   "marketplace": 1,
   "mcp_server": 2,
   "package": 27,
-  "skill": 934
+  "skill": 935
  },
  "components": [
   {
    "kind": "manifest",
-   "name": "davila7__claude-code-templates@1c7e268428be",
+   "name": "davila7__claude-code-templates@c6aefc6bf6b9",
    "path": ".",
-   "plugin": "davila7__claude-code-templates@1c7e268428be",
+   "plugin": "davila7__claude-code-templates@c6aefc6bf6b9",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -422,7 +422,7 @@
    "kind": "mcp_server",
    "name": "linear",
    "path": ".mcp.json",
-   "plugin": "davila7__claude-code-templates@1c7e268428be",
+   "plugin": "davila7__claude-code-templates@c6aefc6bf6b9",
    "trigger": "",
    "details": {
     "command": "npx",
@@ -437,7 +437,7 @@
    "kind": "mcp_server",
    "name": "neon",
    "path": ".mcp.json",
-   "plugin": "davila7__claude-code-templates@1c7e268428be",
+   "plugin": "davila7__claude-code-templates@c6aefc6bf6b9",
    "trigger": "",
    "details": {
     "type": "http",
@@ -9042,6 +9042,16 @@
   },
   {
    "kind": "skill",
+   "name": "family-tree-builder",
+   "path": "cli-tool/components/skills/productivity/family-tree-builder/SKILL.md",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "description": "Use when someone wants to trace their ancestors, search FamilySearch or other genealogy sources, or build an interactive family tree where each person opens to show their details and sources."
+   }
+  },
+  {
+   "kind": "skill",
    "name": "file-organizer",
    "path": "cli-tool/components/skills/productivity/file-organizer/SKILL.md",
    "plugin": "",
@@ -13060,21 +13070,21 @@
   }
  ],
  "stats": {
-  "files": 10793,
-  "bytes": 174185563,
+  "files": 10795,
+  "bytes": 174247149,
   "by_kind": {
    "binary": 170,
    "code": 29,
-   "config": 3099,
+   "config": 3100,
    "js": 598,
-   "markdown": 4275,
+   "markdown": 4276,
    "other": 1604,
    "python": 926,
    "shell": 92
   },
   "vendored_files": 0,
   "plugins": 55,
-  "components": 1021
+  "components": 1022
  },
  "findings": [
   {
@@ -16664,7 +16674,7 @@
    "category": "impersonation",
    "path": "",
    "line": null,
-   "snippet": "fp:c4cf5d7b41cf8dd7",
+   "snippet": "fp:38638ad9cf25bf76",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -20044,14 +20054,14 @@
     "when": "session start",
     "what": "npx -y mcp-remote https://mcp.linear.app/mcp",
     "type": "MCP server",
-    "plugin": "davila7__claude-code-templates@1c7e268428be",
+    "plugin": "davila7__claude-code-templates@c6aefc6bf6b9",
     "file": ".mcp.json"
    },
    {
     "when": "session start",
     "what": "https://mcp.neon.tech/mcp",
     "type": "MCP server",
-    "plugin": "davila7__claude-code-templates@1c7e268428be",
+    "plugin": "davila7__claude-code-templates@c6aefc6bf6b9",
     "file": ".mcp.json"
    }
   ],
@@ -20701,12 +20711,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 35224,
-  "forks": 4464,
-  "open_issues": 919,
+  "stars": 35261,
+  "forks": 4497,
+  "open_issues": 969,
   "contributors": "100+",
   "created_at": "2025-07-04T01:26:26Z",
-  "pushed_at": "2026-12-25T03:13:34Z",
+  "pushed_at": "2026-12-27T05:05:14Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",

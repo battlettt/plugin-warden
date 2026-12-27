@@ -6,14 +6,14 @@
   "url": "https://github.com/yamadashy/repomix",
   "ref": null,
   "subdir": null,
-  "commit": "546f9c500fc824bb44191d576ee278e51895ab7a",
+  "commit": "f41a996c8611a9be2584ea43efeb490fca948418",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-25T12:35:36+00:00",
+ "generated_at": "2026-12-27T12:02:17+00:00",
  "plugins": [
   {
-   "name": "yamadashy__repomix@546f9c500fc8",
+   "name": "yamadashy__repomix@f41a996c8611",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -48,15 +48,15 @@
   "manifest": 4,
   "marketplace": 1,
   "mcp_server": 1,
-  "package": 6,
-  "skill": 7
+  "package": 7,
+  "skill": 8
  },
  "components": [
   {
    "kind": "manifest",
-   "name": "yamadashy__repomix@546f9c500fc8",
+   "name": "yamadashy__repomix@f41a996c8611",
    "path": ".",
-   "plugin": "yamadashy__repomix@546f9c500fc8",
+   "plugin": "yamadashy__repomix@f41a996c8611",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -66,7 +66,7 @@
    "kind": "skill",
    "name": "repomix-explorer",
    "path": "skills/repomix-explorer/SKILL.md",
-   "plugin": "yamadashy__repomix@546f9c500fc8",
+   "plugin": "yamadashy__repomix@f41a996c8611",
    "trigger": "",
    "details": {
     "description": "| Analyze or explore a codebase (remote or local repository) by packing it with the Repomix CLI, then reading and searching the generated output. Use when the user wants a high-level understanding of "
@@ -76,7 +76,7 @@
    "kind": "bin",
    "name": "repomix.cjs",
    "path": "bin/repomix.cjs",
-   "plugin": "yamadashy__repomix@546f9c500fc8",
+   "plugin": "yamadashy__repomix@f41a996c8611",
    "trigger": "",
    "details": {
     "executable": true,
@@ -232,6 +232,16 @@
   },
   {
    "kind": "skill",
+   "name": "fix-bug-repomix",
+   "path": ".agents/skills/fix-bug-repomix/SKILL.md",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "description": ">- Use when fixing a Repomix bug, resolving a reported issue, or correcting a regression that affects the CLI or MCP server in this repository. Commit a failing regression test before changing product"
+   }
+  },
+  {
+   "kind": "skill",
    "name": "verify-repomix",
    "path": ".agents/skills/verify-repomix/SKILL.md",
    "plugin": "",
@@ -297,8 +307,8 @@
     },
     "dependencies": {
      "@clack/prompts": "^0.11.0",
-     "@modelcontextprotocol/server": "^2.5.0",
-     "@repomix/strip-comments": "^2.5.8",
+     "@modelcontextprotocol/server": "^2.6.0",
+     "@repomix/strip-comments": "^2.6.3",
      "@repomix/tree-sitter-wasms": "^0.1.19",
      "@secretlint/core": "^14.1.0",
      "chokidar": "^6.0.1",
@@ -312,14 +322,14 @@
      "jiti": "^2.7.0",
      "jschardet": "^4.1.0",
      "json5": "^2.2.3",
-     "minimatch": "^11.0.13",
+     "minimatch": "^11.0.19",
      "picocolors": "^1.1.1",
      "picospinner": "^3.1.2",
-     "tar": "^8.1.8",
-     "tinyclip": "^1.0.3",
+     "tar": "^8.1.10",
+     "tinyclip": "^1.0.4",
      "tinypool": "^2.2.0",
      "valibot": "^1.6.0",
-     "web-tree-sitter": "^0.27.2",
+     "web-tree-sitter": "^0.27.3",
      "zod": "^4.6.7"
     },
     "devDependencies": {
@@ -330,14 +340,14 @@
      "@valibot/to-json-schema": "^1.8.1",
      "@vitest/coverage-v8": "^5.1.2",
      "@xmldom/xmldom": "^0.9.9",
-     "fast-check": "4.11.0",
+     "fast-check": "4.11.1",
      "git-up": "^9.0.0",
-     "oxlint": "^1.97.0",
+     "oxlint": "^1.98.0",
      "rimraf": "^6.1.5",
      "secretlint": "^14.1.0",
      "tsx": "^4.23.16",
-     "typescript": "^7.0.2",
-     "vite": "^8.4.2",
+     "typescript": "^7.1.2",
+     "vite": "^8.4.4",
      "vitest": "^5.1.2"
     },
     "bin": "./bin/repomix.cjs"
@@ -377,7 +387,7 @@
      "jsdom": "^31.3.0",
      "sharp": "^0.35.6",
      "tsx": "^4.23.16",
-     "typescript": "^7.0.2",
+     "typescript": "^7.1.2",
      "vitest": "^5.1.2",
      "wxt": "^0.21.5"
     },
@@ -408,7 +418,7 @@
     },
     "devDependencies": {
      "@types/node": "^26.6.12",
-     "typescript": "^7.0.2"
+     "typescript": "^7.1.2"
     },
     "bin": null
    }
@@ -431,6 +441,46 @@
   },
   {
    "kind": "package",
+   "name": "repomix-bench-dashboard",
+   "path": "website/bench/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {
+     "dev": "vite",
+     "build": "vite build",
+     "preview-file": "node scripts/buildPreview.mjs",
+     "lint": "node --run lint-tsc",
+     "lint-tsc": "tsc --noEmit",
+     "test": "vitest"
+    },
+    "dependencies": {
+     "class-variance-authority": "^0.7.1",
+     "clsx": "^2.1.1",
+     "lucide-react": "^1.94.0",
+     "radix-ui": "^1.9.1",
+     "react": "^19.3.1",
+     "react-dom": "^19.3.1",
+     "recharts": "^3.11.3",
+     "tailwind-merge": "^3.7.3"
+    },
+    "devDependencies": {
+     "@tailwindcss/vite": "^4.3.5",
+     "@types/node": "^26.6.12",
+     "@types/react": "^19.3.4",
+     "@types/react-dom": "^19.3.0",
+     "@vitejs/plugin-react": "^6.3.1",
+     "tailwindcss": "^4.3.5",
+     "typescript": "^7.1.2",
+     "vite": "^8.4.4",
+     "vitest": "^5.1.2"
+    },
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
    "name": "repomix-website-client",
    "path": "website/client/package.json",
    "plugin": "",
@@ -446,7 +496,7 @@
     },
     "dependencies": {
      "fflate": "^0.8.4",
-     "isbot": "^5.2.5",
+     "isbot": "^5.2.6",
      "lucide-vue-next": "^1.0.0",
      "vue3-ace-editor": "^2.2.4"
     },
@@ -454,11 +504,11 @@
      "@types/gtag.js": "^0.0.20",
      "@types/node": "^26.6.12",
      "rollup-plugin-visualizer": "^7.3.0",
-     "typescript": "^7.0.2",
+     "typescript": "^7.1.2",
      "vite-plugin-pwa": "^2.0.0",
      "vitepress": "^1.6.4",
      "vitepress-plugin-llms": "^1.15.0",
-     "wrangler": "^4.173.1"
+     "wrangler": "^4.176.0"
     },
     "bin": null
    }
@@ -484,24 +534,24 @@
      "cloud-deploy": "gcloud builds submit --config=cloudbuild.yaml ."
     },
     "dependencies": {
-     "@hono/node-server": "^2.1.11",
+     "@hono/node-server": "^2.1.13",
      "@upstash/ratelimit": "^2.2.4",
      "@upstash/redis": "^1.41.1",
      "fflate": "^0.8.4",
-     "hono": "^5.0.2",
-     "isbot": "^5.2.5",
+     "hono": "^5.0.3",
+     "isbot": "^5.2.6",
      "repomix": "github:yamadashy/repomix#main",
      "valibot": "^1.6.0",
      "winston": "^3.19.0"
     },
     "devDependencies": {
-     "@swc/core": "^1.16.30",
+     "@swc/core": "^1.16.31",
      "@types/node": "^26.6.12",
      "rimraf": "^6.1.5",
      "tsx": "^4.23.16",
-     "typescript": "^7.0.2",
+     "typescript": "^7.1.2",
      "vitest": "^5.1.2",
-     "rolldown": "^1.5.0",
+     "rolldown": "^1.5.1",
      "rollup-plugin-swc3": "^0.12.3"
     },
     "bin": null
@@ -538,21 +588,21 @@
   }
  ],
  "stats": {
-  "files": 1536,
-  "bytes": 9767955,
+  "files": 1625,
+  "bytes": 10174711,
   "by_kind": {
    "binary": 23,
    "code": 59,
-   "config": 117,
-   "js": 473,
-   "markdown": 571,
-   "other": 279,
-   "python": 9,
-   "shell": 5
+   "config": 123,
+   "js": 539,
+   "markdown": 574,
+   "other": 291,
+   "python": 10,
+   "shell": 6
   },
   "vendored_files": 0,
   "plugins": 4,
-  "components": 25
+  "components": 27
  },
  "findings": [
   {
@@ -1345,12 +1395,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 30126,
-  "forks": 1729,
+  "stars": 30164,
+  "forks": 1730,
   "open_issues": 192,
   "contributors": "89",
   "created_at": "2024-07-13T07:11:32Z",
-  "pushed_at": "2026-12-24T15:29:39Z",
+  "pushed_at": "2026-12-27T11:59:08Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",
