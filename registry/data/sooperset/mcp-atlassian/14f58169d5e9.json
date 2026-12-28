@@ -6,14 +6,14 @@
   "url": "https://github.com/sooperset/mcp-atlassian",
   "ref": null,
   "subdir": null,
-  "commit": "0e0252186f06161b15599aab8e92c3193de0a094",
+  "commit": "14f58169d5e9966db359fdd1d257532ee235b91b",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-26T11:56:39+00:00",
+ "generated_at": "2026-12-28T14:51:35+00:00",
  "plugins": [
   {
-   "name": "sooperset__mcp-atlassian@0e0252186f06",
+   "name": "sooperset__mcp-atlassian@14f58169d5e9",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -27,9 +27,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "sooperset__mcp-atlassian@0e0252186f06",
+   "name": "sooperset__mcp-atlassian@14f58169d5e9",
    "path": ".",
-   "plugin": "sooperset__mcp-atlassian@0e0252186f06",
+   "plugin": "sooperset__mcp-atlassian@14f58169d5e9",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -47,13 +47,13 @@
   }
  ],
  "stats": {
-  "files": 493,
-  "bytes": 7377191,
+  "files": 512,
+  "bytes": 7539483,
   "by_kind": {
-   "config": 72,
-   "markdown": 40,
+   "config": 82,
+   "markdown": 41,
    "other": 15,
-   "python": 358,
+   "python": 366,
    "shell": 8
   },
   "vendored_files": 0,
@@ -1772,6 +1772,13 @@
    ]
   },
   "env_vars": {
+   "ATLASSIAN_OAUTH_SCOPE": [
+    "scripts/oauth_authorize.py",
+    "src/mcp_atlassian/__init__.py",
+    "src/mcp_atlassian/servers/main.py",
+    "src/mcp_atlassian/utils/oauth.py",
+    "src/mcp_atlassian/utils/oauth_setup.py"
+   ],
    "ATLASSIAN_OAUTH_CLIENT_ID": [
     "scripts/oauth_authorize.py",
     "src/mcp_atlassian/__init__.py",
@@ -1785,13 +1792,6 @@
     "src/mcp_atlassian/utils/oauth.py"
    ],
    "ATLASSIAN_OAUTH_REDIRECT_URI": [
-    "scripts/oauth_authorize.py",
-    "src/mcp_atlassian/__init__.py",
-    "src/mcp_atlassian/servers/main.py",
-    "src/mcp_atlassian/utils/oauth.py",
-    "src/mcp_atlassian/utils/oauth_setup.py"
-   ],
-   "ATLASSIAN_OAUTH_SCOPE": [
     "scripts/oauth_authorize.py",
     "src/mcp_atlassian/__init__.py",
     "src/mcp_atlassian/servers/main.py",
@@ -1896,12 +1896,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 6247,
+  "stars": 6252,
   "forks": 1497,
-  "open_issues": 185,
+  "open_issues": 155,
   "contributors": "100+",
   "created_at": "2024-12-03T09:25:20Z",
-  "pushed_at": "2026-12-26T11:42:23Z",
+  "pushed_at": "2026-12-27T16:14:11Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",

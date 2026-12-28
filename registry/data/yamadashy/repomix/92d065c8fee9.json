@@ -6,14 +6,14 @@
   "url": "https://github.com/yamadashy/repomix",
   "ref": null,
   "subdir": null,
-  "commit": "de4c6e8a8002bd962ff605733a931e4c0387f614",
+  "commit": "92d065c8fee95024521c5c5763b94586a42f3bc3",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-26T11:56:59+00:00",
+ "generated_at": "2026-12-28T14:52:00+00:00",
  "plugins": [
   {
-   "name": "yamadashy__repomix@de4c6e8a8002",
+   "name": "yamadashy__repomix@92d065c8fee9",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -48,15 +48,15 @@
   "manifest": 4,
   "marketplace": 1,
   "mcp_server": 1,
-  "package": 6,
-  "skill": 7
+  "package": 7,
+  "skill": 9
  },
  "components": [
   {
    "kind": "manifest",
-   "name": "yamadashy__repomix@de4c6e8a8002",
+   "name": "yamadashy__repomix@92d065c8fee9",
    "path": ".",
-   "plugin": "yamadashy__repomix@de4c6e8a8002",
+   "plugin": "yamadashy__repomix@92d065c8fee9",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -66,7 +66,7 @@
    "kind": "skill",
    "name": "repomix-explorer",
    "path": "skills/repomix-explorer/SKILL.md",
-   "plugin": "yamadashy__repomix@de4c6e8a8002",
+   "plugin": "yamadashy__repomix@92d065c8fee9",
    "trigger": "",
    "details": {
     "description": "| Analyze or explore a codebase (remote or local repository) by packing it with the Repomix CLI, then reading and searching the generated output. Use when the user wants a high-level understanding of "
@@ -76,7 +76,7 @@
    "kind": "bin",
    "name": "repomix.cjs",
    "path": "bin/repomix.cjs",
-   "plugin": "yamadashy__repomix@de4c6e8a8002",
+   "plugin": "yamadashy__repomix@92d065c8fee9",
    "trigger": "",
    "details": {
     "executable": true,
@@ -232,6 +232,26 @@
   },
   {
    "kind": "skill",
+   "name": "fix-bug-repomix",
+   "path": ".agents/skills/fix-bug-repomix/SKILL.md",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "description": ">- Use when fixing a Repomix bug, resolving a reported issue, or correcting a regression that affects the CLI or MCP server in this repository. Commit a failing regression test before changing product"
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "tune-perf-repomix",
+   "path": ".agents/skills/tune-perf-repomix/SKILL.md",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "description": ">- Use when making Repomix faster or lighter on memory, investigating a slowdown, or deciding whether a performance change is worth keeping. Covers the CLI, the MCP server and `website/server`: profil"
+   }
+  },
+  {
+   "kind": "skill",
    "name": "verify-repomix",
    "path": ".agents/skills/verify-repomix/SKILL.md",
    "plugin": "",
@@ -298,8 +318,8 @@
     "dependencies": {
      "@clack/prompts": "^0.11.0",
      "@modelcontextprotocol/server": "^2.6.0",
-     "@repomix/strip-comments": "^2.6.0",
-     "@repomix/tree-sitter-wasms": "^0.1.19",
+     "@repomix/strip-comments": "^2.8.1",
+     "@repomix/tree-sitter-wasms": "^0.1.20",
      "@secretlint/core": "^14.1.0",
      "chokidar": "^6.0.1",
      "commander": "^15.1.0",
@@ -312,7 +332,7 @@
      "jiti": "^2.7.0",
      "jschardet": "^4.1.0",
      "json5": "^2.2.3",
-     "minimatch": "^11.0.18",
+     "minimatch": "^11.0.19",
      "picocolors": "^1.1.1",
      "picospinner": "^3.1.2",
      "tar": "^8.1.10",
@@ -326,7 +346,6 @@
      "@biomejs/biome": "^2.6.11",
      "@secretlint/types": "^14.1.0",
      "@types/node": "^26.6.12",
-     "@types/strip-comments": "^2.0.4",
      "@valibot/to-json-schema": "^1.8.1",
      "@vitest/coverage-v8": "^5.1.2",
      "@xmldom/xmldom": "^0.9.9",
@@ -426,6 +445,46 @@
     },
     "dependencies": {},
     "devDependencies": {},
+    "bin": null
+   }
+  },
+  {
+   "kind": "package",
+   "name": "repomix-bench-dashboard",
+   "path": "website/bench/package.json",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "ecosystem": "npm",
+    "scripts": {
+     "dev": "vite",
+     "build": "vite build",
+     "preview-file": "node scripts/buildPreview.mjs",
+     "lint": "node --run lint-tsc",
+     "lint-tsc": "tsc --noEmit",
+     "test": "vitest"
+    },
+    "dependencies": {
+     "class-variance-authority": "^0.7.1",
+     "clsx": "^2.1.1",
+     "lucide-react": "^1.94.0",
+     "radix-ui": "^1.9.1",
+     "react": "^19.3.1",
+     "react-dom": "^19.3.1",
+     "recharts": "^3.11.3",
+     "tailwind-merge": "^3.7.3"
+    },
+    "devDependencies": {
+     "@tailwindcss/vite": "^4.3.5",
+     "@types/node": "^26.6.12",
+     "@types/react": "^19.3.4",
+     "@types/react-dom": "^19.3.0",
+     "@vitejs/plugin-react": "^6.3.1",
+     "tailwindcss": "^4.3.5",
+     "typescript": "^7.1.2",
+     "vite": "^8.4.4",
+     "vitest": "^5.1.2"
+    },
     "bin": null
    }
   },
@@ -538,21 +597,21 @@
   }
  ],
  "stats": {
-  "files": 1536,
-  "bytes": 9770897,
+  "files": 1695,
+  "bytes": 10308475,
   "by_kind": {
    "binary": 23,
-   "code": 59,
-   "config": 117,
-   "js": 473,
-   "markdown": 571,
-   "other": 279,
-   "python": 9,
-   "shell": 5
+   "code": 66,
+   "config": 126,
+   "js": 556,
+   "markdown": 575,
+   "other": 330,
+   "python": 12,
+   "shell": 7
   },
   "vendored_files": 0,
   "plugins": 4,
-  "components": 25
+  "components": 28
  },
  "findings": [
   {
@@ -1345,12 +1404,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 30149,
-  "forks": 1730,
-  "open_issues": 195,
-  "contributors": "89",
+  "stars": 30192,
+  "forks": 1736,
+  "open_issues": 194,
+  "contributors": "90",
   "created_at": "2024-07-13T07:11:32Z",
-  "pushed_at": "2026-12-26T07:15:37Z",
+  "pushed_at": "2026-12-28T14:43:40Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",

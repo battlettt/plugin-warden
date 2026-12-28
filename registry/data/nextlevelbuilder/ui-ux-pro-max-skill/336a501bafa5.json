@@ -6,18 +6,18 @@
   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
   "ref": null,
   "subdir": null,
-  "commit": "05005b894a4aea3a95158811623df70d3e7ce00d",
+  "commit": "336a501bafa5d34c3d91f39b45d35636d410252b",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-26T11:54:33+00:00",
+ "generated_at": "2026-12-28T14:46:20+00:00",
  "plugins": [
   {
    "name": "ui-ux-pro-max",
    "path": ".",
    "source": "manifest",
    "version": "2.15.0",
-   "description": "UI/UX design intelligence. Searchable local database with 80 styles, 194 palettes, 74 font pairings, 25 charts, and 23 stacks (React, Next.js, Vue, Nuxt.js, Nuxt UI, Svelte, Astro, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui, Jetpack Compose, Angular, Laravel, JavaFX, WPF, WinUI, Avalonia, Uno Platform, UWP, Three.js, PySide6/Qt). Use when designing, building, or reviewing UI: pages, components, color schemes, typography, layout, accessibility, animation, or data visualization."
+   "description": "UI/UX design intelligence. Searchable local database with 80 styles, 194 palettes, 74 font pairings, 25 charts, and 23 stacks (React, Next.js, Vue, Nuxt.js, Nuxt UI, Svelte, Astro, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui, Jetpack Compose, Angular, Laravel, JavaFX, WPF, WinUI 3, Avalonia, Uno Platform, UWP, Three.js, PySide6/Qt). Use when designing, building, or reviewing UI: pages, components, color schemes, typography, layout, accessibility, animation, or data visualization."
   }
  ],
  "component_counts": {
@@ -36,7 +36,7 @@
    "details": {
     "source": "manifest",
     "version": "2.15.0",
-    "description": "UI/UX design intelligence. Searchable local database with 80 styles, 194 palettes, 74 font pairings, 25 charts, and 23 stacks (React, Next.js, Vue, Nuxt.js, Nuxt UI, Svelte, Astro, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui, Jetpack Compose, Angular, Laravel, JavaFX, WPF, WinUI, Avalonia, Uno Platform, UWP, Three.js, PySide6/Qt). Use when designing, building, or reviewing UI: pages, components, color schemes, typography, layout, accessibility, animation, or data visualization.",
+    "description": "UI/UX design intelligence. Searchable local database with 80 styles, 194 palettes, 74 font pairings, 25 charts, and 23 stacks (React, Next.js, Vue, Nuxt.js, Nuxt UI, Svelte, Astro, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui, Jetpack Compose, Angular, Laravel, JavaFX, WPF, WinUI 3, Avalonia, Uno Platform, UWP, Three.js, PySide6/Qt). Use when designing, building, or reviewing UI: pages, components, color schemes, typography, layout, accessibility, animation, or data visualization.",
     "author": {
      "name": "nextlevelbuilder"
     },
@@ -322,7 +322,7 @@
      {
       "name": "ui-ux-pro-max",
       "source": "./",
-      "description": "Professional UI/UX design intelligence for AI coding assistants. Includes searchable databases of styles, colors, typography, charts, and UX guidelines for React, Next.js, Astro, Vue, Nuxt.js, Nuxt UI, Svelte, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui, Jetpack Compose, Angular, Laravel, JavaFX, and Three.js.",
+      "description": "Professional UI/UX design intelligence for AI coding assistants. Includes searchable databases of styles, colors, typography, charts, and UX guidelines for React, Next.js, Vue, Nuxt.js, Nuxt UI, Svelte, Astro, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui, Jetpack Compose, Angular, Laravel, JavaFX, WPF, WinUI 3, Avalonia, Uno Platform, UWP, Three.js, and PySide6/Qt.",
       "version": "2.15.0",
       "author": {
        "name": "nextlevelbuilder"
@@ -350,14 +350,14 @@
  ],
  "stats": {
   "files": 823,
-  "bytes": 23967029,
+  "bytes": 23930006,
   "by_kind": {
-   "binary": 62,
+   "binary": 61,
    "config": 126,
    "js": 85,
    "markdown": 157,
    "other": 196,
-   "python": 193,
+   "python": 194,
    "shell": 4
   },
   "vendored_files": 0,
@@ -989,12 +989,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 172311,
-  "forks": 17915,
-  "open_issues": 200,
+  "stars": 174420,
+  "forks": 18077,
+  "open_issues": 230,
   "contributors": "100+",
   "created_at": "2025-11-30T11:36:31Z",
-  "pushed_at": "2026-12-26T07:08:40Z",
+  "pushed_at": "2026-12-27T22:07:15Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",
