@@ -6,11 +6,11 @@
   "url": "https://github.com/affaan-m/everything-claude-code",
   "ref": null,
   "subdir": null,
-  "commit": "1ac9ecb1785281ed310d049b8561e09f8df6888e",
+  "commit": "20601d77d71c3a2b67ce175f622610251143ff4e",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-28T14:42:21+00:00",
+ "generated_at": "2026-12-30T13:04:08+00:00",
  "plugins": [
   {
    "name": "ecc",
@@ -149,7 +149,7 @@
    "plugin": "ecc",
    "trigger": "PreToolUse",
    "details": {
-    "matcher": "Bash|PowerShell|Write|Edit|MultiEdit",
+    "matcher": "Bash|PowerShell|Write|Edit",
     "type": "command",
     "command": "node -e \"const p=require('path');const r=(function(){var p=require('path'),f=require('fs'),o=require('os');var e=process.env.CLAUDE_PLUGIN_ROOT;if(e&&e.trim())return e.trim();var d=(process.env.CLAUDE_CONFIG_DIR||'').trim()||p.join(o.homedir(),'.claude');if(d==='~')d=o.homedir();else if(d.charAt(0)==='~'&&(d.charAt(1)==='/'||d.charCodeAt(1)===92))d=p.join(o.homedir(),d.slice(2));try{if(o.platform()==='linux'){var v=f.readFileSync('/proc/version','utf8').toLowerCase();if(v.includes('microsoft')){var b=String.fromCharCode(92),m=d.match(/^([A-Za-z]):/);if(m&&(d.charAt(2)==='/'||d.charAt(2)===b)){var dl=m[1].toLowerCase();d='/mnt/'+dl+d.slice(2).split(b).join('/')}}}}catch(_){}d=p.resolve(d);function L(x){try{return require(p.join(x,'scripts','lib','resolve-ecc-root')).resolveEccRoot()}catch(_){return null}}var r=L(d);if(r)return r;var s=['ecc','ecc@ecc','marketplaces/ecc','everything-claude-code','everything-claude-code@everything-claude-code','marketplaces/everything-claude-code'];for(var i=0;i<s.length;i++){r=L(p.join(d,'plugins',s[i]));if(r)return r}function D(x){try{return f.readdirSync(x,{withFileTypes:true}).filter(function(z){return z.isDirectory()}).map(function(z){return z.name})}catch(e){if(e.code==='ENOENT')return [];throw e}}var g=['ecc','everything-claude-code'];for(var j=0;j<g.length;j++){var c=p.join(d,'plugins','cache',g[j]);var O=D(c);for(var k=0;k<O.length;k++){var q=p.join(c,O[k]);var V=D(q);for(var m=0;m<V.length;m++){r=L(p.join(q,V[m]));if(r)return r}}}return d})();const s=p.join(r,'scripts/hooks/plugin-hook-bootstrap.js');process.env.CLAUDE_PLUGIN_ROOT=r;process.argv.splice(1,0,s);require(s)\" node scripts/hooks/run-with-flags.js pre:governance-capture scripts/hooks/governance-capture.js standard,strict",
     "timeout": 10
@@ -162,7 +162,7 @@
    "plugin": "ecc",
    "trigger": "PreToolUse",
    "details": {
-    "matcher": "Write|Edit|MultiEdit",
+    "matcher": "Write|Edit",
     "type": "command",
     "command": "node -e \"const p=require('path');const r=(function(){var p=require('path'),f=require('fs'),o=require('os');var e=process.env.CLAUDE_PLUGIN_ROOT;if(e&&e.trim())return e.trim();var d=(process.env.CLAUDE_CONFIG_DIR||'').trim()||p.join(o.homedir(),'.claude');if(d==='~')d=o.homedir();else if(d.charAt(0)==='~'&&(d.charAt(1)==='/'||d.charCodeAt(1)===92))d=p.join(o.homedir(),d.slice(2));try{if(o.platform()==='linux'){var v=f.readFileSync('/proc/version','utf8').toLowerCase();if(v.includes('microsoft')){var b=String.fromCharCode(92),m=d.match(/^([A-Za-z]):/);if(m&&(d.charAt(2)==='/'||d.charAt(2)===b)){var dl=m[1].toLowerCase();d='/mnt/'+dl+d.slice(2).split(b).join('/')}}}}catch(_){}d=p.resolve(d);function L(x){try{return require(p.join(x,'scripts','lib','resolve-ecc-root')).resolveEccRoot()}catch(_){return null}}var r=L(d);if(r)return r;var s=['ecc','ecc@ecc','marketplaces/ecc','everything-claude-code','everything-claude-code@everything-claude-code','marketplaces/everything-claude-code'];for(var i=0;i<s.length;i++){r=L(p.join(d,'plugins',s[i]));if(r)return r}function D(x){try{return f.readdirSync(x,{withFileTypes:true}).filter(function(z){return z.isDirectory()}).map(function(z){return z.name})}catch(e){if(e.code==='ENOENT')return [];throw e}}var g=['ecc','everything-claude-code'];for(var j=0;j<g.length;j++){var c=p.join(d,'plugins','cache',g[j]);var O=D(c);for(var k=0;k<O.length;k++){var q=p.join(c,O[k]);var V=D(q);for(var m=0;m<V.length;m++){r=L(p.join(q,V[m]));if(r)return r}}}return d})();const s=p.join(r,'scripts/hooks/plugin-hook-bootstrap.js');process.env.CLAUDE_PLUGIN_ROOT=r;process.argv.splice(1,0,s);require(s)\" node scripts/hooks/run-with-flags.js pre:config-protection scripts/hooks/config-protection.js standard,strict",
     "timeout": 5
@@ -188,7 +188,7 @@
    "plugin": "ecc",
    "trigger": "PreToolUse",
    "details": {
-    "matcher": "Edit|Write|MultiEdit|NotebookEdit",
+    "matcher": "Edit|Write|NotebookEdit",
     "type": "command",
     "command": "node -e \"const p=require('path');const r=(function(){var p=require('path'),f=require('fs'),o=require('os');var e=process.env.CLAUDE_PLUGIN_ROOT;if(e&&e.trim())return e.trim();var d=(process.env.CLAUDE_CONFIG_DIR||'').trim()||p.join(o.homedir(),'.claude');if(d==='~')d=o.homedir();else if(d.charAt(0)==='~'&&(d.charAt(1)==='/'||d.charCodeAt(1)===92))d=p.join(o.homedir(),d.slice(2));try{if(o.platform()==='linux'){var v=f.readFileSync('/proc/version','utf8').toLowerCase();if(v.includes('microsoft')){var b=String.fromCharCode(92),m=d.match(/^([A-Za-z]):/);if(m&&(d.charAt(2)==='/'||d.charAt(2)===b)){var dl=m[1].toLowerCase();d='/mnt/'+dl+d.slice(2).split(b).join('/')}}}}catch(_){}d=p.resolve(d);function L(x){try{return require(p.join(x,'scripts','lib','resolve-ecc-root')).resolveEccRoot()}catch(_){return null}}var r=L(d);if(r)return r;var s=['ecc','ecc@ecc','marketplaces/ecc','everything-claude-code','everything-claude-code@everything-claude-code','marketplaces/everything-claude-code'];for(var i=0;i<s.length;i++){r=L(p.join(d,'plugins',s[i]));if(r)return r}function D(x){try{return f.readdirSync(x,{withFileTypes:true}).filter(function(z){return z.isDirectory()}).map(function(z){return z.name})}catch(e){if(e.code==='ENOENT')return [];throw e}}var g=['ecc','everything-claude-code'];for(var j=0;j<g.length;j++){var c=p.join(d,'plugins','cache',g[j]);var O=D(c);for(var k=0;k<O.length;k++){var q=p.join(c,O[k]);var V=D(q);for(var m=0;m<V.length;m++){r=L(p.join(q,V[m]));if(r)return r}}}return d})();const s=p.join(r,'scripts/hooks/plugin-hook-bootstrap.js');process.env.CLAUDE_PLUGIN_ROOT=r;process.argv.splice(1,0,s);require(s)\" node scripts/hooks/run-with-flags.js pre:edit-write:gateguard-fact-force scripts/hooks/gateguard-fact-force.js standard,strict",
     "timeout": 5
@@ -14451,13 +14451,13 @@
   }
  ],
  "stats": {
-  "files": 5268,
-  "bytes": 68953163,
+  "files": 5270,
+  "bytes": 69066369,
   "by_kind": {
    "binary": 46,
    "code": 23,
    "config": 388,
-   "js": 1293,
+   "js": 1295,
    "markdown": 3146,
    "other": 121,
    "python": 211,
@@ -22075,7 +22075,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:3fd1ec8d88effb08",
+   "snippet": "fp:5641e95651d8dd65",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -22095,7 +22095,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:9770f7f4f8bf9612",
+   "snippet": "fp:a54296e7b1575d75",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -22115,7 +22115,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:8fceb1767858d73e",
+   "snippet": "fp:3fd1ec8d88effb08",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -22135,7 +22135,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:0213e430126885c9",
+   "snippet": "fp:9770f7f4f8bf9612",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -22155,7 +22155,7 @@
    "category": "supply-chain",
    "path": "",
    "line": null,
-   "snippet": "fp:f78c6df30c4a3979",
+   "snippet": "fp:8fceb1767858d73e",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -22163,6 +22163,46 @@
    "source": "static",
    "confidence": "high",
    "id": "F-385",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "RCE-UNPINNED-RUNNER",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "supply-chain",
+   "path": "",
+   "line": null,
+   "snippet": "fp:0213e430126885c9",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-386",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "RCE-UNPINNED-RUNNER",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "supply-chain",
+   "path": "",
+   "line": null,
+   "snippet": "fp:f78c6df30c4a3979",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "high",
+   "id": "F-387",
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
@@ -22214,14 +22254,14 @@
     "file": "hooks/hooks.json"
    },
    {
-    "when": "PreToolUse (Bash|PowerShell|Write|Edit|MultiEdit)",
+    "when": "PreToolUse (Bash|PowerShell|Write|Edit)",
     "what": "node -e \"const p=require('path');const r=(function(){var p=require('path'),f=require('fs'),o=require('os');var e=process.env.CLAUDE_PLUGIN_ROOT;if(e&&e.trim())\u2026",
     "type": "command hook",
     "plugin": "ecc",
     "file": "hooks/hooks.json"
    },
    {
-    "when": "PreToolUse (Write|Edit|MultiEdit)",
+    "when": "PreToolUse (Write|Edit)",
     "what": "node -e \"const p=require('path');const r=(function(){var p=require('path'),f=require('fs'),o=require('os');var e=process.env.CLAUDE_PLUGIN_ROOT;if(e&&e.trim())\u2026",
     "type": "command hook",
     "plugin": "ecc",
@@ -22235,7 +22275,7 @@
     "file": "hooks/hooks.json"
    },
    {
-    "when": "PreToolUse (Edit|Write|MultiEdit|NotebookEdit)",
+    "when": "PreToolUse (Edit|Write|NotebookEdit)",
     "what": "node -e \"const p=require('path');const r=(function(){var p=require('path'),f=require('fs'),o=require('os');var e=process.env.CLAUDE_PLUGIN_ROOT;if(e&&e.trim())\u2026",
     "type": "command hook",
     "plugin": "ecc",
@@ -22652,19 +22692,19 @@
   "surveillance": 0,
   "prompt-injection": 100,
   "permissions": 70,
-  "supply-chain": 21,
+  "supply-chain": 23,
   "integrity": 0,
   "impersonation": 0,
   "vulnerable-dependency": 0
  },
  "notes": [],
  "metadata": {
-  "stars": 330792,
-  "forks": 48167,
-  "open_issues": 313,
+  "stars": 331981,
+  "forks": 48289,
+  "open_issues": 337,
   "contributors": "100+",
   "created_at": "2026-01-18T00:51:51Z",
-  "pushed_at": "2026-12-28T14:15:11Z",
+  "pushed_at": "2026-12-30T13:00:24Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",
@@ -22684,9 +22724,9 @@
    "high": 30,
    "medium": 99,
    "low": 126,
-   "info": 113
+   "info": 115
   },
-  "active": 385,
+  "active": 387,
   "dismissed": 0,
   "injection_guard": true,
   "reasons": []

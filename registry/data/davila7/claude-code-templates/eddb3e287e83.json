@@ -6,14 +6,14 @@
   "url": "https://github.com/davila7/claude-code-templates",
   "ref": null,
   "subdir": null,
-  "commit": "2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130",
+  "commit": "eddb3e287e83e2bf26e9675e9cc7d918b1475003",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-28T14:44:00+00:00",
+ "generated_at": "2026-12-30T13:05:49+00:00",
  "plugins": [
   {
-   "name": "davila7__claude-code-templates@2f747ab552bd",
+   "name": "davila7__claude-code-templates@eddb3e287e83",
    "path": ".",
    "source": "layout",
    "version": null,
@@ -405,14 +405,14 @@
   "marketplace": 1,
   "mcp_server": 2,
   "package": 27,
-  "skill": 936
+  "skill": 937
  },
  "components": [
   {
    "kind": "manifest",
-   "name": "davila7__claude-code-templates@2f747ab552bd",
+   "name": "davila7__claude-code-templates@eddb3e287e83",
    "path": ".",
-   "plugin": "davila7__claude-code-templates@2f747ab552bd",
+   "plugin": "davila7__claude-code-templates@eddb3e287e83",
    "trigger": "",
    "details": {
     "source": "layout"
@@ -422,7 +422,7 @@
    "kind": "mcp_server",
    "name": "linear",
    "path": ".mcp.json",
-   "plugin": "davila7__claude-code-templates@2f747ab552bd",
+   "plugin": "davila7__claude-code-templates@eddb3e287e83",
    "trigger": "",
    "details": {
     "command": "npx",
@@ -437,7 +437,7 @@
    "kind": "mcp_server",
    "name": "neon",
    "path": ".mcp.json",
-   "plugin": "davila7__claude-code-templates@2f747ab552bd",
+   "plugin": "davila7__claude-code-templates@eddb3e287e83",
    "trigger": "",
    "details": {
     "type": "http",
@@ -8997,7 +8997,7 @@
    "plugin": "",
    "trigger": "",
    "details": {
-    "description": "> Reviews a product document (PRD, spec, design brief) BEFORE implementation to surface holes \u2014 undefined edge cases, missing states, policy gaps \u2014 by attacking what the document is SILENT about (thin"
+    "description": "> Reviews a product document (PRD, spec, design brief) BEFORE implementation to surface holes \u2014 undefined edge cases, missing states, policy gaps \u2014 by attacking what the document is SILENT about. Acts"
    }
   },
   {
@@ -11216,6 +11216,16 @@
   },
   {
    "kind": "skill",
+   "name": "mcp-config-guard",
+   "path": "cli-tool/components/skills/security/mcp-config-guard/SKILL.md",
+   "plugin": "",
+   "trigger": "",
+   "details": {
+    "description": "Audit repository MCP client configurations (Cursor, VS Code, Claude Code, Claude Desktop, and YAML MCP manifests) and AI agent instruction files for hardcoded secrets, unpinned packages, missing timeo"
+   }
+  },
+  {
+   "kind": "skill",
    "name": "Metasploit Framework",
    "path": "cli-tool/components/skills/security/metasploit-framework/SKILL.md",
    "plugin": "",
@@ -13080,21 +13090,21 @@
   }
  ],
  "stats": {
-  "files": 10807,
-  "bytes": 174580092,
+  "files": 10893,
+  "bytes": 179359790,
   "by_kind": {
-   "binary": 170,
+   "binary": 172,
    "code": 29,
-   "config": 3105,
-   "js": 598,
-   "markdown": 4281,
-   "other": 1604,
+   "config": 3185,
+   "js": 599,
+   "markdown": 4282,
+   "other": 1606,
    "python": 928,
    "shell": 92
   },
   "vendored_files": 0,
   "plugins": 55,
-  "components": 1023
+  "components": 1024
  },
  "findings": [
   {
@@ -16704,7 +16714,7 @@
    "category": "impersonation",
    "path": "",
    "line": null,
-   "snippet": "fp:df658eb4a899392c",
+   "snippet": "fp:39be42011cbd7548",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -20104,14 +20114,14 @@
     "when": "session start",
     "what": "npx -y mcp-remote https://mcp.linear.app/mcp",
     "type": "MCP server",
-    "plugin": "davila7__claude-code-templates@2f747ab552bd",
+    "plugin": "davila7__claude-code-templates@eddb3e287e83",
     "file": ".mcp.json"
    },
    {
     "when": "session start",
     "what": "https://mcp.neon.tech/mcp",
     "type": "MCP server",
-    "plugin": "davila7__claude-code-templates@2f747ab552bd",
+    "plugin": "davila7__claude-code-templates@eddb3e287e83",
     "file": ".mcp.json"
    }
   ],
@@ -20491,6 +20501,14 @@
     "cli-tool/bin/create-claude-config.js",
     "cli-tool/components/hooks/development-tools/debug-window.sh"
    ],
+   ".zshrc": [
+    "cli-tool/components/ade/rex/command-center/init.lua",
+    "cli-tool/components/ade/rex/deploys-ci/init.lua",
+    "cli-tool/components/ade/rex/test-watch/init.lua",
+    "cli-tool/components/ade/rex/worktrees/init.lua",
+    "cli-tool/components/skills/scientific/biomni/scripts/setup_environment.py",
+    "dashboard/src/lib/code-language.ts"
+   ],
    ".ssh": [
     "cli-tool/components/hooks/security/skill-shell-guard.py",
     "cli-tool/components/mods/productivity/ultra-config/hooks/profiles.ts",
@@ -20538,10 +20556,6 @@
     "cloudflare-workers/mcp/src/index.ts"
    ],
    ".bashrc": [
-    "cli-tool/components/skills/scientific/biomni/scripts/setup_environment.py",
-    "dashboard/src/lib/code-language.ts"
-   ],
-   ".zshrc": [
     "cli-tool/components/skills/scientific/biomni/scripts/setup_environment.py",
     "dashboard/src/lib/code-language.ts"
    ]
@@ -20761,12 +20775,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 35288,
-  "forks": 4517,
-  "open_issues": 985,
+  "stars": 35331,
+  "forks": 4553,
+  "open_issues": 995,
   "contributors": "100+",
   "created_at": "2025-07-04T01:26:26Z",
-  "pushed_at": "2026-12-28T04:20:27Z",
+  "pushed_at": "2026-12-30T04:11:55Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "User",

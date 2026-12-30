@@ -6,17 +6,17 @@
   "url": "https://github.com/21st-dev/magic-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "d64bbc3047ffab8e35991da70fbccb271f5d9b34",
+  "commit": "eaa049934af947e668fc529bcf9580a6f9070955",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-26T11:57:11+00:00",
+ "generated_at": "2026-12-30T13:17:08+00:00",
  "plugins": [
   {
    "name": "21st",
    "path": ".",
    "source": "manifest",
-   "version": "1.2.1",
+   "version": "1.2.4",
    "description": "Give your agent taste. Find real UI components, themes and landing page sections with their code, pick from previews, check UI code against one set of design rules, and draw screens on canvases."
   }
  ],
@@ -36,7 +36,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.2.1",
+    "version": "1.2.4",
     "description": "Give your agent taste. Find real UI components, themes and landing page sections with their code, pick from previews, check UI code against one set of design rules, and draw screens on canvases.",
     "author": {
      "name": "21st.dev",
@@ -65,7 +65,7 @@
    "plugin": "21st",
    "trigger": "",
    "details": {
-    "description": ">- Use for anything with 21st: find real UI with its code, show options to pick from, draw screens and flows on a canvas the user can open and comment on, check UI code, keep a project's Taste, and se"
+    "description": ">- Use for anything with 21st: find real UI with its code, show options to pick from, draw screens and flows on a canvas the user can open and comment on, check UI code, read and keep the user's Taste"
    }
   },
   {
@@ -155,7 +155,7 @@
  ],
  "stats": {
   "files": 28,
-  "bytes": 104165,
+  "bytes": 106833,
   "by_kind": {
    "binary": 1,
    "config": 17,
@@ -250,12 +250,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 7256,
-  "forks": 633,
-  "open_issues": 14,
-  "contributors": "6",
+  "stars": 7332,
+  "forks": 645,
+  "open_issues": 16,
+  "contributors": "5",
   "created_at": "2025-02-19T13:17:50Z",
-  "pushed_at": "2026-12-25T22:36:26Z",
+  "pushed_at": "2026-12-29T22:41:36Z",
   "license": "ISC",
   "archived": false,
   "owner_type": "Organization",
