@@ -6,17 +6,17 @@
   "url": "https://github.com/21st-dev/magic-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "d88f4c188518eecc006bec65bcc1d511bdff01b9",
+  "commit": "94ae77ce43bb51281e50cb892b65c868c59bff77",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-28T14:52:15+00:00",
+ "generated_at": "2026-12-31T13:36:17+00:00",
  "plugins": [
   {
    "name": "21st",
    "path": ".",
    "source": "manifest",
-   "version": "1.2.2",
+   "version": "1.2.5",
    "description": "Give your agent taste. Find real UI components, themes and landing page sections with their code, pick from previews, check UI code against one set of design rules, and draw screens on canvases."
   }
  ],
@@ -36,7 +36,7 @@
    "trigger": "",
    "details": {
     "source": "manifest",
-    "version": "1.2.2",
+    "version": "1.2.5",
     "description": "Give your agent taste. Find real UI components, themes and landing page sections with their code, pick from previews, check UI code against one set of design rules, and draw screens on canvases.",
     "author": {
      "name": "21st.dev",
@@ -155,7 +155,7 @@
  ],
  "stats": {
   "files": 28,
-  "bytes": 105764,
+  "bytes": 106982,
   "by_kind": {
    "binary": 1,
    "config": 17,
@@ -250,12 +250,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 7294,
-  "forks": 639,
-  "open_issues": 15,
-  "contributors": "6",
+  "stars": 7341,
+  "forks": 651,
+  "open_issues": 16,
+  "contributors": "5",
   "created_at": "2025-02-19T13:17:50Z",
-  "pushed_at": "2026-12-28T08:19:20Z",
+  "pushed_at": "2026-12-31T04:58:13Z",
   "license": "ISC",
   "archived": false,
   "owner_type": "Organization",

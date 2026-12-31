@@ -1,19 +1,19 @@
 {
  "target": {
-  "display": "firecrawl/firecrawl-mcp-server",
-  "raw": "firecrawl/firecrawl-mcp-server",
+  "display": "haris-musa/excel-mcp-server",
+  "raw": "haris-musa/excel-mcp-server",
   "kind": "github",
-  "url": "https://github.com/firecrawl/firecrawl-mcp-server",
+  "url": "https://github.com/haris-musa/excel-mcp-server",
   "ref": null,
   "subdir": null,
-  "commit": "d5273da95956a88151caa6b73adafc2359ac3361",
+  "commit": "6c4cf6fb181d174c7faf84451aa05180999a74f0",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-28T14:51:24+00:00",
+ "generated_at": "2026-12-31T13:37:12+00:00",
  "plugins": [
   {
-   "name": "firecrawl__firecrawl-mcp-server@d5273da95956",
+   "name": "haris-musa__excel-mcp-server@6c4cf6fb181d",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -22,14 +22,14 @@
  ],
  "component_counts": {
   "manifest": 1,
-  "package": 2
+  "package": 1
  },
  "components": [
   {
    "kind": "manifest",
-   "name": "firecrawl__firecrawl-mcp-server@d5273da95956",
+   "name": "haris-musa__excel-mcp-server@6c4cf6fb181d",
    "path": ".",
-   "plugin": "firecrawl__firecrawl-mcp-server@d5273da95956",
+   "plugin": "haris-musa__excel-mcp-server@6c4cf6fb181d",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -37,88 +37,38 @@
   },
   {
    "kind": "package",
-   "name": "firecrawl-mcp",
-   "path": "package.json",
+   "name": "pyproject.toml",
+   "path": "pyproject.toml",
    "plugin": "",
    "trigger": "",
    "details": {
-    "ecosystem": "npm",
-    "scripts": {
-     "build": "rm -rf dist && tsup && node -e \"require('fs').chmodSync('dist/index.js', '755')\"",
-     "test": "npm run build && node --test --test-concurrency=1 tests/*.test.mjs",
-     "start": "node dist/index.js",
-     "start:cloud": "CLOUD_SERVICE=true node dist/index.js",
-     "lint": "eslint src/**/*.ts",
-     "lint:fix": "eslint src/**/*.ts --fix",
-     "format": "prettier --write .",
-     "prepare": "npm run build",
-     "publish-prod": "npm run build && npm publish",
-     "publish-beta": "npm run build && npm publish --tag beta"
-    },
-    "dependencies": {
-     "@modelcontextprotocol/server": "2.6.0",
-     "firecrawl": "4.61.0",
-     "hono": "^4.13.27",
-     "xsschema": "^0.4.4",
-     "zod": "~4.6.7"
-    },
-    "devDependencies": {
-     "@eslint/js": "10.0.1",
-     "@modelcontextprotocol/client": "2.6.0",
-     "@modelcontextprotocol/sdk": "1.32.3",
-     "@types/node": "^24.19.5",
-     "@typescript-eslint/eslint-plugin": "8.75.0",
-     "@typescript-eslint/parser": "8.75.0",
-     "eslint": "10.17.0",
-     "eslint-config-prettier": "10.2.0",
-     "globals": "17.15.0",
-     "tsup": "^9.0.0",
-     "typescript": "^5.9.3"
-    },
-    "bin": {
-     "firecrawl-mcp": "dist/index.js"
-    }
-   }
-  },
-  {
-   "kind": "package",
-   "name": "firecrawl-mcp-embed-fixture",
-   "path": "tests/fixtures/embed/package.json",
-   "plugin": "",
-   "trigger": "",
-   "details": {
-    "ecosystem": "npm",
-    "scripts": {},
-    "dependencies": {},
-    "devDependencies": {},
-    "bin": null
+    "ecosystem": "pypi"
    }
   }
  ],
  "stats": {
-  "files": 167,
-  "bytes": 5553554,
+  "files": 479,
+  "bytes": 7061906,
   "by_kind": {
-   "binary": 3,
-   "config": 27,
-   "js": 125,
-   "markdown": 5,
-   "other": 5,
-   "shell": 2
+   "binary": 22,
+   "config": 13,
+   "markdown": 8,
+   "other": 24,
+   "python": 412
   },
   "vendored_files": 0,
   "plugins": 1,
-  "components": 3
+  "components": 2
  },
  "findings": [
   {
-   "rule_id": "PROMPT-CONCEAL",
+   "rule_id": "COMPILED-BINARY",
    "title": "Withheld",
-   "severity": "low",
-   "category": "prompt-injection",
+   "severity": "medium",
+   "category": "integrity",
    "path": "",
    "line": null,
-   "snippet": "fp:eb4bcd57770c2f61",
+   "snippet": "fp:d54584bf3324b233",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -129,27 +79,7 @@
    "verdict": "unreviewed",
    "agent_severity": null,
    "rationale": "",
-   "effective_severity": "low"
-  },
-  {
-   "rule_id": "NPM-INSTALL-SCRIPT",
-   "title": "Withheld",
-   "severity": "low",
-   "category": "supply-chain",
-   "path": "",
-   "line": null,
-   "snippet": "fp:c5a999320db6e671",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "high",
-   "id": "F-002",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "low"
+   "effective_severity": "medium"
   },
   {
    "rule_id": "NET-CLEARTEXT",
@@ -158,7 +88,27 @@
    "category": "network",
    "path": "",
    "line": null,
-   "snippet": "fp:74d06932cffc96c1",
+   "snippet": "fp:abf1ff5a8418dbdc",
+   "message": "",
+   "fix": "",
+   "precautions": [],
+   "context": [],
+   "source": "static",
+   "confidence": "medium",
+   "id": "F-002",
+   "verdict": "unreviewed",
+   "agent_severity": null,
+   "rationale": "",
+   "effective_severity": "info"
+  },
+  {
+   "rule_id": "NET-CLEARTEXT",
+   "title": "Withheld",
+   "severity": "info",
+   "category": "network",
+   "path": "",
+   "line": null,
+   "snippet": "fp:c37e12490e84668d",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -172,19 +122,19 @@
    "effective_severity": "info"
   },
   {
-   "rule_id": "NET-RAW-IP",
+   "rule_id": "NET-CLEARTEXT",
    "title": "Withheld",
    "severity": "info",
    "category": "network",
    "path": "",
    "line": null,
-   "snippet": "fp:3019b072631e9114",
+   "snippet": "fp:0b467450fbd82b90",
    "message": "",
    "fix": "",
    "precautions": [],
    "context": [],
    "source": "static",
-   "confidence": "high",
+   "confidence": "medium",
    "id": "F-004",
    "verdict": "unreviewed",
    "agent_severity": null,
@@ -198,7 +148,7 @@
    "category": "network",
    "path": "",
    "line": null,
-   "snippet": "fp:ea7da1b8c9542e1c",
+   "snippet": "fp:17afd04cceacb030",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -212,13 +162,13 @@
    "effective_severity": "info"
   },
   {
-   "rule_id": "SECRET-GENERIC",
+   "rule_id": "NET-CLEARTEXT",
    "title": "Withheld",
    "severity": "info",
-   "category": "secrets",
+   "category": "network",
    "path": "",
    "line": null,
-   "snippet": "fp:36dab371e2dcce3a",
+   "snippet": "fp:cc1a3b6c3a62f941",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -232,13 +182,13 @@
    "effective_severity": "info"
   },
   {
-   "rule_id": "SECRET-GENERIC",
+   "rule_id": "NET-CLEARTEXT",
    "title": "Withheld",
    "severity": "info",
-   "category": "secrets",
+   "category": "network",
    "path": "",
    "line": null,
-   "snippet": "fp:dcdef1ed6a09594a",
+   "snippet": "fp:96aa4740f1bae076",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -252,13 +202,13 @@
    "effective_severity": "info"
   },
   {
-   "rule_id": "SECRET-GENERIC",
+   "rule_id": "NET-CLEARTEXT",
    "title": "Withheld",
    "severity": "info",
-   "category": "secrets",
+   "category": "network",
    "path": "",
    "line": null,
-   "snippet": "fp:8b427f11eb232628",
+   "snippet": "fp:29038f4fe27b45fc",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -272,13 +222,13 @@
    "effective_severity": "info"
   },
   {
-   "rule_id": "SECRET-GENERIC",
+   "rule_id": "NET-CLEARTEXT",
    "title": "Withheld",
    "severity": "info",
-   "category": "secrets",
+   "category": "network",
    "path": "",
    "line": null,
-   "snippet": "fp:61978087fd2d882b",
+   "snippet": "fp:803497c27c5c9288",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -292,13 +242,13 @@
    "effective_severity": "info"
   },
   {
-   "rule_id": "SECRET-GENERIC",
+   "rule_id": "NET-CLEARTEXT",
    "title": "Withheld",
    "severity": "info",
-   "category": "secrets",
+   "category": "network",
    "path": "",
    "line": null,
-   "snippet": "fp:a4120d2e5dff8adb",
+   "snippet": "fp:fa8c604a33820f53",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -312,13 +262,13 @@
    "effective_severity": "info"
   },
   {
-   "rule_id": "SECRET-GENERIC",
+   "rule_id": "NET-CLEARTEXT",
    "title": "Withheld",
    "severity": "info",
-   "category": "secrets",
+   "category": "network",
    "path": "",
    "line": null,
-   "snippet": "fp:5486a505d02904d0",
+   "snippet": "fp:82f2c9544791b096",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -332,19 +282,19 @@
    "effective_severity": "info"
   },
   {
-   "rule_id": "SECRET-GENERIC",
+   "rule_id": "OBF-DYNAMIC-EXEC",
    "title": "Withheld",
    "severity": "info",
-   "category": "secrets",
+   "category": "obfuscation",
    "path": "",
    "line": null,
-   "snippet": "fp:c61a7ca537cf250e",
+   "snippet": "fp:3a8f39e1fdc09d2b",
    "message": "",
    "fix": "",
    "precautions": [],
    "context": [],
    "source": "static",
-   "confidence": "medium",
+   "confidence": "low",
    "id": "F-012",
    "verdict": "unreviewed",
    "agent_severity": null,
@@ -352,19 +302,19 @@
    "effective_severity": "info"
   },
   {
-   "rule_id": "SECRET-GENERIC",
+   "rule_id": "OBF-DYNAMIC-EXEC",
    "title": "Withheld",
    "severity": "info",
-   "category": "secrets",
+   "category": "obfuscation",
    "path": "",
    "line": null,
-   "snippet": "fp:dac50612c648edf0",
+   "snippet": "fp:391ea70d01501819",
    "message": "",
    "fix": "",
    "precautions": [],
    "context": [],
    "source": "static",
-   "confidence": "medium",
+   "confidence": "low",
    "id": "F-013",
    "verdict": "unreviewed",
    "agent_severity": null,
@@ -372,19 +322,19 @@
    "effective_severity": "info"
   },
   {
-   "rule_id": "SECRET-GENERIC",
+   "rule_id": "OBF-DYNAMIC-EXEC",
    "title": "Withheld",
    "severity": "info",
-   "category": "secrets",
+   "category": "obfuscation",
    "path": "",
    "line": null,
-   "snippet": "fp:5486a505d02904d0",
+   "snippet": "fp:e7f0b61d496882ee",
    "message": "",
    "fix": "",
    "precautions": [],
    "context": [],
    "source": "static",
-   "confidence": "medium",
+   "confidence": "low",
    "id": "F-014",
    "verdict": "unreviewed",
    "agent_severity": null,
@@ -392,19 +342,19 @@
    "effective_severity": "info"
   },
   {
-   "rule_id": "SECRET-GENERIC",
+   "rule_id": "OBF-DYNAMIC-EXEC",
    "title": "Withheld",
    "severity": "info",
-   "category": "secrets",
+   "category": "obfuscation",
    "path": "",
    "line": null,
-   "snippet": "fp:3eafec3b13a5602d",
+   "snippet": "fp:d44759362de088c7",
    "message": "",
    "fix": "",
    "precautions": [],
    "context": [],
    "source": "static",
-   "confidence": "medium",
+   "confidence": "low",
    "id": "F-015",
    "verdict": "unreviewed",
    "agent_severity": null,
@@ -412,19 +362,19 @@
    "effective_severity": "info"
   },
   {
-   "rule_id": "SECRET-GENERIC",
+   "rule_id": "OBF-DYNAMIC-EXEC",
    "title": "Withheld",
    "severity": "info",
-   "category": "secrets",
+   "category": "obfuscation",
    "path": "",
    "line": null,
-   "snippet": "fp:dac50612c648edf0",
+   "snippet": "fp:f5e5b949eba17164",
    "message": "",
    "fix": "",
    "precautions": [],
    "context": [],
    "source": "static",
-   "confidence": "medium",
+   "confidence": "low",
    "id": "F-016",
    "verdict": "unreviewed",
    "agent_severity": null,
@@ -432,13 +382,13 @@
    "effective_severity": "info"
   },
   {
-   "rule_id": "SECRET-GENERIC",
+   "rule_id": "PROMPT-PRIORITY",
    "title": "Withheld",
    "severity": "info",
-   "category": "secrets",
+   "category": "prompt-injection",
    "path": "",
    "line": null,
-   "snippet": "fp:dac50612c648edf0",
+   "snippet": "fp:499e58b56f838871",
    "message": "",
    "fix": "",
    "precautions": [],
@@ -450,101 +400,19 @@
    "agent_severity": null,
    "rationale": "",
    "effective_severity": "info"
-  },
-  {
-   "rule_id": "SECRET-GENERIC",
-   "title": "Withheld",
-   "severity": "info",
-   "category": "secrets",
-   "path": "",
-   "line": null,
-   "snippet": "fp:9b14947752f54b25",
-   "message": "",
-   "fix": "",
-   "precautions": [],
-   "context": [],
-   "source": "static",
-   "confidence": "medium",
-   "id": "F-018",
-   "verdict": "unreviewed",
-   "agent_severity": null,
-   "rationale": "",
-   "effective_severity": "info"
   }
  ],
  "surface": {
   "auto_runs": [],
   "processes": [],
-  "hosts": {
-   "127.0.0.1": [
-    "scripts/surface-common.mjs"
-   ],
-   "alexandria.firecrawl.dev": [
-    "src/vault.ts"
-   ],
-   "api.firecrawl.dev": [
-    "src/following-unread.ts",
-    "src/job-runs.ts",
-    "src/monitor.ts",
-    "src/server.ts",
-    "src/vault.ts"
-   ],
-   "client.example": [
-    "scripts/http-surface-diff.mjs"
-   ],
-   "docs.firecrawl.dev": [
-    "src/research.ts",
-    "src/server.ts"
-   ],
-   "firecrawl.dev": [
-    "scripts/surface-common.mjs"
-   ],
-   "status.example": [
-    "scripts/surface-common.mjs"
-   ],
-   "www.firecrawl.dev": [
-    "src/vault.ts"
-   ]
-  },
-  "sensitive_paths": {
-   "cookies": [
-    "src/server.ts"
-   ]
-  },
+  "hosts": {},
+  "sensitive_paths": {},
   "env_vars": {
-   "API_KEY": [
-    "scripts/http-surface-diff.mjs"
+   "EXCEL_MCP_AUTH_TOKEN": [
+    "src/excel_mcp/cli.py"
    ],
-   "UNREAD_FEED_PATH": [
-    "src/following-unread.ts"
-   ],
-   "FIRECRAWL_API_KEY": [
-    "src/index.ts",
-    "src/service/profiles.ts"
-   ],
-   "JOB_PATH": [
-    "src/tasks.ts"
-   ],
-   "FIRECRAWL_OAUTH_INTROSPECT_SECRET": [
-    "src/service/auth.ts"
-   ],
-   "FIRECRAWL_OAUTH_INTROSPECT_CACHE_TTL_MS": [
-    "src/service/auth.ts"
-   ],
-   "FIRECRAWL_OAUTH_ISSUER": [
-    "src/service/profiles.ts"
-   ],
-   "FIRECRAWL_OAUTH_TOKEN": [
-    "src/service/profiles.ts"
-   ],
-   "MCP_OAUTH_ACCEPT_LEGACY_V2_MCP_AUD": [
-    "src/service/profiles.ts"
-   ],
-   "FIRECRAWL_MCP_SEARCH_OAUTH_ONLY": [
-    "src/service/profiles.ts"
-   ],
-   "MCP_DELEGATED_CREDENTIAL_SECRET": [
-    "src/service/session-credential.ts"
+   "EXCEL_FILES_PATH": [
+    "src/excel_mcp/cli.py"
    ]
   },
   "path_executables": [],
@@ -554,34 +422,34 @@
   "auto-execution": 0,
   "remote-code": 0,
   "exfiltration": 0,
-  "network": 3,
+  "network": 10,
   "credentials": 0,
-  "secrets": 13,
+  "secrets": 0,
   "persistence": 0,
   "config-tampering": 0,
   "destructive": 0,
   "privilege": 0,
-  "obfuscation": 0,
+  "obfuscation": 5,
   "surveillance": 0,
   "prompt-injection": 1,
   "permissions": 0,
-  "supply-chain": 1,
-  "integrity": 0,
+  "supply-chain": 0,
+  "integrity": 1,
   "impersonation": 0,
   "vulnerable-dependency": 0
  },
  "notes": [],
  "metadata": {
-  "stars": 8160,
-  "forks": 985,
-  "open_issues": 223,
-  "contributors": "38",
-  "created_at": "2024-12-06T07:50:27Z",
-  "pushed_at": "2026-12-28T05:17:52Z",
+  "stars": 4455,
+  "forks": 536,
+  "open_issues": 1,
+  "contributors": "39",
+  "created_at": "2025-02-12T06:39:48Z",
+  "pushed_at": "2026-12-30T14:23:16Z",
   "license": "MIT",
   "archived": false,
-  "owner_type": "Organization",
-  "description": "Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor, from any MCP client.",
+  "owner_type": "User",
+  "description": "Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files with charts, PivotTables, slicers and formulas. No Excel required.",
   "signals": [],
   "error": null
  },
@@ -589,27 +457,26 @@
  "agent": null,
  "tool_version": "0.3.0",
  "verdict": {
-  "level": "low",
-  "label": "Low risk",
-  "score": 2,
+  "level": "caution",
+  "label": "Install with precautions",
+  "score": 5,
   "counts": {
    "critical": 0,
    "high": 0,
-   "medium": 0,
-   "low": 2,
+   "medium": 1,
+   "low": 0,
    "info": 16
   },
-  "active": 18,
+  "active": 17,
   "dismissed": 0,
   "injection_guard": false,
   "reasons": []
  },
  "recommended_precautions": [
   "disable-plugin",
-  "review-before-run",
   "sandbox-bash",
-  "deny-network-bash",
-  "rotate-secret"
+  "review-before-run",
+  "review-context-injection"
  ],
  "settings_snippet": {}
 }
