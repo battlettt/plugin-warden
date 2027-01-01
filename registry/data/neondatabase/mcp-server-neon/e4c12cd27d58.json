@@ -6,14 +6,14 @@
   "url": "https://github.com/neondatabase/mcp-server-neon",
   "ref": null,
   "subdir": null,
-  "commit": "febbbc29241113ebf7eb22430dae19209e121e1f",
+  "commit": "e4c12cd27d5829d2ac85cbf1c82b82016777559a",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-30T13:16:39+00:00",
+ "generated_at": "2027-01-01T14:06:17+00:00",
  "plugins": [
   {
-   "name": "neondatabase__mcp-server-neon@febbbc292411",
+   "name": "neondatabase__mcp-server-neon@e4c12cd27d58",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -28,9 +28,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "neondatabase__mcp-server-neon@febbbc292411",
+   "name": "neondatabase__mcp-server-neon@e4c12cd27d58",
    "path": ".",
-   "plugin": "neondatabase__mcp-server-neon@febbbc292411",
+   "plugin": "neondatabase__mcp-server-neon@e4c12cd27d58",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -126,9 +126,9 @@
      "@keyv/serialize": "1.1.1",
      "@modelcontextprotocol/sdk": "1.25.3",
      "@modelcontextprotocol/server": "2.4.0",
-     "@neon/effect": "0.6.2",
-     "@neon/sdk": "8.0.2",
-     "@neon/tools": "4.0.2",
+     "@neon/effect": "0.6.4",
+     "@neon/sdk": "8.1.1",
+     "@neon/tools": "4.1.2",
      "@neondatabase/serverless": "1.0.0",
      "@opentelemetry/api": "1.9.1",
      "@segment/analytics-node": "2.2.1",
@@ -201,7 +201,7 @@
  ],
  "stats": {
   "files": 698,
-  "bytes": 6625723,
+  "bytes": 6628290,
   "by_kind": {
    "binary": 53,
    "config": 22,
@@ -2084,12 +2084,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 674,
+  "stars": 675,
   "forks": 137,
-  "open_issues": 47,
+  "open_issues": 49,
   "contributors": "28",
   "created_at": "2024-11-29T19:08:55Z",
-  "pushed_at": "2026-12-29T19:00:03Z",
+  "pushed_at": "2026-12-31T20:38:41Z",
   "license": "MIT",
   "archived": false,
   "owner_type": "Organization",
