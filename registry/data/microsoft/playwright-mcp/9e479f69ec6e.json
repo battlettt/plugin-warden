@@ -6,14 +6,14 @@
   "url": "https://github.com/microsoft/playwright-mcp",
   "ref": null,
   "subdir": null,
-  "commit": "1c98b42f8df6dfc2bcc58932e1232087b3a2f995",
+  "commit": "9e479f69ec6e5f3e1a7a99fcb620edef1e715ffe",
   "marketplace": null
  },
  "root": "",
- "generated_at": "2026-12-26T11:55:02+00:00",
+ "generated_at": "2027-01-02T12:39:58+00:00",
  "plugins": [
   {
-   "name": "microsoft__playwright-mcp@1c98b42f8df6",
+   "name": "microsoft__playwright-mcp@9e479f69ec6e",
    "path": ".",
    "source": "fallback",
    "version": null,
@@ -27,9 +27,9 @@
  "components": [
   {
    "kind": "manifest",
-   "name": "microsoft__playwright-mcp@1c98b42f8df6",
+   "name": "microsoft__playwright-mcp@9e479f69ec6e",
    "path": ".",
-   "plugin": "microsoft__playwright-mcp@1c98b42f8df6",
+   "plugin": "microsoft__playwright-mcp@9e479f69ec6e",
    "trigger": "",
    "details": {
     "source": "fallback"
@@ -57,12 +57,12 @@
      "roll": "node roll.js"
     },
     "dependencies": {
-     "playwright": "1.67.0-alpha-2026-12-21",
-     "playwright-core": "1.67.0-alpha-2026-12-21"
+     "playwright": "1.67.0-alpha-2026-12-28",
+     "playwright-core": "1.67.0-alpha-2026-12-28"
     },
     "devDependencies": {
      "@modelcontextprotocol/sdk": "^1.25.2",
-     "@playwright/test": "1.67.0-alpha-2026-12-21",
+     "@playwright/test": "1.67.0-alpha-2026-12-28",
      "@types/node": "^24.3.0"
     },
     "bin": {
@@ -72,12 +72,12 @@
   }
  ],
  "stats": {
-  "files": 45,
-  "bytes": 241723,
+  "files": 46,
+  "bytes": 246332,
   "by_kind": {
    "config": 13,
    "js": 14,
-   "markdown": 6,
+   "markdown": 7,
    "other": 10,
    "shell": 2
   },
@@ -176,12 +176,12 @@
  },
  "notes": [],
  "metadata": {
-  "stars": 41484,
-  "forks": 3671,
-  "open_issues": 2,
+  "stars": 41774,
+  "forks": 3736,
+  "open_issues": 5,
   "contributors": "74",
   "created_at": "2025-03-21T17:48:36Z",
-  "pushed_at": "2026-12-26T00:58:04Z",
+  "pushed_at": "2027-01-01T23:34:25Z",
   "license": "Apache-2.0",
   "archived": false,
   "owner_type": "Organization",
